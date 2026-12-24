@@ -24,67 +24,123 @@
       "politer"
     ],
     "correctIndex": 2,
-    "explanationJa": "動詞 answered（答えた）を詳しく説明するため、副詞 politely（丁寧に）を選びます。",
+    "explanationJa": "動詞 answered（答えた）の仕方を説明するため、副詞 politely（丁寧に）を選びます。",
     "translationJa": "カスタマーサービスチームはすべての質問に丁寧に答えました。"
   },
   {
     "id": "p5_003",
-    "category": "前置詞",
-    "sentence": "All employees must complete the online survey _______ Friday afternoon.",
+    "category": "品詞",
+    "sentence": "We appreciate your prompt _______ regarding the delivery issue.",
     "choices": [
-      "by",
-      "until",
-      "while",
-      "during"
+      "assist",
+      "assistant",
+      "assistance",
+      "assisted"
     ],
-    "correctIndex": 0,
-    "explanationJa": "complete（完了する）は1回で終わる動作なので、提出期限を表す前置詞 by（〜までに）が正解です。",
-    "translationJa": "全社員は金曜日の午後までにオンライン調査を完了しなければなりません。"
+    "correctIndex": 2,
+    "explanationJa": "所有格 your + 形容詞 prompt の後ろには名詞が必要です。不可算名詞 assistance（支援・対応）が正解です。",
+    "translationJa": "配送の問題に関する迅速なご対応に感謝いたします。"
   },
   {
     "id": "p5_004",
-    "category": "接続詞",
-    "sentence": "_______ the rain was heavy, the outdoor event attracted many visitors.",
+    "category": "品詞",
+    "sentence": "The new software is much more _______ than the previous version.",
     "choices": [
-      "Despite",
-      "Because of",
-      "During",
-      "Although"
+      "efficiency",
+      "efficient",
+      "efficiently",
+      "efficiencies"
     ],
-    "correctIndex": 3,
-    "explanationJa": "空欄の後ろに the rain (S) + was (V) があるため接続詞が必要です。逆接の Although（〜だけれども）を選びます。",
-    "translationJa": "雨が激しかったにもかかわらず、屋外イベントは多くの来場者を集めました。"
+    "correctIndex": 1,
+    "explanationJa": "be動詞 is の補語として主語の状態を説明するため、形容詞 efficient（効率的な）が正解です。",
+    "translationJa": "新しいソフトウェアは以前のバージョンよりずっと効率的です。"
   },
   {
     "id": "p5_005",
-    "category": "時制",
-    "sentence": "Our company _______ three new engineers since January.",
+    "category": "品詞",
+    "sentence": "The factory operates _______ to meet high holiday demand.",
     "choices": [
-      "hires",
-      "has hired",
-      "will hire",
-      "hiring"
+      "continue",
+      "continuous",
+      "continuously",
+      "continuation"
     ],
-    "correctIndex": 1,
-    "explanationJa": "since January（1月以来）は過去から現在までの期間を示すため、現在完了形 has hired が適切です。",
-    "translationJa": "当社は1月以来、3人の新しいエンジニアを採用しました。"
+    "correctIndex": 2,
+    "explanationJa": "自動詞 operates（稼働する）を修飾するため、副詞 continuously（継続的に）を選びます。",
+    "translationJa": "その工場は繁忙期の高い需要に応えるため継続的に稼働しています。"
   },
   {
     "id": "p5_006",
-    "category": "代名詞",
-    "sentence": "Please make sure to bring _______ ID card to the seminar.",
+    "category": "品詞",
+    "sentence": "Our engineers made a _______ improvement to the battery life.",
     "choices": [
-      "you",
-      "your",
-      "yours",
-      "yourself"
+      "signify",
+      "significant",
+      "significantly",
+      "significance"
     ],
     "correctIndex": 1,
-    "explanationJa": "後ろに名詞 ID card があるため、名詞を修飾できる所有格 your（あなたの）が正解です。",
-    "translationJa": "セミナーには必ずあなたのIDカードをお持ちください。"
+    "explanationJa": "冠詞 a と名詞 improvement の間には名詞を修飾する形容詞 significant（大幅な）が入ります。",
+    "translationJa": "当社のエンジニアはバッテリー寿命を大幅に改善しました。"
   },
   {
     "id": "p5_007",
+    "category": "品詞",
+    "sentence": "Employee _______ in the annual safety drill is mandatory.",
+    "choices": [
+      "participate",
+      "participating",
+      "participant",
+      "participation"
+    ],
+    "correctIndex": 3,
+    "explanationJa": "動詞 is の主語となる名詞が必要です。「参加」という行為を表す participation が正解です。",
+    "translationJa": "年次安全訓練への従業員の参加は必須です。"
+  },
+  {
+    "id": "p5_008",
+    "category": "品詞",
+    "sentence": "The conference room was _______ decorated for the award ceremony.",
+    "choices": [
+      "attract",
+      "attractive",
+      "attractively",
+      "attraction"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "過去分詞 decorated（装飾された）を修飾できるのは副詞です。attractively（魅力的に）が正解です。",
+    "translationJa": "会議室は授賞式のために魅力的に装飾されていました。"
+  },
+  {
+    "id": "p5_009",
+    "category": "品詞",
+    "sentence": "Please verify the _______ of all figures before printing the chart.",
+    "choices": [
+      "accurate",
+      "accurately",
+      "accuracy",
+      "accuracies"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "the _______ of の形なので名詞が入ります。不可算名詞 accuracy（正確さ）が正解です。",
+    "translationJa": "図表を印刷する前にすべての数値の正確さを確認してください。"
+  },
+  {
+    "id": "p5_010",
+    "category": "品詞",
+    "sentence": "A _______ supply of raw materials keeps production stable.",
+    "choices": [
+      "rely",
+      "reliable",
+      "reliably",
+      "reliability"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "冠詞 A と名詞 supply の間に入る形容詞 reliable（信頼できる・安定した）が正解です。",
+    "translationJa": "原材料の安定した供給が生産を安定させます。"
+  },
+  {
+    "id": "p5_011",
     "category": "語彙",
     "sentence": "The manager decided to _______ the weekly meeting until next Tuesday.",
     "choices": [
@@ -96,62 +152,6 @@
     "correctIndex": 1,
     "explanationJa": "until next Tuesday（来週火曜日まで）と自然に結びつく「延期する」の postpone が正解です。",
     "translationJa": "マネージャーは定例会議を来週の火曜日まで延期することに決めました。"
-  },
-  {
-    "id": "p5_008",
-    "category": "品詞",
-    "sentence": "We appreciate your prompt _______ regarding the delivery issue.",
-    "choices": [
-      "assist",
-      "assistant",
-      "assistance",
-      "assisted"
-    ],
-    "correctIndex": 2,
-    "explanationJa": "所有格 your + 形容詞 prompt の後ろには名詞が必要です。文脈に合う不可算名詞 assistance（支援・対応）が正解です。",
-    "translationJa": "配送の問題に関する迅速なご対応に感謝いたします。"
-  },
-  {
-    "id": "p5_009",
-    "category": "前置詞",
-    "sentence": "The main conference room is closed _______ the renovation work.",
-    "choices": [
-      "while",
-      "although",
-      "during",
-      "unless"
-    ],
-    "correctIndex": 2,
-    "explanationJa": "後ろが the renovation work（名詞句）だけなので前置詞を選びます。「〜の間」の during が正解です。",
-    "translationJa": "改装工事の間、メイン会議室は閉鎖されています。"
-  },
-  {
-    "id": "p5_010",
-    "category": "受動態",
-    "sentence": "The updated price list will be _______ to all clients tomorrow.",
-    "choices": [
-      "send",
-      "sending",
-      "sent",
-      "sends"
-    ],
-    "correctIndex": 2,
-    "explanationJa": "主語 The updated price list は「送られる」側なので、will be + 過去分詞（sent）の受動態にします。",
-    "translationJa": "更新された価格表は明日、すべての顧客に送付されます。"
-  },
-  {
-    "id": "p5_011",
-    "category": "接続詞",
-    "sentence": "The shipment was delayed _______ a sudden snowstorm in the north.",
-    "choices": [
-      "because",
-      "due to",
-      "even though",
-      "while"
-    ],
-    "correctIndex": 1,
-    "explanationJa": "後ろが a sudden snowstorm（名詞句）のみなので、理由を表す前置詞句 due to（〜のため）が正解です。",
-    "translationJa": "北部での突然の吹雪のため、発送が遅れました。"
   },
   {
     "id": "p5_012",
@@ -169,6 +169,132 @@
   },
   {
     "id": "p5_013",
+    "category": "語彙",
+    "sentence": "Please _______ the signed contract to your email and send it back.",
+    "choices": [
+      "attach",
+      "notify",
+      "require",
+      "depart"
+    ],
+    "correctIndex": 0,
+    "explanationJa": "attach A to B で「AをBに添付する」というTOEICメール問題の定番表現です。",
+    "translationJa": "署名済みの契約書をメールに添付して返信してください。"
+  },
+  {
+    "id": "p5_014",
+    "category": "語彙",
+    "sentence": "Customers who return unused items within 14 days will receive a full _______.",
+    "choices": [
+      "budget",
+      "refund",
+      "schedule",
+      "colleague"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "未使用品の返品という文脈から、full refund（全額返金）が正解です。",
+    "translationJa": "14日以内に未使用品を返品されたお客様には全額返金いたします。"
+  },
+  {
+    "id": "p5_015",
+    "category": "語彙",
+    "sentence": "The company will _______ its Tokyo headquarters to Yokohama in April.",
+    "choices": [
+      "relocate",
+      "retire",
+      "reimburse",
+      "reserve"
+    ],
+    "correctIndex": 0,
+    "explanationJa": "本社を横浜へ「移転する」を意味する relocate が文脈に合います。",
+    "translationJa": "その会社は4月に東京本社を横浜へ移転します。"
+  },
+  {
+    "id": "p5_016",
+    "category": "語彙",
+    "sentence": "All hotel guests are offered a _______ breakfast buffet every morning.",
+    "choices": [
+      "temporary",
+      "complimentary",
+      "fragile",
+      "vacant"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "「無料の、サービスの」を意味する TOEIC 頻出形容詞 complimentary が正解です。",
+    "translationJa": "すべての宿泊客には毎朝無料の朝食ビュッフェが提供されます。"
+  },
+  {
+    "id": "p5_017",
+    "category": "語彙",
+    "sentence": "Please keep your train receipts so the office can _______ your travel costs.",
+    "choices": [
+      "negotiate",
+      "reimburse",
+      "manufacture",
+      "subscribe"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "出張費を「精算する・払い戻す」を意味する reimburse が正解です。",
+    "translationJa": "会社が出張費を精算できるよう、電車の領収書を保管してください。"
+  },
+  {
+    "id": "p5_018",
+    "category": "語彙",
+    "sentence": "The auditorium has a seating _______ of 500 guests.",
+    "choices": [
+      "capacity",
+      "receipt",
+      "shortage",
+      "voucher"
+    ],
+    "correctIndex": 0,
+    "explanationJa": "seating capacity（座席収容人数）はイベント案内で頻出のコロケーションです。",
+    "translationJa": "その講堂には500名の座席収容能力があります。"
+  },
+  {
+    "id": "p5_019",
+    "category": "語彙",
+    "sentence": "The vendor gave us a reasonable price _______ for the office renovation.",
+    "choices": [
+      "agenda",
+      "quote",
+      "luggage",
+      "itinerary"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "price quote（見積額）がオフィス改装の文脈に合います。",
+    "translationJa": "業者はオフィス改装について妥当な見積額を提示してくれました。"
+  },
+  {
+    "id": "p5_020",
+    "category": "語彙",
+    "sentence": "Our support desk quickly _______ the customer's billing error.",
+    "choices": [
+      "resolved",
+      "expired",
+      "commuted",
+      "advertised"
+    ],
+    "correctIndex": 0,
+    "explanationJa": "エラーや問題を「解決する」を意味する resolved が正解です。",
+    "translationJa": "サポートデスクは顧客の請求エラーを素早く解決しました。"
+  },
+  {
+    "id": "p5_021",
+    "category": "時制",
+    "sentence": "Our company _______ three new engineers since January.",
+    "choices": [
+      "hires",
+      "has hired",
+      "will hire",
+      "hiring"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "since January（1月以来）は過去から現在までの期間を示すため、現在完了形 has hired が適切です。",
+    "translationJa": "当社は1月以来、3人の新しいエンジニアを採用しました。"
+  },
+  {
+    "id": "p5_022",
     "category": "時制",
     "sentence": "We will start the briefing as soon as Mr. Lee _______.",
     "choices": [
@@ -182,91 +308,7 @@
     "translationJa": "リーさんが到着し次第、説明会を開始します。"
   },
   {
-    "id": "p5_014",
-    "category": "語彙",
-    "sentence": "Please _______ the signed contract to your email and send it back.",
-    "choices": [
-      "attach",
-      "notify",
-      "require",
-      "depart"
-    ],
-    "correctIndex": 0,
-    "explanationJa": "attach A to B で「AをBに添付する」というTOEICメール問題の定番表現になります。",
-    "translationJa": "署名済みの契約書をメールに添付して返信してください。"
-  },
-  {
-    "id": "p5_015",
-    "category": "品詞",
-    "sentence": "The new software is much more _______ than the previous version.",
-    "choices": [
-      "efficiency",
-      "efficient",
-      "efficiently",
-      "efficiencies"
-    ],
-    "correctIndex": 1,
-    "explanationJa": "be動詞 is の補語として主語（The new software）の状態を説明するため、形容詞 efficient（効率的な）が正解です。",
-    "translationJa": "新しいソフトウェアは以前のバージョンよりずっと効率的です。"
-  },
-  {
-    "id": "p5_016",
-    "category": "前置詞",
-    "sentence": "The reception desk remains open _______ 8:00 P.M. every weekday.",
-    "choices": [
-      "by",
-      "until",
-      "within",
-      "between"
-    ],
-    "correctIndex": 1,
-    "explanationJa": "remains open（開いたままである）という継続状態なので、「〜までずっと」を表す until が正解です。",
-    "translationJa": "受付は平日毎日午後8時まで開いています。"
-  },
-  {
-    "id": "p5_017",
-    "category": "接続詞",
-    "sentence": "You may not enter the storage area _______ you are accompanied by a supervisor.",
-    "choices": [
-      "unless",
-      "despite",
-      "during",
-      "because of"
-    ],
-    "correctIndex": 0,
-    "explanationJa": "後ろに you (S) + are accompanied (V) があり、「監督者の同行がない限り」を表す接続詞 unless が正解です。",
-    "translationJa": "監督者の同行がない限り、倉庫エリアには立ち入れません。"
-  },
-  {
-    "id": "p5_018",
-    "category": "代名詞",
-    "sentence": "Ms. Ito designed the entire brochure by _______.",
-    "choices": [
-      "she",
-      "her",
-      "hers",
-      "herself"
-    ],
-    "correctIndex": 3,
-    "explanationJa": "by + 再帰代名詞（by herself）で「彼女ひとりで（独力で）」という頻出イディオムになります。",
-    "translationJa": "伊藤さんはそのパンフレット全体をひとりでデザインしました。"
-  },
-  {
-    "id": "p5_019",
-    "category": "語彙",
-    "sentence": "Customers who return unused items within 14 days will receive a full _______.",
-    "choices": [
-      "budget",
-      "refund",
-      "schedule",
-      "colleague"
-    ],
-    "correctIndex": 1,
-    "explanationJa": "return unused items（未使用品を返品する）という文脈から、full refund（全額返金）が正解です。",
-    "translationJa": "14日以内に未使用品を返品されたお客様には全額返金いたします。"
-  },
-  {
-    "id": "p5_020",
+    "id": "p5_023",
     "category": "時制",
     "sentence": "The marketing team _______ the final campaign report last Thursday.",
     "choices": [
@@ -276,7 +318,1085 @@
       "has submitted"
     ],
     "correctIndex": 1,
-    "explanationJa": "明確な過去の一時点を表す last Thursday（先週木曜日）があるため、過去形 submitted が正解です。",
+    "explanationJa": "明確な過去を表す last Thursday（先週木曜日）があるため、過去形 submitted が正解です。",
     "translationJa": "マーケティングチームは先週の木曜日に最終キャンペーン報告書を提出しました。"
+  },
+  {
+    "id": "p5_024",
+    "category": "時制",
+    "sentence": "By the time the guests arrived, the staff _______ all the tables.",
+    "choices": [
+      "set",
+      "will set",
+      "had set",
+      "sets"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "過去の一時点（arrived）より前に完了していた動作を表すため、過去完了形 had set が正解です。",
+    "translationJa": "来賓が到着する頃には、スタッフはすべてのテーブルを準備し終えていました。"
+  },
+  {
+    "id": "p5_025",
+    "category": "時制",
+    "sentence": "Ms. Kato _______ at the Kyoto branch for eight years before moving to Tokyo.",
+    "choices": [
+      "works",
+      "worked",
+      "will work",
+      "is working"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "東京へ異動する前の過去の期間（8年間）の出来事なので過去形 worked が適切です。",
+    "translationJa": "加藤さんは東京へ異動する前、京都支店で8年間働いていました。"
+  },
+  {
+    "id": "p5_026",
+    "category": "時制",
+    "sentence": "The board of directors _______ the annual budget at next Monday's meeting.",
+    "choices": [
+      "approved",
+      "will approve",
+      "has approved",
+      "approving"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "next Monday's meeting（来週月曜の会議）という未来の予定なので will approve を選びます。",
+    "translationJa": "取締役会は来週月曜日の会議で年間予算を承認する予定です。"
+  },
+  {
+    "id": "p5_027",
+    "category": "時制",
+    "sentence": "Right now, our IT technicians _______ a routine security check on the network.",
+    "choices": [
+      "perform",
+      "performed",
+      "are performing",
+      "will perform"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "Right now（たった今）があるため、現在進行形 are performing が正解です。",
+    "translationJa": "現在、当社のIT技術者がネットワークの定期セキュリティ点検を実施しています。"
+  },
+  {
+    "id": "p5_028",
+    "category": "時制",
+    "sentence": "Over the past five years, online grocery sales _______ dramatically.",
+    "choices": [
+      "grow",
+      "grew",
+      "have grown",
+      "will grow"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "Over the past five years（過去5年間にわたって）は現在完了形（have grown）の定番キーワードです。",
+    "translationJa": "過去5年間で、オンライン食料品販売は劇的に成長しました。"
+  },
+  {
+    "id": "p5_029",
+    "category": "時制",
+    "sentence": "By the end of next month, the construction crew _______ the new wing.",
+    "choices": [
+      "completes",
+      "completed",
+      "will have completed",
+      "has completed"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "By the end of next month（来月末までに）という未来の完了時点があるため、未来完了形 will have completed が正解です。",
+    "translationJa": "来月末までに、建設チームは新棟を完成させているでしょう。"
+  },
+  {
+    "id": "p5_030",
+    "category": "時制",
+    "sentence": "Please save your document before you _______ the application.",
+    "choices": [
+      "close",
+      "will close",
+      "closed",
+      "closing"
+    ],
+    "correctIndex": 0,
+    "explanationJa": "before 節（時を表す副詞節）の中では未来の動作でも現在形 close を使います。",
+    "translationJa": "アプリを閉じる前に書類を保存してください。"
+  },
+  {
+    "id": "p5_031",
+    "category": "前置詞",
+    "sentence": "All employees must complete the online survey _______ Friday afternoon.",
+    "choices": [
+      "by",
+      "until",
+      "while",
+      "during"
+    ],
+    "correctIndex": 0,
+    "explanationJa": "complete（完了する）は1回で終わる動作なので、提出期限を表す前置詞 by（〜までに）が正解です。",
+    "translationJa": "全社員は金曜日の午後までにオンライン調査を完了しなければなりません。"
+  },
+  {
+    "id": "p5_032",
+    "category": "前置詞",
+    "sentence": "The main conference room is closed _______ the renovation work.",
+    "choices": [
+      "while",
+      "although",
+      "during",
+      "unless"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "後ろが the renovation work（名詞句）だけなので前置詞を選びます。「〜の間」の during が正解です。",
+    "translationJa": "改装工事の間、メイン会議室は閉鎖されています。"
+  },
+  {
+    "id": "p5_033",
+    "category": "前置詞",
+    "sentence": "The reception desk remains open _______ 8:00 P.M. every weekday.",
+    "choices": [
+      "by",
+      "until",
+      "within",
+      "between"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "remains open（開いたままである）という継続状態なので、「〜までずっと」の until が正解です。",
+    "translationJa": "受付は平日毎日午後8時まで開いています。"
+  },
+  {
+    "id": "p5_034",
+    "category": "前置詞",
+    "sentence": "We guarantee a response to all support tickets _______ 24 hours.",
+    "choices": [
+      "within",
+      "until",
+      "among",
+      "despite"
+    ],
+    "correctIndex": 0,
+    "explanationJa": "「24時間以内に」という期間内を表す前置詞 within が正解です。",
+    "translationJa": "すべてのサポート問い合わせに対し24時間以内の返信を保証します。"
+  },
+  {
+    "id": "p5_035",
+    "category": "前置詞",
+    "sentence": "The new cafe is located right _______ the central train station.",
+    "choices": [
+      "between",
+      "among",
+      "opposite",
+      "during"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "「〜の向かい側に」を表す前置詞 opposite が後ろの名詞 the central train station とつながります。",
+    "translationJa": "その新しいカフェは中央駅のすぐ向かい側にあります。"
+  },
+  {
+    "id": "p5_036",
+    "category": "前置詞",
+    "sentence": "_______ the high cost, the team decided to buy the premium software.",
+    "choices": [
+      "Although",
+      "Despite",
+      "Unless",
+      "Because"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "後ろが the high cost（名詞句）のみなので、逆接の前置詞 Despite（〜にもかかわらず）が正解です。",
+    "translationJa": "高価格にもかかわらず、チームはプレミアムソフトを購入することに決めました。"
+  },
+  {
+    "id": "p5_037",
+    "category": "前置詞",
+    "sentence": "The annual charity run will take place _______ Sunday, November 8.",
+    "choices": [
+      "in",
+      "at",
+      "on",
+      "to"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "特定の曜日・日付の前には前置詞 on を使います。",
+    "translationJa": "年次チャリティーランは11月8日（日）に開催されます。"
+  },
+  {
+    "id": "p5_038",
+    "category": "前置詞",
+    "sentence": "Please divide the marketing budget equally _______ the three regional teams.",
+    "choices": [
+      "between",
+      "among",
+      "during",
+      "until"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "3つ以上（the three regional teams）の間で分けるときは among を使います（2つなら between）。",
+    "translationJa": "マーケティング予算を3つの地域チームに均等に配分してください。"
+  },
+  {
+    "id": "p5_039",
+    "category": "前置詞",
+    "sentence": "The train departs from Platform 4 _______ 7:45 A.M. sharp.",
+    "choices": [
+      "on",
+      "in",
+      "at",
+      "by"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "ピンポイントの時刻（7:45 A.M.）の前には前置詞 at を使います。",
+    "translationJa": "その列車は午前7時45分ちょうどに4番ホームから出発します。"
+  },
+  {
+    "id": "p5_040",
+    "category": "前置詞",
+    "sentence": "We received over two hundred applications _______ the open designer role.",
+    "choices": [
+      "for",
+      "until",
+      "during",
+      "despite"
+    ],
+    "correctIndex": 0,
+    "explanationJa": "application for 〜（〜への応募）という定番の前置詞コロケーションです。",
+    "translationJa": "募集中のデザイナー職に対し200件以上の応募がありました。"
+  },
+  {
+    "id": "p5_041",
+    "category": "接続詞",
+    "sentence": "_______ the rain was heavy, the outdoor event attracted many visitors.",
+    "choices": [
+      "Despite",
+      "Because of",
+      "During",
+      "Although"
+    ],
+    "correctIndex": 3,
+    "explanationJa": "後ろに the rain (S) + was (V) があるため接続詞が必要です。逆接の Although が正解です。",
+    "translationJa": "雨が激しかったにもかかわらず、屋外イベントは多くの来場者を集めました。"
+  },
+  {
+    "id": "p5_042",
+    "category": "接続詞",
+    "sentence": "The shipment was delayed _______ a sudden snowstorm in the north.",
+    "choices": [
+      "because",
+      "due to",
+      "even though",
+      "while"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "後ろが a sudden snowstorm（名詞句）のみなので、理由を表す前置詞句 due to が正解です。",
+    "translationJa": "北部での突然の吹雪のため、発送が遅れました。"
+  },
+  {
+    "id": "p5_043",
+    "category": "接続詞",
+    "sentence": "You may not enter the storage area _______ you are accompanied by a supervisor.",
+    "choices": [
+      "unless",
+      "despite",
+      "during",
+      "because of"
+    ],
+    "correctIndex": 0,
+    "explanationJa": "後ろに S+V があり、「監督者の同行がない限り」を表す接続詞 unless が正解です。",
+    "translationJa": "監督者の同行がない限り、倉庫エリアには立ち入れません。"
+  },
+  {
+    "id": "p5_044",
+    "category": "接続詞",
+    "sentence": "_______ Mr. Saito was giving the presentation, the projector suddenly shut off.",
+    "choices": [
+      "During",
+      "While",
+      "Despite",
+      "Due to"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "後ろに Mr. Saito (S) + was giving (V) があるため、「〜している間に」の接続詞 While が正解です。",
+    "translationJa": "斉藤さんがプレゼンをしている最中に、プロジェクターが突然切れました。"
+  },
+  {
+    "id": "p5_045",
+    "category": "接続詞",
+    "sentence": "Please let us know _______ you prefer a morning or an afternoon appointment.",
+    "choices": [
+      "whether",
+      "unless",
+      "despite",
+      "since"
+    ],
+    "correctIndex": 0,
+    "explanationJa": "whether A or B（AかBのどちらかを）の形で「午前と午後のどちらを希望するか」を表します。",
+    "translationJa": "午前と午後のどちらの面談をご希望かお知らせください。"
+  },
+  {
+    "id": "p5_046",
+    "category": "接続詞",
+    "sentence": "Both the accounting office _______ the HR department will move to the fifth floor.",
+    "choices": [
+      "or",
+      "nor",
+      "and",
+      "but"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "Both A and B（AもBも両方）の相関接続詞ペアです。and が正解です。",
+    "translationJa": "経理室も人事部も両方5階へ移動します。"
+  },
+  {
+    "id": "p5_047",
+    "category": "接続詞",
+    "sentence": "_______ the order is confirmed, we cannot change the shipping address.",
+    "choices": [
+      "Once",
+      "During",
+      "Despite",
+      "Without"
+    ],
+    "correctIndex": 0,
+    "explanationJa": "Once + S + V で「いったん〜すると」を表すTOEIC頻出の接続詞です。",
+    "translationJa": "いったん注文が確定すると、配送先住所は変更できません。"
+  },
+  {
+    "id": "p5_048",
+    "category": "接続詞",
+    "sentence": "We will hold the seminar in Room B _______ more than fifty people register.",
+    "choices": [
+      "because of",
+      "in case",
+      "despite",
+      "during"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "in case + S + V で「〜する場合に備えて・もし〜なら」を表します。",
+    "translationJa": "50人以上が登録する場合に備えて、セミナーはB室で開催します。"
+  },
+  {
+    "id": "p5_049",
+    "category": "接続詞",
+    "sentence": "The new printer is compact; _______, it prints faster than our old machine.",
+    "choices": [
+      "although",
+      "however",
+      "because",
+      "unless"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "セミコロンの後ろでカンマを伴って文をつなぐ接続副詞 however（しかしながら）が正解です。",
+    "translationJa": "新しいプリンターはコンパクトです。しかしながら、古い機械より速く印刷できます。"
+  },
+  {
+    "id": "p5_050",
+    "category": "接続詞",
+    "sentence": "Neither the flight crew _______ the passengers knew about the gate change.",
+    "choices": [
+      "and",
+      "or",
+      "nor",
+      "but"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "Neither A nor B（AもBも〜ない）の相関接続詞ペアなので nor が正解です。",
+    "translationJa": "乗務員も乗客もゲート変更のことを知りませんでした。"
+  },
+  {
+    "id": "p5_051",
+    "category": "代名詞",
+    "sentence": "Please make sure to bring _______ ID card to the seminar.",
+    "choices": [
+      "you",
+      "your",
+      "yours",
+      "yourself"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "後ろに名詞 ID card があるため、名詞を修飾できる所有格 your（あなたの）が正解です。",
+    "translationJa": "セミナーには必ずあなたのIDカードをお持ちください。"
+  },
+  {
+    "id": "p5_052",
+    "category": "代名詞",
+    "sentence": "Ms. Ito designed the entire brochure by _______.",
+    "choices": [
+      "she",
+      "her",
+      "hers",
+      "herself"
+    ],
+    "correctIndex": 3,
+    "explanationJa": "by + 再帰代名詞（by herself）で「彼女ひとりで（独力で）」という頻出イディオムです。",
+    "translationJa": "伊藤さんはそのパンフレット全体をひとりでデザインしました。"
+  },
+  {
+    "id": "p5_053",
+    "category": "代名詞",
+    "sentence": "The director praised the interns for _______ hard work on the launch.",
+    "choices": [
+      "they",
+      "them",
+      "their",
+      "theirs"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "後ろの名詞句 hard work を修飾するため、所有格 their が正解です。",
+    "translationJa": "部長は発売に向けたインターンたちの熱心な働きを称賛しました。"
+  },
+  {
+    "id": "p5_054",
+    "category": "代名詞",
+    "sentence": "_______ who wish to apply for the grant must submit a proposal by May 1.",
+    "choices": [
+      "They",
+      "Them",
+      "Those",
+      "Their"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "「〜する人々」を表す場合は関係代名詞 who と結びつく Those が正解です。",
+    "translationJa": "助成金への応募を希望する人々は5月1日までに企画書を提出する必要があります。"
+  },
+  {
+    "id": "p5_055",
+    "category": "代名詞",
+    "sentence": "Our new tablet is lighter than _______ made by competing brands.",
+    "choices": [
+      "that",
+      "those",
+      "it",
+      "them"
+    ],
+    "correctIndex": 0,
+    "explanationJa": "単数名詞 tablet の繰り返しを避けて後ろから修飾を受ける代名詞 that が正解です。",
+    "translationJa": "当社の新しいタブレットは競合ブランド製のものより軽量です。"
+  },
+  {
+    "id": "p5_056",
+    "category": "代名詞",
+    "sentence": "Please contact _______ if you notice any discrepancies on your statement.",
+    "choices": [
+      "we",
+      "our",
+      "us",
+      "ours"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "他動詞 contact の目的語の位置なので目的格の us が正解です。",
+    "translationJa": "明細に相違がある場合は当社までご連絡ください。"
+  },
+  {
+    "id": "p5_057",
+    "category": "代名詞",
+    "sentence": "The CEO _______ attended the ribbon-cutting ceremony in Fukuoka.",
+    "choices": [
+      "he",
+      "him",
+      "his",
+      "himself"
+    ],
+    "correctIndex": 3,
+    "explanationJa": "主語 The CEO を強調する再帰代名詞 himself（CEO自らが）が正解です。",
+    "translationJa": "CEO自らが福岡のテープカット式に出席しました。"
+  },
+  {
+    "id": "p5_058",
+    "category": "代名詞",
+    "sentence": "Every guest should check _______ own coat at the entrance cloakroom.",
+    "choices": [
+      "they",
+      "their",
+      "them",
+      "theirs"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "後ろの own coat を修飾する所有格 their（性別を特定しない単数・複数の所有格）が正解です。",
+    "translationJa": "すべての来賓は入口のクロークに各自のコートを預けてください。"
+  },
+  {
+    "id": "p5_059",
+    "category": "代名詞",
+    "sentence": "This laptop is mine, and the silver one on the table is _______.",
+    "choices": [
+      "your",
+      "you",
+      "yours",
+      "yourself"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "後ろに名詞がなく「あなたのもの」を表すため、所有代名詞 yours が正解です。",
+    "translationJa": "このノートPCは私のもので、テーブルの上の銀色のものがあなたのものです。"
+  },
+  {
+    "id": "p5_060",
+    "category": "代名詞",
+    "sentence": "Two team members helped _______ prepare for the client pitch.",
+    "choices": [
+      "another",
+      "other",
+      "each other",
+      "others"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "2人のメンバーが「お互いに」助け合うという意味なので each other が正解です。",
+    "translationJa": "2人のチームメンバーは顧客プレゼンの準備でお互いに助け合いました。"
+  },
+  {
+    "id": "p5_061",
+    "category": "受動態",
+    "sentence": "The updated price list will be _______ to all clients tomorrow.",
+    "choices": [
+      "send",
+      "sending",
+      "sent",
+      "sends"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "主語 The updated price list は「送られる」側なので、will be + 過去分詞 sent の受動態にします。",
+    "translationJa": "更新された価格表は明日、すべての顧客に送付されます。"
+  },
+  {
+    "id": "p5_062",
+    "category": "受動態",
+    "sentence": "All incoming packages are _______ by security before delivery.",
+    "choices": [
+      "inspect",
+      "inspecting",
+      "inspected",
+      "inspection"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "荷物は警備によって「検査される」側なので、are + 過去分詞 inspected が正解です。",
+    "translationJa": "届く荷物はすべて配達前に警備員によって検査されます。"
+  },
+  {
+    "id": "p5_063",
+    "category": "受動態",
+    "sentence": "The new museum is conveniently _______ five minutes from the station.",
+    "choices": [
+      "locate",
+      "locating",
+      "located",
+      "location"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "「〜に位置している」は be located 〜 の受動態表現を使います。",
+    "translationJa": "その新しい美術館は駅から徒歩5分の便利な場所にあります。"
+  },
+  {
+    "id": "p5_064",
+    "category": "受動態",
+    "sentence": "Due to bad weather, yesterday's ferry service was _______.",
+    "choices": [
+      "cancel",
+      "canceling",
+      "canceled",
+      "cancellation"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "フェリー便は「欠航にされた」側なので、was + 過去分詞 canceled が正解です。",
+    "translationJa": "悪天候のため、昨日のフェリー便は欠航となりました。"
+  },
+  {
+    "id": "p5_065",
+    "category": "受動態",
+    "sentence": "Guests are _______ to show photo identification at check-in.",
+    "choices": [
+      "require",
+      "requiring",
+      "required",
+      "requirement"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "be required to V（〜することを求められる）の定番受動態表現です。",
+    "translationJa": "宿泊客はチェックイン時に写真付き身分証明書の提示が求められます。"
+  },
+  {
+    "id": "p5_066",
+    "category": "受動態",
+    "sentence": "The conference hallway is currently being _______ and will reopen Monday.",
+    "choices": [
+      "paint",
+      "painting",
+      "painted",
+      "paints"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "be being + 過去分詞（進行形の受動態）で「今まさに塗装されている」を表します。",
+    "translationJa": "会議室の廊下は現在塗装中で、月曜日に再開します。"
+  },
+  {
+    "id": "p5_067",
+    "category": "受動態",
+    "sentence": "Over ten thousand tickets have already been _______ for the music festival.",
+    "choices": [
+      "sell",
+      "selling",
+      "sold",
+      "sells"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "have been + 過去分詞（現在完了の受動態）で「すでに販売された」を表します。",
+    "translationJa": "その音楽フェスではすでに1万枚以上のチケットが販売されました。"
+  },
+  {
+    "id": "p5_068",
+    "category": "受動態",
+    "sentence": "All employees were _______ with the clear layout of the new cafeteria.",
+    "choices": [
+      "please",
+      "pleasing",
+      "pleased",
+      "pleasure"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "be pleased with 〜（〜に満足している）の定型受動態イディオムです。",
+    "translationJa": "全社員が新しい社員食堂の分かりやすいレイアウトに満足していました。"
+  },
+  {
+    "id": "p5_069",
+    "category": "受動態",
+    "sentence": "The quarterly newsletter is _______ to subscribers every three months.",
+    "choices": [
+      "distribute",
+      "distributing",
+      "distributed",
+      "distribution"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "ニュースレターは購読者へ「配布される」側なので、is + 過去分詞 distributed が正解です。",
+    "translationJa": "季刊ニュースレターは3か月ごとに購読者へ配布されます。"
+  },
+  {
+    "id": "p5_070",
+    "category": "受動態",
+    "sentence": "Requests submitted after 5:00 P.M. will be _______ on the next business day.",
+    "choices": [
+      "process",
+      "processing",
+      "processed",
+      "processes"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "申請は「処理される」側なので、will be + 過去分詞 processed が正解です。",
+    "translationJa": "午後5時以降に提出された申請は翌営業日に処理されます。"
+  },
+  {
+    "id": "p5_071",
+    "category": "不定詞・動名詞",
+    "sentence": "Thank you for _______ the revised schedule so quickly.",
+    "choices": [
+      "send",
+      "sent",
+      "sending",
+      "to send"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "前置詞 for の後ろに動詞を置くときは動名詞（-ing）にします。sending が正解です。",
+    "translationJa": "改訂されたスケジュールを迅速に送っていただきありがとうございます。"
+  },
+  {
+    "id": "p5_072",
+    "category": "不定詞・動名詞",
+    "sentence": "The committee is considering _______ a new training center in Sendai.",
+    "choices": [
+      "open",
+      "to open",
+      "opened",
+      "opening"
+    ],
+    "correctIndex": 3,
+    "explanationJa": "consider は目的語に動名詞(-ing)をとる頻出動詞です。opening が正解です。",
+    "translationJa": "委員会は仙台に新しい研修センターを開設することを検討しています。"
+  },
+  {
+    "id": "p5_073",
+    "category": "不定詞・動名詞",
+    "sentence": "We look forward to _______ your team at the trade show next week.",
+    "choices": [
+      "meet",
+      "meeting",
+      "met",
+      "meets"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "look forward to の to は前置詞のため、後ろには動名詞 meeting が来ます。",
+    "translationJa": "来週の展示会で貴社チームにお会いできるのを楽しみにしております。"
+  },
+  {
+    "id": "p5_074",
+    "category": "不定詞・動名詞",
+    "sentence": "_______ save electricity, please turn off monitors before leaving.",
+    "choices": [
+      "In order to",
+      "Because",
+      "Despite",
+      "So that"
+    ],
+    "correctIndex": 0,
+    "explanationJa": "後ろに動詞の原形 save が続くため、目的を表す In order to（〜するために）が正解です。",
+    "translationJa": "節電のため、退社前にモニターの電源を切ってください。"
+  },
+  {
+    "id": "p5_075",
+    "category": "不定詞・動名詞",
+    "sentence": "The airline agreed _______ a full refund for the canceled flight.",
+    "choices": [
+      "provide",
+      "providing",
+      "to provide",
+      "provided"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "agree は後ろに to 不定詞をとります（agree to V = 〜することに同意する）。",
+    "translationJa": "航空会社は欠航便の全額返金を行うことに同意しました。"
+  },
+  {
+    "id": "p5_076",
+    "category": "不定詞・動名詞",
+    "sentence": "HR encourages all staff _______ in the wellness program.",
+    "choices": [
+      "participate",
+      "participating",
+      "to participate",
+      "participated"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "encourage + 人 + to V（人に〜するよう奨励する）の構文なので to participate が正解です。",
+    "translationJa": "人事部は全社員に健康増進プログラムへの参加を推奨しています。"
+  },
+  {
+    "id": "p5_077",
+    "category": "不定詞・動名詞",
+    "sentence": "Please avoid _______ confidential documents on shared desks.",
+    "choices": [
+      "leave",
+      "to leave",
+      "left",
+      "leaving"
+    ],
+    "correctIndex": 3,
+    "explanationJa": "avoid（避ける）は目的語に動名詞(-ing)のみをとる動詞です。leaving が正解です。",
+    "translationJa": "共有デスクに機密書類を置いたままにすることは避けてください。"
+  },
+  {
+    "id": "p5_078",
+    "category": "不定詞・動名詞",
+    "sentence": "You can confirm your attendance by _______ the link below.",
+    "choices": [
+      "click",
+      "clicked",
+      "clicking",
+      "to click"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "前置詞 by の後ろで「〜することによって」を表すため、動名詞 clicking が正解です。",
+    "translationJa": "下のリンクをクリックすることで出席を確定できます。"
+  },
+  {
+    "id": "p5_079",
+    "category": "不定詞・動名詞",
+    "sentence": "The vendor failed _______ the replacement parts before the deadline.",
+    "choices": [
+      "deliver",
+      "delivering",
+      "to deliver",
+      "delivered"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "fail to V（〜し損ねる、〜できない）の定番表現です。to deliver が正解です。",
+    "translationJa": "業者は期限までに交換部品を納品できませんでした。"
+  },
+  {
+    "id": "p5_080",
+    "category": "不定詞・動名詞",
+    "sentence": "Ms. Tanaka finished _______ the annual report an hour ahead of schedule.",
+    "choices": [
+      "write",
+      "to write",
+      "written",
+      "writing"
+    ],
+    "correctIndex": 3,
+    "explanationJa": "finish は目的語に動名詞(-ing)をとる動詞なので writing が正解です。",
+    "translationJa": "田中さんは予定より1時間早く年次報告書の執筆を終えました。"
+  },
+  {
+    "id": "p5_081",
+    "category": "分詞・関係詞",
+    "sentence": "Please read the _______ guidelines before installing the new app.",
+    "choices": [
+      "attach",
+      "attaching",
+      "attached",
+      "attachment"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "guidelines（ガイドライン）は「添付された」側なので過去分詞 attached が正解です。",
+    "translationJa": "新しいアプリをインストールする前に、添付されたガイドラインをお読みください。"
+  },
+  {
+    "id": "p5_082",
+    "category": "分詞・関係詞",
+    "sentence": "The consultant _______ led the workshop has twenty years of experience.",
+    "choices": [
+      "which",
+      "who",
+      "whose",
+      "where"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "先行詞が人（The consultant）で後ろに動詞 led が続くため、主格の関係代名詞 who が正解です。",
+    "translationJa": "ワークショップを主導したコンサルタントは20年の経験を持っています。"
+  },
+  {
+    "id": "p5_083",
+    "category": "分詞・関係詞",
+    "sentence": "Passengers _______ on Flight 108 should proceed to Gate 9 immediately.",
+    "choices": [
+      "travel",
+      "traveling",
+      "traveled",
+      "travels"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "Passengers が「搭乗して移動している（能動）」ため、現在分詞 traveling が後ろから修飾します。",
+    "translationJa": "108便にご搭乗のお客様は直ちに9番ゲートへお進みください。"
+  },
+  {
+    "id": "p5_084",
+    "category": "分詞・関係詞",
+    "sentence": "All equipment _______ from our store comes with a one-year warranty.",
+    "choices": [
+      "purchase",
+      "purchasing",
+      "purchased",
+      "purchases"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "equipment（機器）は「当店で購入された」側なので、過去分詞 purchased が後置修飾します。",
+    "translationJa": "当店で購入されたすべての機器には1年間の保証が付きます。"
+  },
+  {
+    "id": "p5_085",
+    "category": "分詞・関係詞",
+    "sentence": "We need a venue _______ can host both indoor and outdoor exhibitions.",
+    "choices": [
+      "who",
+      "where",
+      "which",
+      "whose"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "先行詞がモノ（a venue）で後ろに主語が欠けて動詞 can host が来ているため which が正解です。",
+    "translationJa": "屋内・屋外の両方の展示を開催できる会場が必要です。"
+  },
+  {
+    "id": "p5_086",
+    "category": "分詞・関係詞",
+    "sentence": "Customers _______ orders exceed 10,000 yen qualify for free express shipping.",
+    "choices": [
+      "who",
+      "which",
+      "whose",
+      "where"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "「顧客の注文（whose orders）」という所有関係を表す関係代名詞 whose が正解です。",
+    "translationJa": "注文金額が1万円を超えるお客様は無料の速達配送の対象になります。"
+  },
+  {
+    "id": "p5_087",
+    "category": "分詞・関係詞",
+    "sentence": "This is the building _______ our research laboratory was first established.",
+    "choices": [
+      "which",
+      "who",
+      "where",
+      "what"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "先行詞が場所（the building）で後ろが完全な文のため、関係副詞 where が正解です。",
+    "translationJa": "こちらが当社の研究所が最初に設立された建物です。"
+  },
+  {
+    "id": "p5_088",
+    "category": "分詞・関係詞",
+    "sentence": "The audience was deeply _______ by the keynote speaker's story.",
+    "choices": [
+      "inspire",
+      "inspiring",
+      "inspired",
+      "inspiration"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "主語が人（The audience）で「刺激を受けた」という感情を表すため過去分詞 inspired が正解です。",
+    "translationJa": "聴衆は基調講演者の話に深く感銘を受けました。"
+  },
+  {
+    "id": "p5_089",
+    "category": "分詞・関係詞",
+    "sentence": "The report contains _______ data on consumer habits in rural areas.",
+    "choices": [
+      "interest",
+      "interested",
+      "interesting",
+      "interestingly"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "data（データ＝モノ）が「興味を引く・面白い」という意味なので現在分詞形容詞 interesting が正解です。",
+    "translationJa": "その報告書には地方部の消費者習慣に関する興味深いデータが含まれています。"
+  },
+  {
+    "id": "p5_090",
+    "category": "分詞・関係詞",
+    "sentence": "Please let me know _______ we should prioritize for tomorrow's launch.",
+    "choices": [
+      "that",
+      "what",
+      "which",
+      "who"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "先行詞がなく「何を優先すべきか」を表す関係代名詞/疑問詞 what が正解です。",
+    "translationJa": "明日の発売に向けて何を優先すべきか教えてください。"
+  },
+  {
+    "id": "p5_091",
+    "category": "比較・一致・仮定法",
+    "sentence": "_______ you need any help with registration, please email our support desk.",
+    "choices": [
+      "Should",
+      "Would",
+      "Could",
+      "Might"
+    ],
+    "correctIndex": 0,
+    "explanationJa": "If you should need ... から If を省略して倒置した定型表現。文頭には Should が入ります。",
+    "translationJa": "万が一登録でお困りのことがあれば、サポートデスクまでメールしてください。"
+  },
+  {
+    "id": "p5_092",
+    "category": "比較・一致・仮定法",
+    "sentence": "The updated model runs much _______ than last year's version.",
+    "choices": [
+      "quiet",
+      "quieter",
+      "quietest",
+      "quietly"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "much（比較級強調）と後ろの than があるため、比較級 quieter が正解です。",
+    "translationJa": "改良モデルは昨年のバージョンよりずっと静かに動作します。"
+  },
+  {
+    "id": "p5_093",
+    "category": "比較・一致・仮定法",
+    "sentence": "Each of the training modules _______ approximately thirty minutes to finish.",
+    "choices": [
+      "take",
+      "takes",
+      "taking",
+      "taken"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "Each of + 複数名詞は常に単数扱いになるため、三人称単数現在の takes が正解です。",
+    "translationJa": "各研修モジュールは完了までに約30分かかります。"
+  },
+  {
+    "id": "p5_094",
+    "category": "比較・一致・仮定法",
+    "sentence": "The number of remote workers in our firm _______ doubled since 2023.",
+    "choices": [
+      "have",
+      "has",
+      "are",
+      "were"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "The number of 〜（〜の数）は単数扱いなので、現在完了の助動詞 has が正解です。",
+    "translationJa": "当社のリモートワーカーの数は2023年以来2倍になりました。"
+  },
+  {
+    "id": "p5_095",
+    "category": "比較・一致・仮定法",
+    "sentence": "Please reply as _______ as possible so we can finalize the seating chart.",
+    "choices": [
+      "quick",
+      "quicker",
+      "quickly",
+      "quickest"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "動詞 reply を修飾し as ... as possible の間に入るのは副詞の原級 quickly です。",
+    "translationJa": "座席表を確定できるよう、できるだけ早くご返信ください。"
+  },
+  {
+    "id": "p5_096",
+    "category": "比較・一致・仮定法",
+    "sentence": "This is one of the most _______ marketing campaigns we have ever run.",
+    "choices": [
+      "success",
+      "succeed",
+      "successful",
+      "successfully"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "one of the most + 形容詞 + 複数名詞 の最上級構文です。形容詞 successful が正解です。",
+    "translationJa": "これは私たちがこれまでに実施した中で最も成功したキャンペーンの1つです。"
+  },
+  {
+    "id": "p5_097",
+    "category": "比較・一致・仮定法",
+    "sentence": "If the supplier _______ lower rates, we would place a larger order.",
+    "choices": [
+      "offers",
+      "offered",
+      "will offer",
+      "has offered"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "主節が would place（仮定法過去）のため、If節は過去形 offered が正解です。",
+    "translationJa": "もし仕入先がより低い価格を提示してくれれば、もっと大きな注文を出すのですが。"
+  },
+  {
+    "id": "p5_098",
+    "category": "比較・一致・仮定法",
+    "sentence": "A number of senior analysts _______ attending the global finance forum.",
+    "choices": [
+      "is",
+      "was",
+      "are",
+      "has"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "A number of + 複数名詞（多くの〜）は複数扱いになるため are が正解です。",
+    "translationJa": "多くのシニアアナリストが国際金融フォーラムに出席しています。"
+  },
+  {
+    "id": "p5_099",
+    "category": "比較・一致・仮定法",
+    "sentence": "The new downtown branch is _______ larger than our original office.",
+    "choices": [
+      "very",
+      "far",
+      "too",
+      "many"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "比較級 larger を強調できるのは far（はるかに）です。very は比較級を直接修飾できません。",
+    "translationJa": "新しい都心支店は元のオフィスよりはるかに広いです。"
+  },
+  {
+    "id": "p5_100",
+    "category": "比較・一致・仮定法",
+    "sentence": "_______ the team checked the address earlier, the package would not have been returned.",
+    "choices": [
+      "Have",
+      "Were",
+      "Did",
+      "Had"
+    ],
+    "correctIndex": 3,
+    "explanationJa": "If the team had checked ... の If 省略倒置形（Had + S + 過去分詞）です。Had が正解です。",
+    "translationJa": "もしチームがもっと早く住所を確認していれば、荷物は返送されなかったでしょう。"
   }
 ]

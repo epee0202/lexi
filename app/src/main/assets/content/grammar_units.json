@@ -16,7 +16,7 @@
       },
       {
         "heading": "TOEICで役立つ語尾（接尾辞）",
-        "body": "単語の意味が分からなくても、語尾を見るだけで品詞を判断できます。\n・名詞: -tion / -ment / -ness / -ity\n・形容詞: -ive / -al / -ful / -able\n・副詞: 形容詞 + -ly",
+        "body": "単語の意味が分からなくても、語尾を見るだけで品詞を判断できます。\n・名詞: -tion / -ment / -ness / -ity / -ance\n・形容詞: -ive / -al / -ful / -able / -ous\n・副詞: 形容詞 + -ly",
         "exampleEn": "We need a clear decision immediately.",
         "exampleJa": "私たちはすぐに明確な決定が必要です。",
         "tip": "decision（-sion＝名詞）、immediately（-ly＝副詞）のように形で瞬時に判別できます。"
@@ -65,16 +65,28 @@
         ],
         "correctIndex": 3,
         "explanationJa": "所有格 your + 形容詞 quick の後ろには名詞が来ます。名詞形の response（返答）が正解です。"
+      },
+      {
+        "id": "gram_pos_q4",
+        "prompt": "The updated manual is _______ useful for new employees.",
+        "choices": [
+          "extreme",
+          "extremely",
+          "extremity",
+          "extremes"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "後ろの形容詞 useful を修飾できるのは副詞です。extremely（非常に）が正解です。"
       }
     ]
   },
   {
     "id": "grammar_svo",
     "order": 2,
-    "title": "SVOの語順と文の骨格",
+    "title": "SVOの語順と文型",
     "subtitle": "英語は「誰が＋どうする＋何を」の語順が命",
     "levelTag": "超基礎・長文の土台",
-    "summary": "主語(S)・動詞(V)・目的語(O)の骨格をつかむと、長いビジネス英文も迷わず読めます。",
+    "summary": "主語(S)・動詞(V)・目的語(O)・補語(C)の骨格をつかむと、長いビジネス英文も迷わず読めます。",
     "cards": [
       {
         "heading": "基本は S（主語）＋ V（動詞）＋ O（目的語）",
@@ -91,11 +103,11 @@
         "tip": "骨格は The team finished the project だけ。修飾語を切り分ける習慣をつけましょう。"
       },
       {
-        "heading": "「〜に〜を」を並べる SVOO と SVOC",
-        "body": "ビジネス英語では「動詞 + 人 + モノ」（send us an email）や「動詞 + O + 状態」（keep the room clean）の語順も頻出です。語順そのものが意味を作ります。",
+        "heading": "TOEIC頻出の SVOO と SVOC",
+        "body": "・SVOO: 動詞 + 人 + モノ（send me an email）\n・SVOC: 動詞 + O + 状態(形容詞)（keep the room clean, make the process easier, find the tool useful）",
         "exampleEn": "Please send me the updated file.",
         "exampleJa": "更新されたファイルを私に送ってください。",
-        "tip": "send + 人(me) + モノ(the updated file) の語順はTOEICメール問題で毎日出会います。"
+        "tip": "keep / make / find / leave + O + 形容詞(C) は Part 5 の超頻出パターンです。"
       }
     ],
     "questions": [
@@ -134,13 +146,25 @@
         ],
         "correctIndex": 2,
         "explanationJa": "keep + O + C（OをCの状態に保つ）の形です。Cには状態を表す形容詞 clean（清潔な）が入ります。"
+      },
+      {
+        "id": "gram_svo_q4",
+        "prompt": "Many customers found the online checkout process very _______.",
+        "choices": [
+          "convenience",
+          "convenient",
+          "conveniently",
+          "conveniences"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "find + O + C（OがCだとわかる）のSVOC構文です。補語Cには形容詞 convenient（便利な）が入ります。"
       }
     ]
   },
   {
     "id": "grammar_tense",
     "order": 3,
-    "title": "時制のキホンと使い分け",
+    "title": "時制のキホンと現在完了",
     "subtitle": "現在・過去・未来・現在完了をキーワードで攻略",
     "levelTag": "基礎〜600点レベル",
     "summary": "時制問題は文中の「時を表すキーワード」（yesterday, next week, since など）がヒントになります。",
@@ -157,14 +181,14 @@
         "body": "現在完了形は「過去から現在までのつながり」を表します。特に「ずっと〜している（継続）」「もう〜した（完了）」の2つがTOEICでよく問われます。",
         "exampleEn": "Mr. Kenji has worked here since 2022.",
         "exampleJa": "健二さんは2022年からずっとここで働いています。",
-        "tip": "since（〜以来）や for + 期間（〜の間）を見たら現在完了形を疑いましょう。"
+        "tip": "since（〜以来）や for + 期間（〜の間）、recently / already を見たら現在完了形を疑いましょう。"
       },
       {
-        "heading": "未来を表す表現と注意点",
-        "body": "will + 動詞の原形 だけでなく、be going to 〜 も未来を表します。また、when や if の中では未来のことでも現在形を使うルール（時・条件の副詞節）はTOEIC頻出です。",
+        "heading": "時・条件の副詞節は未来でも現在形",
+        "body": "when / as soon as / before / until / if の節の中では、未来の予定であっても will を使わず現在形にするのが英語のルールです。",
         "exampleEn": "I will call you when the package arrives.",
         "exampleJa": "荷物が届いたらあなたに電話します。",
-        "tip": "when the package will arrive ではなく arrives（現在形）にするのがポイントです。"
+        "tip": "when the package will arrive は誤り。arrives（現在形）が正解です。"
       }
     ],
     "questions": [
@@ -203,6 +227,18 @@
         ],
         "correctIndex": 0,
         "explanationJa": "as soon as（〜するとすぐに）は時を表す節なので、未来の内容でも現在形 arrives を使います。"
+      },
+      {
+        "id": "gram_tense_q4",
+        "prompt": "Our branch office _______ a new accounting system next quarter.",
+        "choices": [
+          "introduced",
+          "introduces",
+          "will introduce",
+          "has introduced"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "next quarter（来四半期）という未来の予定を示す語句があるため、未来形 will introduce を選びます。"
       }
     ]
   },
@@ -229,8 +265,8 @@
         "tip": "「提出する（submit）」は完了動作なので by。「営業している（open）」は継続なので until を使います。"
       },
       {
-        "heading": "TOEIC定番: during / despite / within",
-        "body": "・during + 名詞（〜の間）\n・despite + 名詞（〜にもかかわらず）\n・within + 期間（〜以内に）\nいずれも後ろに「主語＋動詞」ではなく名詞が来る点が重要です。",
+        "heading": "TOEIC定番: during / despite / within / regarding",
+        "body": "・during + 名詞（〜の間）\n・despite + 名詞（〜にもかかわらず）\n・within + 期間（〜以内に）\n・regarding / concerning + 名詞（〜に関して）",
         "exampleEn": "We will reply within two business days.",
         "exampleJa": "2営業日以内に返信いたします。",
         "tip": "空欄の後ろが名詞句だけなら前置詞、S+Vなら接続詞を選ぶのがTOEICの王道です。"
@@ -272,6 +308,18 @@
         ],
         "correctIndex": 3,
         "explanationJa": "後ろが the presentation（名詞句）のみなので前置詞が必要です。「〜の間」を意味する during が正解です。"
+      },
+      {
+        "id": "gram_prep_q4",
+        "prompt": "If you have any questions _______ your invoice, please call billing.",
+        "choices": [
+          "regarding",
+          "between",
+          "until",
+          "among"
+        ],
+        "correctIndex": 0,
+        "explanationJa": "「請求書に関する質問」を表すため、〜に関してを意味する前置詞 regarding が正解です。"
       }
     ]
   },
@@ -298,11 +346,11 @@
         "tip": "Although の後ろに the ticket (S) + was (V) があるので接続詞が正解です。"
       },
       {
-        "heading": "条件の接続詞: if と unless",
-        "body": "・if: もし〜ならば\n・unless: もし〜でない限り（= if ... not）\nunless はすでに否定の意味を含むため、後ろに not を重ねないのがポイントです。",
+        "heading": "条件の接続詞: if と unless、相関接続詞",
+        "body": "・unless: もし〜でない限り（= if ... not）\n・both A and B（AもBも）\n・either A or B（AかBのどちらか）\n・neither A nor B（AもBも〜ない）",
         "exampleEn": "You cannot enter the lab unless you have a pass.",
         "exampleJa": "通行証がない限り、研究室には入れません。",
-        "tip": "ビジネス案内文で『〜しない限り』は unless がよく使われます。"
+        "tip": "either を見たら or、neither を見たら nor、both を見たら and をペアで選びましょう。"
       }
     ],
     "questions": [
@@ -341,6 +389,828 @@
         ],
         "correctIndex": 0,
         "explanationJa": "後ろに you (S) + contact (V) があり、「1時間以内に連絡しない限りキャンセルできない」という条件を表す unless が正解です。"
+      },
+      {
+        "id": "gram_conj_q4",
+        "prompt": "Customers can pay by either credit card _______ bank transfer.",
+        "choices": [
+          "and",
+          "nor",
+          "or",
+          "but"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "either A or B（AかBのどちらか）の相関接続詞ペアです。or が正解です。"
+      }
+    ]
+  },
+  {
+    "id": "grammar_pronoun",
+    "order": 6,
+    "title": "代名詞と格変化",
+    "subtitle": "主格・所有格・目的格・再帰代名詞を確実に得点",
+    "levelTag": "超基礎・確実に取れる",
+    "summary": "代名詞問題は「空欄が文の中で主語・名詞の前・目的語のどれか」を見れば数秒で解けます。",
+    "cards": [
+      {
+        "heading": "4つの格の基本ルール",
+        "body": "・主格 (he / they): 動詞の前の主語\n・所有格 (his / their): 後ろに必ず名詞が来る（their office）\n・目的格 (him / them): 動詞や前置詞の後ろ（contact them）\n・所有代名詞 (his / theirs): 「〜のもの」で単独で名詞になる",
+        "exampleEn": "Please submit your form before the deadline.",
+        "exampleJa": "締め切り前にあなたの申請書を提出してください。",
+        "tip": "空欄の直後に名詞があれば所有格（your / our / their など）が最有力です。"
+      },
+      {
+        "heading": "再帰代名詞（-self / -selves）の2大用法",
+        "body": "① 主語と目的語が同じ人（She introduced herself.）\n② by + 再帰代名詞 =「ひとりで、独力で」（by himself / by themselves）\n③ 強調用法（The CEO himself attended. = CEO自身が）",
+        "exampleEn": "Mr. Sato repaired the printer by himself.",
+        "exampleJa": "佐藤さんはひとりでプリンターを修理しました。",
+        "tip": "空欄の前に by があったら再帰代名詞（himself / herself / themselves）をすぐ疑いましょう。"
+      },
+      {
+        "heading": "TOEIC定番: those who 〜 と each other",
+        "body": "・those who + 動詞 =「〜する人々」（複数扱い）\n・anyone who + 動詞 =「〜する人は誰でも」（単数扱い）\n・one / ones: 前に出た名詞の繰り返しを避ける代名詞",
+        "exampleEn": "Those who wish to join must register online.",
+        "exampleJa": "参加を希望する人々はオンライン登録が必要です。",
+        "tip": "TOEICの案内文で「〜する人々」は people ではなく those who を使うのが定番です。"
+      }
+    ],
+    "questions": [
+      {
+        "id": "gram_pron_q1",
+        "prompt": "The regional managers will present _______ sales forecasts tomorrow.",
+        "choices": [
+          "they",
+          "them",
+          "their",
+          "theirs"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "後ろに名詞句 sales forecasts があるため、名詞を修飾する所有格 their が正解です。"
+      },
+      {
+        "id": "gram_pron_q2",
+        "prompt": "Ms. Chen designed the entire website layout by _______.",
+        "choices": [
+          "she",
+          "her",
+          "hers",
+          "herself"
+        ],
+        "correctIndex": 3,
+        "explanationJa": "by + 再帰代名詞で「独力で、ひとりで」を表します。主語が Ms. Chen なので herself が正解です。"
+      },
+      {
+        "id": "gram_pron_q3",
+        "prompt": "_______ who arrive late should enter through the side door.",
+        "choices": [
+          "They",
+          "Them",
+          "Those",
+          "Their"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "関係代名詞 who と組み合わせて「〜する人々」を表す場合は Those who を使います。"
+      },
+      {
+        "id": "gram_pron_q4",
+        "prompt": "If the client calls, please transfer _______ directly to extension 204.",
+        "choices": [
+          "he",
+          "his",
+          "him",
+          "himself"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "他動詞 transfer（取り次ぐ）の目的語の位置なので、目的格の him が正解です。"
+      }
+    ]
+  },
+  {
+    "id": "grammar_agreement",
+    "order": 7,
+    "title": "主語と動詞の一致",
+    "subtitle": "単数・複数とTOEICのひっかけ主語を見抜く",
+    "levelTag": "基礎〜650点頻出",
+    "summary": "主語が単数なら動詞に -s（または is/has）、複数なら原形（are/have）。修飾語に惑わされないのがコツです。",
+    "cards": [
+      {
+        "heading": "前置詞句の後ろの名詞にだまされない",
+        "body": "A of B の形では、本当の主語は A です。of の後ろが複数でも、A が単数なら動詞は単数形にします。",
+        "exampleEn": "The list of participants is on the desk.",
+        "exampleJa": "参加者のリストは机の上にあります。",
+        "tip": "participants（複数）に釣られて are にしないこと！本当の主語は単数の The list です。"
+      },
+      {
+        "heading": "each / every は必ず単数扱い",
+        "body": "each（それぞれの）や every（すべての）がつく名詞は、意味が複数っぽくても文法上は常に単数扱いです。each of + 複数名詞 も単数動詞をとります。",
+        "exampleEn": "Every employee has access to the training portal.",
+        "exampleJa": "すべての社員が研修ポータルにアクセスできます。",
+        "tip": "Every / Each / Everyone / Anyone を見たら単数動詞（is / has / -s）を選びます。"
+      },
+      {
+        "heading": "a number of（複数）vs the number of（単数）",
+        "body": "・a number of + 複数名詞 =「たくさんの〜」→ 複数動詞 (are)\n・the number of + 複数名詞 =「〜の数」→ 単数動詞 (is)",
+        "exampleEn": "The number of online orders has increased.",
+        "exampleJa": "オンライン注文の数は増加しました。",
+        "tip": "the number（その数）が主語なので単数、a number of（多くの）は many と同じで複数扱いです。"
+      }
+    ],
+    "questions": [
+      {
+        "id": "gram_agree_q1",
+        "prompt": "The price of these printers _______ dropped significantly this year.",
+        "choices": [
+          "have",
+          "has",
+          "are",
+          "were"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "本当の主語は単数の The price（価格）なので、単数用の助動詞 has が正解です。"
+      },
+      {
+        "id": "gram_agree_q2",
+        "prompt": "Each of the conference rooms _______ equipped with a projector.",
+        "choices": [
+          "is",
+          "are",
+          "were",
+          "be"
+        ],
+        "correctIndex": 0,
+        "explanationJa": "Each of + 複数名詞 は常に単数扱いになるため、動詞は is を選びます。"
+      },
+      {
+        "id": "gram_agree_q3",
+        "prompt": "A number of local businesses _______ participating in the trade fair.",
+        "choices": [
+          "is",
+          "was",
+          "are",
+          "has"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "A number of + 複数名詞は「多くの〜」という意味で複数扱いとなるため、are が正解です。"
+      },
+      {
+        "id": "gram_agree_q4",
+        "prompt": "The number of subscribers to our newsletter _______ growing steadily.",
+        "choices": [
+          "are",
+          "were",
+          "have",
+          "is"
+        ],
+        "correctIndex": 3,
+        "explanationJa": "The number of + 複数名詞は「〜の数」を表し単数扱いになるため、is が正解です。"
+      }
+    ]
+  },
+  {
+    "id": "grammar_passive",
+    "order": 8,
+    "title": "受動態（受け身）の使い方",
+    "subtitle": "「〜する」か「〜される」かを目的語の有無で判別",
+    "levelTag": "基礎〜650点最頻出",
+    "summary": "空欄の後ろに目的語（名詞）がなければ受動態（be + 過去分詞）を疑うのがTOEICの鉄則です。",
+    "cards": [
+      {
+        "heading": "受動態の基本形: be動詞 + 過去分詞",
+        "body": "主語が「動作をされる側」のとき、be + 過去分詞（p.p.）を使います。\n・現在: is sent（送られる）\n・過去: was canceled（中止された）\n・未来: will be held（開催される）\n・完了: has been updated（更新された）",
+        "exampleEn": "The annual conference will be held in Osaka.",
+        "exampleJa": "年次会議は大阪で開催されます。",
+        "tip": "会議は自分で開くのではなく「開催される」ので will be held にします。"
+      },
+      {
+        "heading": "後ろに目的語(O)があるかで瞬時に判別",
+        "body": "他動詞の後ろに目的語（名詞）があれば能動態、目的語がなく前置詞（in/by/to など）やピリオドが来ていれば受動態になるケースがほとんどです。",
+        "exampleEn": "All invoices were checked by the accounting team.",
+        "exampleJa": "すべての請求書は経理チームによって確認されました。",
+        "tip": "空欄の直後に by / to / at などの前置詞があるときは受動態の可能性大！"
+      },
+      {
+        "heading": "by 以外の前置詞を使う頻出受動態",
+        "body": "TOEICではイディオム的な受動態表現がよく出ます。\n・be located in/near（〜に位置している）\n・be pleased with（〜に満足している）\n・be required to V（〜することを求められる）\n・be scheduled to V（〜する予定である）",
+        "exampleEn": "Passengers are required to show a boarding pass.",
+        "exampleJa": "乗客は搭乗券の提示を求められます。",
+        "tip": "be required to / be expected to / be scheduled to はセットで覚えましょう。"
+      }
+    ],
+    "questions": [
+      {
+        "id": "gram_pass_q1",
+        "prompt": "The updated policy handbook will be _______ to all staff next week.",
+        "choices": [
+          "distribute",
+          "distributing",
+          "distributed",
+          "distributes"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "主語ハンドブックは「配布される」側なので、will be + 過去分詞 distributed の受動態にします。"
+      },
+      {
+        "id": "gram_pass_q2",
+        "prompt": "The new research center is conveniently _______ near the central station.",
+        "choices": [
+          "locate",
+          "locating",
+          "location",
+          "located"
+        ],
+        "correctIndex": 3,
+        "explanationJa": "「〜に位置している」は be located near ... の受動態表現を使います。"
+      },
+      {
+        "id": "gram_pass_q3",
+        "prompt": "All workshop participants are _______ to bring a laptop computer.",
+        "choices": [
+          "require",
+          "requiring",
+          "required",
+          "requirement"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "be required to V（〜することを求められる）の形。過去分詞 required が正解です。"
+      },
+      {
+        "id": "gram_pass_q4",
+        "prompt": "The broken elevator has already been _______ by the maintenance crew.",
+        "choices": [
+          "repair",
+          "repaired",
+          "repairing",
+          "repairs"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "has been + 過去分詞（現在完了の受動態）で「すでに修理された」を表します。"
+      }
+    ]
+  },
+  {
+    "id": "grammar_modal",
+    "order": 9,
+    "title": "助動詞とビジネス表現",
+    "subtitle": "must・should・may・can と後ろに来る動詞の形",
+    "levelTag": "超基礎〜600点",
+    "summary": "助動詞の後ろは必ず「動詞の原形」！意味のニュアンスと丁寧表現を押さえましょう。",
+    "cards": [
+      {
+        "heading": "絶対ルール: 助動詞 + 動詞の原形",
+        "body": "will / can / may / must / should / would / could の後ろは、主語が三人称単数でも必ず「動詞の原形」になります。副詞が間に入ることもあります（will probably arrive）。",
+        "exampleEn": "Employees must wear safety helmets in the factory.",
+        "exampleJa": "従業員は工場内で安全ヘルメットを着用しなければなりません。",
+        "tip": "助動詞 + [副詞] + 動詞の原形 の形は Part 5 の定番です。"
+      },
+      {
+        "heading": "義務・アドバイス・許可の使い分け",
+        "body": "・must / have to: 〜しなければならない（強い義務・規則）\n・should: 〜すべきだ（推奨・アドバイス）\n・may / can: 〜してもよい、〜できる（許可・可能）\n・may not / must not: 〜してはいけない（禁止）",
+        "exampleEn": "Visitors may park in the north lot free of charge.",
+        "exampleJa": "来訪者は北側駐車場に無料で駐車できます。",
+        "tip": "社内規定や案内文では must / should / may が頻繁に登場します。"
+      },
+      {
+        "heading": "ビジネスの丁寧な依頼と希望",
+        "body": "・Would you please + 原形? / Could you + 原形?（〜していただけますか）\n・would like to + 原形（〜したいのですが = want to の丁寧版）",
+        "exampleEn": "I would like to confirm our appointment for Friday.",
+        "exampleJa": "金曜日の面会予定を確認させていただきたいです。",
+        "tip": "would like to の後ろも必ず動詞の原形が来ます。"
+      }
+    ],
+    "questions": [
+      {
+        "id": "gram_mod_q1",
+        "prompt": "All guests must _______ at the front desk before entering the office.",
+        "choices": [
+          "register",
+          "registers",
+          "registered",
+          "registering"
+        ],
+        "correctIndex": 0,
+        "explanationJa": "助動詞 must の後ろには必ず動詞の原形が来ます。register が正解です。"
+      },
+      {
+        "id": "gram_mod_q2",
+        "prompt": "The new subway line will greatly _______ commuting times for staff.",
+        "choices": [
+          "reduces",
+          "reduced",
+          "reducing",
+          "reduce"
+        ],
+        "correctIndex": 3,
+        "explanationJa": "will + 副詞(greatly) + 動詞の原形 の語順になります。原形の reduce が正解です。"
+      },
+      {
+        "id": "gram_mod_q3",
+        "prompt": "Customers _______ keep their receipts in case they need an exchange.",
+        "choices": [
+          "should",
+          "have",
+          "are",
+          "did"
+        ],
+        "correctIndex": 0,
+        "explanationJa": "後ろに動詞の原形 keep があり、「交換が必要な場合に備えてレシートを保管すべき」を表す should が正解です。"
+      },
+      {
+        "id": "gram_mod_q4",
+        "prompt": "I would like to _______ you for your continued support.",
+        "choices": [
+          "thanks",
+          "thanked",
+          "thank",
+          "thanking"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "would like to + 動詞の原形（〜したい）の形なので、原形の thank が正解です。"
+      }
+    ]
+  },
+  {
+    "id": "grammar_infinitive",
+    "order": 10,
+    "title": "不定詞（to + 動詞の原形）",
+    "subtitle": "「〜するために」「〜すること」と頻出動詞パターン",
+    "levelTag": "基礎〜700点頻出",
+    "summary": "TOEICでは目的を表す「(in order) to + 原形」と、目的語に to V をとる動詞が頻出です。",
+    "cards": [
+      {
+        "heading": "目的を表す「to + 動詞の原形」（〜するために）",
+        "body": "文頭や文末に「To + 原形」や「In order to + 原形」を置くと、「〜するために」という目的を表します。ビジネス英文で最もよく使われる用法です。",
+        "exampleEn": "To improve efficiency, we upgraded the servers.",
+        "exampleJa": "効率を高めるために、私たちはサーバーをアップグレードしました。",
+        "tip": "「〜するために」の意味なら In order to + 原形 / To + 原形 を選びましょう。"
+      },
+      {
+        "heading": "to 不定詞を後ろにとる頻出動詞",
+        "body": "これから行う未来志向の動詞は後ろに to V をとります。\n・decide to V（〜すると決める）\n・plan to V（〜する予定だ）\n・agree to V（〜することに同意する）\n・fail to V（〜し損ねる）\n・offer to V（〜すると申し出る）",
+        "exampleEn": "The board decided to expand into the European market.",
+        "exampleJa": "取締役会は欧州市場へ進出することを決定しました。",
+        "tip": "decide / plan / expect / hope / promise + to V はセットで暗記！"
+      },
+      {
+        "heading": "動詞 + 人 + to V のビジネス定番",
+        "body": "「人に〜するよう頼む・促す・許可する」パターンは Part 5/6/7 すべてで頻出です。\n・ask / tell / advise / encourage / allow / remind + 人 + to V",
+        "exampleEn": "We encourage all employees to take annual leave.",
+        "exampleJa": "私たちは全社員に年次休暇を取るよう推奨しています。",
+        "tip": "encourage / allow / ask + 人 の後ろに空欄があれば to + 原形 を選びましょう。"
+      }
+    ],
+    "questions": [
+      {
+        "id": "gram_inf_q1",
+        "prompt": "_______ reduce paper waste, all pay stubs will be sent electronically.",
+        "choices": [
+          "In order to",
+          "Because",
+          "Despite",
+          "For"
+        ],
+        "correctIndex": 0,
+        "explanationJa": "後ろに動詞の原形 reduce があり、「紙ごみを減らすために」という目的を表す In order to が正解です。"
+      },
+      {
+        "id": "gram_inf_q2",
+        "prompt": "The two companies agreed _______ a joint research facility.",
+        "choices": [
+          "build",
+          "building",
+          "to build",
+          "built"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "agree は後ろに to 不定詞をとる動詞です（agree to V = 〜することに同意する）。"
+      },
+      {
+        "id": "gram_inf_q3",
+        "prompt": "The supervisor reminded the team _______ the final draft by noon.",
+        "choices": [
+          "submit",
+          "submitting",
+          "submitted",
+          "to submit"
+        ],
+        "correctIndex": 3,
+        "explanationJa": "remind + 人 + to V（人に〜するよう思い出させる・念押しする）の形なので to submit が正解です。"
+      },
+      {
+        "id": "gram_inf_q4",
+        "prompt": "Our company plans _______ twenty additional customer support agents.",
+        "choices": [
+          "to hire",
+          "hiring",
+          "hired",
+          "hire"
+        ],
+        "correctIndex": 0,
+        "explanationJa": "plan は後ろに to 不定詞をとります（plan to V = 〜する予定だ）。"
+      }
+    ]
+  },
+  {
+    "id": "grammar_gerund",
+    "order": 11,
+    "title": "動名詞（〜ing）のルール",
+    "subtitle": "前置詞の後ろと動名詞をとるTOEIC頻出動詞",
+    "levelTag": "600〜700点最頻出",
+    "summary": "「前置詞の後ろは必ず -ing」と「consider / avoid / finish + -ing」は鉄板の得点源です。",
+    "cards": [
+      {
+        "heading": "前置詞の後ろに動詞を置くなら必ず -ing",
+        "body": "before / after / without / by / for / about / in などの前置詞の後ろは名詞しか置けません。動詞を置きたいときは動名詞（-ing）に変えます。",
+        "exampleEn": "Thank you for attending today's seminar.",
+        "exampleJa": "本日のセミナーにご出席いただきありがとうございます。",
+        "tip": "for attend はNG！前置詞 + -ing（for attending / by clicking / without calling）が正解です。"
+      },
+      {
+        "heading": "動名詞(-ing)を目的語にとる頻出動詞",
+        "body": "TOEICで非常によく問われる「後ろに to V ではなく -ing をとる動詞」:\n・consider -ing（〜を検討する）\n・avoid -ing（〜を避ける）\n・finish -ing（〜を終える）\n・postpone -ing（〜を延期する）\n・recommend / suggest -ing（〜を提案する）",
+        "exampleEn": "We are considering opening a store in Fukuoka.",
+        "exampleJa": "私たちは福岡に店舗を開くことを検討しています。",
+        "tip": "consider to open は誤り。consider opening が正解です！"
+      },
+      {
+        "heading": "要注意！前置詞の to + -ing",
+        "body": "look forward to（〜を楽しみに待つ）や be committed to（〜に尽力する）の to は不定詞ではなく「前置詞」です。そのため後ろには名詞または -ing が来ます。",
+        "exampleEn": "We look forward to working with you soon.",
+        "exampleJa": "近日中にご一緒にお仕事できるのを楽しみにしております。",
+        "tip": "look forward to hearing / seeing / working はTOEICメール締めの超定番です。"
+      }
+    ],
+    "questions": [
+      {
+        "id": "gram_ger_q1",
+        "prompt": "Thank you for _______ the revised contract so promptly.",
+        "choices": [
+          "return",
+          "returned",
+          "returning",
+          "to return"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "前置詞 for の後ろに動詞を置くため、動名詞 returning が正解です。"
+      },
+      {
+        "id": "gram_ger_q2",
+        "prompt": "Management is considering _______ the office hours during summer.",
+        "choices": [
+          "adjust",
+          "to adjust",
+          "adjusted",
+          "adjusting"
+        ],
+        "correctIndex": 3,
+        "explanationJa": "consider（検討する）は目的語に動名詞(-ing)をとる動詞なので adjusting が正解です。"
+      },
+      {
+        "id": "gram_ger_q3",
+        "prompt": "We look forward to _______ from you regarding the partnership.",
+        "choices": [
+          "hear",
+          "hearing",
+          "heard",
+          "hears"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "look forward to の to は前置詞のため、後ろには動名詞 hearing が来ます。"
+      },
+      {
+        "id": "gram_ger_q4",
+        "prompt": "Please back up all important data before _______ the software update.",
+        "choices": [
+          "install",
+          "installed",
+          "installing",
+          "to install"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "前置詞 before の後ろなので動名詞 installing を選びます。"
+      }
+    ]
+  },
+  {
+    "id": "grammar_participle",
+    "order": 12,
+    "title": "分詞（-ing と -ed）の見分け方",
+    "subtitle": "名詞を修飾する現在分詞・過去分詞を攻略",
+    "levelTag": "600〜700点頻出",
+    "summary": "名詞との意味関係が「〜する（能動）」なら -ing、「〜される（受動）」なら -ed を使います。",
+    "cards": [
+      {
+        "heading": "名詞の前の -ing と -ed",
+        "body": "動詞に -ing や -ed をつけて形容詞のように名詞を説明できます。\n・-ing（能動・進行）: growing market（成長している市場）\n・-ed（受動・完了）: attached file（添付されたファイル）、revised schedule（改訂された予定）",
+        "exampleEn": "Please review the attached document carefully.",
+        "exampleJa": "添付された書類を注意深くご確認ください。",
+        "tip": "document は「添付される」側なので attaching ではなく attached を使います。"
+      },
+      {
+        "heading": "名詞の後ろから説明する分詞（後置修飾）",
+        "body": "分詞が他の語句を伴って長くなるときは、名詞の後ろから修飾します。\n・employees working in Tokyo（東京で働いている社員）\n・products manufactured in Japan（日本で製造された製品）",
+        "exampleEn": "The seminar hosted by Ms. Mori was very popular.",
+        "exampleJa": "森さんが主催したセミナーはとても人気がありました。",
+        "tip": "後ろに by や前置詞句が続くときは過去分詞(-ed)で受動の意味になることが多いです。"
+      },
+      {
+        "heading": "感情を表す分詞: モノは -ing、人は -ed",
+        "body": "interested / interesting、satisfied / satisfying などの感情動詞は、\n・人（〜と感じる）: satisfied customers（満足した顧客）\n・モノ・コト（〜させる）: exciting news（ワクワクさせる知らせ）",
+        "exampleEn": "Our customers are very satisfied with the service.",
+        "exampleJa": "私たちのお客様はそのサービスにとても満足しています。",
+        "tip": "「人が満足している」は satisfied、「結果が満足のいくものだ」は satisfying。"
+      }
+    ],
+    "questions": [
+      {
+        "id": "gram_part_q1",
+        "prompt": "Please check the _______ budget sheet before tomorrow's meeting.",
+        "choices": [
+          "revise",
+          "revising",
+          "revised",
+          "revision"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "budget sheet（予算表）は「改訂された」側なので、過去分詞の形容詞的用法 revised が正解です。"
+      },
+      {
+        "id": "gram_part_q2",
+        "prompt": "All items _______ online will ship within 48 hours.",
+        "choices": [
+          "order",
+          "ordering",
+          "ordered",
+          "orders"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "主語 All items は「オンラインで注文された」側なので、過去分詞 ordered が後ろから修飾します。"
+      },
+      {
+        "id": "gram_part_q3",
+        "prompt": "The company is looking for candidates _______ strong analytical skills.",
+        "choices": [
+          "possess",
+          "possessing",
+          "possessed",
+          "possession"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "candidates（候補者）がスキルを「持っている（能動）」＋後ろに目的語(strong analytical skills)があるため現在分詞 possessing が正解です。"
+      },
+      {
+        "id": "gram_part_q4",
+        "prompt": "Many attendees were _______ with the speaker's practical advice.",
+        "choices": [
+          "impress",
+          "impressing",
+          "impressed",
+          "impressive"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "主語が人（Many attendees）で「感銘を受けた」という感情を表すため、過去分詞 impressed が正解です。"
+      }
+    ]
+  },
+  {
+    "id": "grammar_comparison",
+    "order": 13,
+    "title": "比較級・最上級・原級",
+    "subtitle": "than・the・as〜as と比較級を強調する語",
+    "levelTag": "基礎〜700点頻出",
+    "summary": "than があれば比較級、the + 範囲(in/of) があれば最上級、as ... as の間は原級を入れます。",
+    "cards": [
+      {
+        "heading": "原級・比較級・最上級の基本サイン",
+        "body": "・原級: as + [元の形] + as（〜と同じくらい）\n・比較級: [形容詞/副詞-er / more ...] + than（〜より）\n・最上級: the + [形容詞/副詞-est / most ...]（最も〜）",
+        "exampleEn": "This model is more affordable than the older one.",
+        "exampleJa": "このモデルは旧型よりも手頃な価格です。",
+        "tip": "後ろに than が見えたら比較級、前に the があり後ろに in/of 範囲があれば最上級！"
+      },
+      {
+        "heading": "比較級を強調する副詞（much / far / even）",
+        "body": "「ずっと〜」「はるかに〜」と比較級を強めるときは、very は使えません。much / far / even / significantly を使います。",
+        "exampleEn": "Sales were much higher than we expected.",
+        "exampleJa": "売上は私たちが予想したよりもずっと高かったです。",
+        "tip": "very higher は誤り！TOEICでは much / far / even + 比較級 がよく狙われます。"
+      },
+      {
+        "heading": "TOEIC定番: as soon as possible / one of the 最上級 + 複数名詞",
+        "body": "・as soon as possible（できるだけ早く）\n・one of the + 最上級 + 複数名詞（最も〜なものの1つ）\n・more than + 数字（〜以上）",
+        "exampleEn": "Kyoto is one of the most popular destinations in Japan.",
+        "exampleJa": "京都は日本で最も人気のある旅行先の1つです。",
+        "tip": "one of the 最上級 の後ろは必ず「複数名詞」になる点も頻出です。"
+      }
+    ],
+    "questions": [
+      {
+        "id": "gram_comp_q1",
+        "prompt": "The new delivery service is much _______ than our previous provider.",
+        "choices": [
+          "fast",
+          "faster",
+          "fastest",
+          "fastly"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "比較級を強調する much と後ろの than があるため、比較級 faster が正解です。"
+      },
+      {
+        "id": "gram_comp_q2",
+        "prompt": "Ms. Watanabe received the _______ customer satisfaction score in the division.",
+        "choices": [
+          "high",
+          "higher",
+          "highest",
+          "highly"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "the + 空欄 + in the division（部門内で）とあるため、最上級 highest が正解です。"
+      },
+      {
+        "id": "gram_comp_q3",
+        "prompt": "Please return the signed agreement as _______ as possible.",
+        "choices": [
+          "soon",
+          "sooner",
+          "soonest",
+          "fastly"
+        ],
+        "correctIndex": 0,
+        "explanationJa": "as + 原級 + as possible で「できるだけ〜」を表します。原級の soon が正解です。"
+      },
+      {
+        "id": "gram_comp_q4",
+        "prompt": "Our quarterly revenue was _______ greater than last year's figure.",
+        "choices": [
+          "very",
+          "much",
+          "too",
+          "so"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "比較級 greater を強調できるのは much（はるかに）です。very は比較級を直接修飾できません。"
+      }
+    ]
+  },
+  {
+    "id": "grammar_relative",
+    "order": 14,
+    "title": "関係詞（who・which・whose・where）",
+    "subtitle": "先行詞と後ろの文の形から関係詞を1秒で選ぶ",
+    "levelTag": "600〜700点頻出",
+    "summary": "「前の名詞が人かモノか」と「後ろに主語・目的語が欠けているか」の2ステップで解けます。",
+    "cards": [
+      {
+        "heading": "関係代名詞 who / which / that の基本",
+        "body": "前の名詞（先行詞）を後ろの文で詳しく説明します。\n・人が先行詞 → who / that\n・モノ・会社が先行詞 → which / that\n後ろの文には主語か目的語が1つ欠けています。",
+        "exampleEn": "We hired a consultant who specializes in tax law.",
+        "exampleJa": "私たちは税法を専門とするコンサルタントを雇いました。",
+        "tip": "consultant（人）+ 空欄 + 動詞(specializes) → 主格の who が入ります。"
+      },
+      {
+        "heading": "所有格の whose（〜の）",
+        "body": "空欄の直後に「冠詞のない名詞」が来て、「先行詞の＋名詞」という意味になるときは、先行詞が人でもモノでも whose を使います。",
+        "exampleEn": "Applicants whose resumes are selected will be contacted.",
+        "exampleJa": "履歴書が選考を通過した応募者には連絡が入ります。",
+        "tip": "whose + 名詞（whose resumes / whose office）の形はTOEICで高確率で正解になります。"
+      },
+      {
+        "heading": "関係副詞 where と 関係代名詞 what",
+        "body": "・where: 前の名詞が場所で、後ろが「完全な文（S+Vがそろっている）」のとき\n・what: 先行詞を含んで「〜すること・もの」（the thing which）を表す",
+        "exampleEn": "This is the hotel where the conference took place.",
+        "exampleJa": "こちらがその会議が行われたホテルです。",
+        "tip": "場所の後ろでも、主語や目的語が欠けていれば which、完全な文なら where を選びます。"
+      }
+    ],
+    "questions": [
+      {
+        "id": "gram_rel_q1",
+        "prompt": "The technician _______ repaired our server works in the IT department.",
+        "choices": [
+          "which",
+          "who",
+          "whose",
+          "where"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "先行詞が人（The technician）で後ろに動詞 repaired が続くため、主格の関係代名詞 who が正解です。"
+      },
+      {
+        "id": "gram_rel_q2",
+        "prompt": "We are looking for a venue _______ can accommodate 300 guests.",
+        "choices": [
+          "who",
+          "where",
+          "which",
+          "whose"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "先行詞 venue（会場＝モノ）の後ろに主語が欠けて動詞 can accommodate が来ているため、主格の which が正解です。"
+      },
+      {
+        "id": "gram_rel_q3",
+        "prompt": "Employees _______ parking permits have expired should renew them soon.",
+        "choices": [
+          "who",
+          "which",
+          "that",
+          "whose"
+        ],
+        "correctIndex": 3,
+        "explanationJa": "「社員の駐車許可証（whose parking permits）」と所有関係を表すため whose が正解です。"
+      },
+      {
+        "id": "gram_rel_q4",
+        "prompt": "The convention center _______ the expo will be held is near the airport.",
+        "choices": [
+          "which",
+          "who",
+          "where",
+          "what"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "先行詞が場所（The convention center）で、後ろが the expo will be held と完全な文のため関係副詞 where が正解です。"
+      }
+    ]
+  },
+  {
+    "id": "grammar_subjunctive",
+    "order": 15,
+    "title": "仮定法とビジネス倒置",
+    "subtitle": "If + 過去形・Should + S + V の頻出構文を仕上げる",
+    "levelTag": "650〜700点仕上げ",
+    "summary": "「もし〜なら」の仮定法と、TOEICメールで超頻出の Should you have ...（もし〜があれば）を攻略します。",
+    "cards": [
+      {
+        "heading": "仮定法過去: If + 主語 + 過去形, 主語 + would/could + 原形",
+        "body": "現在の事実と異なる仮定を表すときは、If節の中を過去形（be動詞はwere）、主節を would / could + 原形 にします。",
+        "exampleEn": "If we had more time, we would redesign the catalog.",
+        "exampleJa": "もしもっと時間があれば、カタログを再デザインするのですが。",
+        "tip": "主節に would / could + 原形 が見えたら、If節は過去形を選びましょう。"
+      },
+      {
+        "heading": "仮定法過去完了: If + had + p.p., would have + p.p.",
+        "body": "過去の事実と異なる「もしあのとき〜していたら、…だっただろうに」を表す形です。",
+        "exampleEn": "If the flight had left on time, we would have reached the venue earlier.",
+        "exampleJa": "もしフライトが定刻通り出発していたら、もっと早く会場に着いていたでしょう。",
+        "tip": "would have + 過去分詞 と had + 過去分詞 のペアを見抜けば一発です。"
+      },
+      {
+        "heading": "TOEIC最頻出の倒置: Should you have any questions...",
+        "body": "If you should have any questions の If を省略して倒置すると「Should you have any questions, please contact us.（万が一ご質問があればご連絡ください）」になります。",
+        "exampleEn": "Should you need further assistance, please call our help desk.",
+        "exampleJa": "万が一さらにサポートが必要な場合は、ヘルプデスクまでお電話ください。",
+        "tip": "文頭に空欄があり、後ろに「主語 + 動詞の原形」が来ていたら Should が定番の正解です！"
+      }
+    ],
+    "questions": [
+      {
+        "id": "gram_subj_q1",
+        "prompt": "_______ you have any questions about the invoice, please email our billing office.",
+        "choices": [
+          "Should",
+          "Would",
+          "Might",
+          "Could"
+        ],
+        "correctIndex": 0,
+        "explanationJa": "If you should have ... から If を省略して倒置したビジネス定型文です。文頭には Should が入ります。"
+      },
+      {
+        "id": "gram_subj_q2",
+        "prompt": "If the warehouse _______ closer to the port, shipping costs would be lower.",
+        "choices": [
+          "is",
+          "were",
+          "has been",
+          "will be"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "主節が would be（仮定法過去）なので、If節のbe動詞は were が正解です。"
+      },
+      {
+        "id": "gram_subj_q3",
+        "prompt": "If we had ordered the parts earlier, the production line would not have _______.",
+        "choices": [
+          "stop",
+          "stopping",
+          "stopped",
+          "stops"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "仮定法過去完了の主節は would (not) have + 過去分詞 となるため stopped が正解です。"
+      },
+      {
+        "id": "gram_subj_q4",
+        "prompt": "_______ we known about the schedule change, we would have adjusted our travel plans.",
+        "choices": [
+          "Have",
+          "Did",
+          "Were",
+          "Had"
+        ],
+        "correctIndex": 3,
+        "explanationJa": "If we had known ... の If を省略した倒置形（Had + S + 過去分詞）です。Had が正解です。"
       }
     ]
   }

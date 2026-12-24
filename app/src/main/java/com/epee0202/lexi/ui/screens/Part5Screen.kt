@@ -1,6 +1,7 @@
 package com.epee0202.lexi.ui.screens
 
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -74,9 +75,12 @@ fun Part5Screen(
     ) { innerPadding ->
         when (uiState.phase) {
             Part5Phase.READY -> Part5ReadyView(
+                categories = viewModel.categories,
+                selectedCategory = uiState.selectedCategory,
                 selectedSize = uiState.selectedSessionSize,
-                maxSize = viewModel.totalAvailableQuestions,
+                maxSize = viewModel.availableCountFor(uiState.selectedCategory),
                 timerSeconds = settings.part5TimerSeconds,
+                onSelectCategory = viewModel::selectCategory,
                 onSelectSize = viewModel::setSessionSize,
                 onSelectTimer = viewModel::setTimerSeconds,
                 onStart = viewModel::startDrill,
@@ -104,15 +108,18 @@ fun Part5Screen(
 
 @Composable
 private fun Part5ReadyView(
+    categories: List<String>,
+    selectedCategory: String?,
     selectedSize: Int,
     maxSize: Int,
     timerSeconds: Int,
+    onSelectCategory: (String?) -> Unit,
     onSelectSize: (Int) -> Unit,
     onSelectTimer: (Int) -> Unit,
     onStart: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    val sizeOptions = listOf(5, 10, maxSize).distinct().filter { it in 1..maxSize }
+    val sizeOptions = listOf(5, 10, 20, maxSize).distinct().filter { it in 1..maxSize }
 
     Column(
         modifier = modifier
@@ -136,17 +143,45 @@ private fun Part5ReadyView(
                     style = MaterialTheme.typography.titleLarge
                 )
                 Text(
-                    text = "TOEIC 700点突破には Part 5 をテンポよく解く力が不可欠です。1問ごとにカウントダウンタイマーが動き、解答後すぐに簡潔な文法解説を確認できます。",
+                    text = "TOEIC Part 5 の全10ジャンル（計100問）をランダムまたは苦手ジャンル別に演習できます。",
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
 
                 Text(
-                    text = "出題数",
+                    text = "出題ジャンル",
                     style = MaterialTheme.typography.labelLarge,
                     color = MaterialTheme.colorScheme.primary
                 )
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .horizontalScroll(rememberScrollState()),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    FilterChip(
+                        selected = selectedCategory == null,
+                        onClick = { onSelectCategory(null) },
+                        label = { Text("全ジャンル") }
+                    )
+                    categories.forEach { cat ->
+                        FilterChip(
+                            selected = selectedCategory == cat,
+                            onClick = { onSelectCategory(cat) },
+                            label = { Text(cat) }
+                        )
+                    }
+                }
+
+                Text(
+                    text = "出題数（該当 ${maxSize}問）",
+                    style = MaterialTheme.typography.labelLarge,
+                    color = MaterialTheme.colorScheme.primary
+                )
+                Row(
+                    modifier = Modifier.horizontalScroll(rememberScrollState()),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
                     sizeOptions.forEach { count ->
                         FilterChip(
                             selected = selectedSize == count,
@@ -185,7 +220,7 @@ private fun Part5ReadyView(
         ) {
             Icon(Icons.Default.PlayArrow, contentDescription = null)
             Spacer(modifier = Modifier.width(6.dp))
-            Text("ドリルを開始する", style = MaterialTheme.typography.titleMedium)
+            Text("ドリルを開始する（${selectedSize}問）", style = MaterialTheme.typography.titleMedium)
         }
     }
 }
@@ -363,7 +398,7 @@ private fun Part5SummaryView(
             text = if (state.wrongCount > 0) {
                 "間違えた ${state.wrongCount} 問は「弱点復習」に追加されました。"
             } else {
-                "全問正解です！制限時間20秒の本番ペースにも挑戦してみましょう。"
+                "全問正解です！制限時間20秒の本番ペースや別ジャンルにも挑戦してみましょう。"
             },
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant

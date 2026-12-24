@@ -25,6 +25,7 @@ enum class FlashcardFilter(val labelJa: String) {
 
 data class FlashcardUiState(
     val filter: FlashcardFilter = FlashcardFilter.ALL,
+    val selectedCategory: String? = null,
     val queue: List<VocabCardWithProgress> = emptyList(),
     val currentIndex: Int = 0,
     val isAnswerRevealed: Boolean = false,
@@ -41,6 +42,8 @@ class FlashcardViewModel(
     private val ttsManager: TtsManager
 ) : ViewModel() {
 
+    val categories: List<String> = repository.vocabCategories
+
     val allCards: StateFlow<List<VocabCardWithProgress>> = repository
         .observeVocabCardsWithProgress()
         .stateIn(
@@ -56,27 +59,37 @@ class FlashcardViewModel(
     val uiState: StateFlow<FlashcardUiState> = _uiState.asStateFlow()
 
     init {
-        loadQueue(FlashcardFilter.ALL)
+        loadQueue(FlashcardFilter.ALL, null)
     }
 
     fun selectFilter(filter: FlashcardFilter) {
-        loadQueue(filter)
+        loadQueue(filter, _uiState.value.selectedCategory)
+    }
+
+    fun selectCategory(category: String?) {
+        loadQueue(_uiState.value.filter, category)
     }
 
     fun restartDeck() {
-        loadQueue(_uiState.value.filter)
+        loadQueue(_uiState.value.filter, _uiState.value.selectedCategory)
     }
 
-    private fun loadQueue(filter: FlashcardFilter) {
+    private fun loadQueue(filter: FlashcardFilter, category: String?) {
         viewModelScope.launch {
             val latest = repository.observeVocabCardsWithProgress().first()
+            val byCategory = if (category == null) {
+                latest
+            } else {
+                latest.filter { it.card.category == category }
+            }
             val filtered = when (filter) {
-                FlashcardFilter.ALL -> latest
-                FlashcardFilter.UNMASTERED -> latest.filter { it.status != VocabStatus.MASTERED }
-                FlashcardFilter.MASTERED -> latest.filter { it.status == VocabStatus.MASTERED }
+                FlashcardFilter.ALL -> byCategory
+                FlashcardFilter.UNMASTERED -> byCategory.filter { it.status != VocabStatus.MASTERED }
+                FlashcardFilter.MASTERED -> byCategory.filter { it.status == VocabStatus.MASTERED }
             }
             _uiState.value = FlashcardUiState(
                 filter = filter,
+                selectedCategory = category,
                 queue = filtered,
                 currentIndex = 0,
                 isAnswerRevealed = false,

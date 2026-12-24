@@ -23,6 +23,7 @@ enum class Part5Phase {
 
 data class Part5UiState(
     val phase: Part5Phase = Part5Phase.READY,
+    val selectedCategory: String? = null,
     val selectedSessionSize: Int = 10,
     val questions: List<Part5Question> = emptyList(),
     val currentIndex: Int = 0,
@@ -46,7 +47,7 @@ class Part5ViewModel(
 ) : ViewModel() {
 
     val settings: StateFlow<AppSettings> = repository.settings
-    val totalAvailableQuestions: Int get() = repository.part5Questions.size
+    val categories: List<String> = repository.part5Categories
 
     private val _uiState = MutableStateFlow(
         Part5UiState(
@@ -59,8 +60,27 @@ class Part5ViewModel(
 
     private var timerJob: Job? = null
 
+    fun availableCountFor(category: String?): Int {
+        return if (category == null) {
+            repository.part5Questions.size
+        } else {
+            repository.part5Questions.count { it.category == category }
+        }
+    }
+
+    fun selectCategory(category: String?) {
+        val available = availableCountFor(category).coerceAtLeast(1)
+        _uiState.update { state ->
+            state.copy(
+                selectedCategory = category,
+                selectedSessionSize = state.selectedSessionSize.coerceAtMost(available)
+            )
+        }
+    }
+
     fun setSessionSize(count: Int) {
-        _uiState.update { it.copy(selectedSessionSize = count.coerceIn(1, totalAvailableQuestions)) }
+        val available = availableCountFor(_uiState.value.selectedCategory).coerceAtLeast(1)
+        _uiState.update { it.copy(selectedSessionSize = count.coerceIn(1, available)) }
     }
 
     fun setTimerSeconds(seconds: Int) {
@@ -74,12 +94,19 @@ class Part5ViewModel(
     }
 
     fun startDrill() {
-        val count = _uiState.value.selectedSessionSize.coerceAtMost(repository.part5Questions.size)
+        val category = _uiState.value.selectedCategory
+        val pool = if (category == null) {
+            repository.part5Questions
+        } else {
+            repository.part5Questions.filter { it.category == category }
+        }
+        val count = _uiState.value.selectedSessionSize.coerceIn(1, pool.size)
         val seconds = repository.settings.value.part5TimerSeconds
-        val sessionQuestions = repository.part5Questions.shuffled().take(count)
+        val sessionQuestions = pool.shuffled().take(count)
 
         _uiState.value = Part5UiState(
             phase = Part5Phase.ACTIVE,
+            selectedCategory = category,
             selectedSessionSize = count,
             questions = sessionQuestions,
             currentIndex = 0,

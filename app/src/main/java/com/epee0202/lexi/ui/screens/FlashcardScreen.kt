@@ -2,6 +2,7 @@ package com.epee0202.lexi.ui.screens
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -67,13 +68,18 @@ fun FlashcardScreen(
     val settings by viewModel.settings.collectAsState()
     val ttsMessage by viewModel.ttsStatusMessage.collectAsState()
 
-    val masteredTotal = allCards.count { it.status == VocabStatus.MASTERED }
-    val unmasteredTotal = allCards.size - masteredTotal
+    val categoryScopedCards = if (uiState.selectedCategory == null) {
+        allCards
+    } else {
+        allCards.filter { it.card.category == uiState.selectedCategory }
+    }
+    val masteredScoped = categoryScopedCards.count { it.status == VocabStatus.MASTERED }
+    val unmasteredScoped = categoryScopedCards.size - masteredScoped
 
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("単語カード") },
+                title = { Text("単語カード（全${allCards.size}語）") },
                 navigationIcon = {
                     IconButton(onClick = onBack) {
                         Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "戻る")
@@ -93,18 +99,42 @@ fun FlashcardScreen(
             modifier = Modifier
                 .fillMaxSize()
                 .padding(innerPadding)
-                .padding(horizontal = 16.dp, vertical = 8.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp)
+                .padding(horizontal = 16.dp, vertical = 6.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
+            // Category filter row
             Row(
-                modifier = Modifier.fillMaxWidth(),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .horizontalScroll(rememberScrollState()),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                FilterChip(
+                    selected = uiState.selectedCategory == null,
+                    onClick = { viewModel.selectCategory(null) },
+                    label = { Text("全カテゴリ") }
+                )
+                viewModel.categories.forEach { cat ->
+                    FilterChip(
+                        selected = uiState.selectedCategory == cat,
+                        onClick = { viewModel.selectCategory(cat) },
+                        label = { Text(cat) }
+                    )
+                }
+            }
+
+            // Mastery status filter row
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .horizontalScroll(rememberScrollState()),
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 FlashcardFilter.entries.forEach { filter ->
                     val count = when (filter) {
-                        FlashcardFilter.ALL -> allCards.size
-                        FlashcardFilter.UNMASTERED -> unmasteredTotal
-                        FlashcardFilter.MASTERED -> masteredTotal
+                        FlashcardFilter.ALL -> categoryScopedCards.size
+                        FlashcardFilter.UNMASTERED -> unmasteredScoped
+                        FlashcardFilter.MASTERED -> masteredScoped
                     }
                     FilterChip(
                         selected = uiState.filter == filter,
@@ -151,7 +181,7 @@ fun FlashcardScreen(
                         )
                         Spacer(modifier = Modifier.height(12.dp))
                         OutlinedButton(onClick = { viewModel.selectFilter(FlashcardFilter.ALL) }) {
-                            Text("すべての単語を表示")
+                            Text("このカテゴリの全単語を表示")
                         }
                     }
                 }
@@ -219,7 +249,7 @@ fun FlashcardScreen(
                             color = MaterialTheme.colorScheme.primary
                         )
                         Text(
-                            text = "覚えた $masteredTotal / ${allCards.size}",
+                            text = "覚えた $masteredScoped / ${categoryScopedCards.size}",
                             style = MaterialTheme.typography.labelMedium,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
@@ -343,7 +373,7 @@ fun FlashcardBody(
                 )
             }
 
-            Spacer(modifier = Modifier.height(24.dp))
+            Spacer(modifier = Modifier.height(20.dp))
 
             Text(
                 text = card.word,
@@ -370,7 +400,7 @@ fun FlashcardBody(
                 )
             }
 
-            Spacer(modifier = Modifier.height(18.dp))
+            Spacer(modifier = Modifier.height(16.dp))
 
             FilledTonalButton(
                 onClick = { onSpeak(card.word) },
@@ -385,7 +415,7 @@ fun FlashcardBody(
                 Text("発音を聞く（${accent.shortLabel}）")
             }
 
-            Spacer(modifier = Modifier.height(22.dp))
+            Spacer(modifier = Modifier.height(20.dp))
 
             if (!isRevealed) {
                 Surface(

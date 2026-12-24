@@ -59,3 +59,54 @@ data class Part5Question(
         return sentence.replace("_______", answer)
     }
 }
+
+@Serializable
+data class Part6Passage(
+    val id: String,
+    val order: Int,
+    val title: String,
+    val documentType: String,
+    val body: String,
+    val translationJa: String,
+    val questions: List<Part6Question>
+)
+
+@Serializable
+data class Part6Question(
+    val id: String,
+    val blankNumber: Int,
+    val questionType: String,
+    val choices: List<String>,
+    val correctIndex: Int,
+    val explanationJa: String
+)
+
+@Serializable
+data class Part7Passage(
+    val id: String,
+    val order: Int,
+    val title: String,
+    val documentType: String,
+    val levelTag: String,
+    val documents: List<Part7Document>,
+    val translationJa: String,
+    val questions: List<Part7Question>
+) {
+    fun combinedBodyForReading(): String =
+        documents.joinToString("\n\n---\n\n") { "${it.header}\n\n${it.body}" }
+}
+
+@Serializable
+data class Part7Document(
+    val header: String,
+    val body: String
+)
+
+@Serializable
+data class Part7Question(
+    val id: String,
+    val prompt: String,
+    val choices: List<String>,
+    val correctIndex: Int,
+    val explanationJa: String
+)

@@ -11,16 +11,6 @@
   },
   {
     "id": "vocab_002",
-    "word": "confirm",
-    "phonetic": "/kənˈfɜːrm/",
-    "partOfSpeech": "動詞",
-    "meaningJa": "〜を確認する、確定する",
-    "exampleEn": "Could you confirm your flight reservation by email?",
-    "exampleJa": "メールでフライト予約を確認していただけますか？",
-    "category": "連絡・メール"
-  },
-  {
-    "id": "vocab_003",
     "word": "submit",
     "phonetic": "/səbˈmɪt/",
     "partOfSpeech": "動詞",
@@ -30,7 +20,7 @@
     "category": "オフィス基本"
   },
   {
-    "id": "vocab_004",
+    "id": "vocab_003",
     "word": "deadline",
     "phonetic": "/ˈded.laɪn/",
     "partOfSpeech": "名詞",
@@ -40,7 +30,7 @@
     "category": "オフィス基本"
   },
   {
-    "id": "vocab_005",
+    "id": "vocab_004",
     "word": "available",
     "phonetic": "/əˈveɪ.lə.bəl/",
     "partOfSpeech": "形容詞",
@@ -50,127 +40,7 @@
     "category": "オフィス基本"
   },
   {
-    "id": "vocab_006",
-    "word": "department",
-    "phonetic": "/dɪˈpɑːrt.mənt/",
-    "partOfSpeech": "名詞",
-    "meaningJa": "部署、部門",
-    "exampleEn": "She works in the marketing department.",
-    "exampleJa": "彼女はマーケティング部で働いています。",
-    "category": "会社・人事"
-  },
-  {
-    "id": "vocab_007",
-    "word": "colleague",
-    "phonetic": "/ˈkɑː.liːɡ/",
-    "partOfSpeech": "名詞",
-    "meaningJa": "同僚",
-    "exampleEn": "I discussed the new proposal with my colleague.",
-    "exampleJa": "私は新しい提案について同僚と話し合いました。",
-    "category": "会社・人事"
-  },
-  {
-    "id": "vocab_008",
-    "word": "attend",
-    "phonetic": "/əˈtend/",
-    "partOfSpeech": "動詞",
-    "meaningJa": "〜に出席する、参加する",
-    "exampleEn": "Over fifty guests will attend the opening ceremony.",
-    "exampleJa": "50人以上の来賓が開会式に出席します。",
-    "category": "会議・イベント"
-  },
-  {
-    "id": "vocab_009",
-    "word": "postpone",
-    "phonetic": "/poʊstˈpoʊn/",
-    "partOfSpeech": "動詞",
-    "meaningJa": "〜を延期する",
-    "exampleEn": "They decided to postpone the meeting until Monday.",
-    "exampleJa": "彼らは会議を月曜日まで延期することに決めました。",
-    "category": "会議・イベント"
-  },
-  {
-    "id": "vocab_010",
-    "word": "announce",
-    "phonetic": "/əˈnaʊns/",
-    "partOfSpeech": "動詞",
-    "meaningJa": "〜を発表する、知らせる",
-    "exampleEn": "The CEO will announce the new sales plan tomorrow.",
-    "exampleJa": "CEOは明日、新しい販売計画を発表します。",
-    "category": "連絡・メール"
-  },
-  {
-    "id": "vocab_011",
-    "word": "attach",
-    "phonetic": "/əˈtætʃ/",
-    "partOfSpeech": "動詞",
-    "meaningJa": "〜を添付する、取り付ける",
-    "exampleEn": "Please attach the invoice to your reply.",
-    "exampleJa": "返信に請求書を添付してください。",
-    "category": "連絡・メール"
-  },
-  {
-    "id": "vocab_012",
-    "word": "inquiry",
-    "phonetic": "/ɪnˈkwaɪə.ri/",
-    "partOfSpeech": "名詞",
-    "meaningJa": "問い合わせ、質問",
-    "exampleEn": "Thank you for your inquiry about our products.",
-    "exampleJa": "弊社製品へのお問い合わせありがとうございます。",
-    "category": "連絡・メール"
-  },
-  {
-    "id": "vocab_013",
-    "word": "contract",
-    "phonetic": "/ˈkɑːn.trækt/",
-    "partOfSpeech": "名詞",
-    "meaningJa": "契約、契約書",
-    "exampleEn": "Both companies signed the contract last week.",
-    "exampleJa": "両社は先週、契約書に署名しました。",
-    "category": "営業・契約"
-  },
-  {
-    "id": "vocab_014",
-    "word": "budget",
-    "phonetic": "/ˈbʌdʒ.ɪt/",
-    "partOfSpeech": "名詞",
-    "meaningJa": "予算",
-    "exampleEn": "We need to reduce costs to stay within the budget.",
-    "exampleJa": "予算内に収めるため、コストを削減する必要があります。",
-    "category": "経理・財務"
-  },
-  {
-    "id": "vocab_015",
-    "word": "invoice",
-    "phonetic": "/ˈɪn.vɔɪs/",
-    "partOfSpeech": "名詞",
-    "meaningJa": "請求書",
-    "exampleEn": "The accounting team paid the invoice on time.",
-    "exampleJa": "経理チームは期限通りに請求書を支払いました。",
-    "category": "経理・財務"
-  },
-  {
-    "id": "vocab_016",
-    "word": "discount",
-    "phonetic": "/ˈdɪs.kaʊnt/",
-    "partOfSpeech": "名詞",
-    "meaningJa": "割引",
-    "exampleEn": "Members receive a twenty percent discount online.",
-    "exampleJa": "会員はオンラインで20%の割引を受けられます。",
-    "category": "営業・契約"
-  },
-  {
-    "id": "vocab_017",
-    "word": "delivery",
-    "phonetic": "/dɪˈlɪv.ər.i/",
-    "partOfSpeech": "名詞",
-    "meaningJa": "配達、納品",
-    "exampleEn": "Your package is scheduled for delivery tomorrow morning.",
-    "exampleJa": "お荷物は明日の朝に配達予定です。",
-    "category": "営業・契約"
-  },
-  {
-    "id": "vocab_018",
+    "id": "vocab_005",
     "word": "provide",
     "phonetic": "/prəˈvaɪd/",
     "partOfSpeech": "動詞",
@@ -180,67 +50,7 @@
     "category": "オフィス基本"
   },
   {
-    "id": "vocab_019",
-    "word": "require",
-    "phonetic": "/rɪˈkwaɪər/",
-    "partOfSpeech": "動詞",
-    "meaningJa": "〜を必要とする、要求する",
-    "exampleEn": "This position requires strong communication skills.",
-    "exampleJa": "この職種には高いコミュニケーション能力が求められます。",
-    "category": "会社・人事"
-  },
-  {
-    "id": "vocab_020",
-    "word": "applicant",
-    "phonetic": "/ˈæp.lɪ.kənt/",
-    "partOfSpeech": "名詞",
-    "meaningJa": "応募者、志願者",
-    "exampleEn": "Each applicant will have a short interview.",
-    "exampleJa": "各応募者は短い面接を受けます。",
-    "category": "会社・人事"
-  },
-  {
-    "id": "vocab_021",
-    "word": "resume",
-    "phonetic": "/ˈrez.ə.meɪ/",
-    "partOfSpeech": "名詞",
-    "meaningJa": "履歴書",
-    "exampleEn": "Please email your resume to the HR manager.",
-    "exampleJa": "人事マネージャーへ履歴書をメールで送ってください。",
-    "category": "会社・人事"
-  },
-  {
-    "id": "vocab_022",
-    "word": "efficient",
-    "phonetic": "/ɪˈfɪʃ.ənt/",
-    "partOfSpeech": "形容詞",
-    "meaningJa": "効率的な",
-    "exampleEn": "The new system is faster and more efficient.",
-    "exampleJa": "新しいシステムはより速く、より効率的です。",
-    "category": "業務改善"
-  },
-  {
-    "id": "vocab_023",
-    "word": "reliable",
-    "phonetic": "/rɪˈlaɪ.ə.bəl/",
-    "partOfSpeech": "形容詞",
-    "meaningJa": "信頼できる",
-    "exampleEn": "We chose a reliable supplier for our parts.",
-    "exampleJa": "私たちは部品のために信頼できる取引先を選びました。",
-    "category": "営業・契約"
-  },
-  {
-    "id": "vocab_024",
-    "word": "immediately",
-    "phonetic": "/ɪˈmiː.di.ət.li/",
-    "partOfSpeech": "副詞",
-    "meaningJa": "直ちに、すぐに",
-    "exampleEn": "Please contact support immediately if an error occurs.",
-    "exampleJa": "エラーが発生したら直ちにサポートへ連絡してください。",
-    "category": "連絡・メール"
-  },
-  {
-    "id": "vocab_025",
+    "id": "vocab_006",
     "word": "recently",
     "phonetic": "/ˈriː.sənt.li/",
     "partOfSpeech": "副詞",
@@ -250,37 +60,197 @@
     "category": "オフィス基本"
   },
   {
-    "id": "vocab_026",
-    "word": "refund",
-    "phonetic": "/ˈriː.fʌnd/",
+    "id": "vocab_007",
+    "word": "document",
+    "phonetic": "/ˈdɑːk.jə.mənt/",
     "partOfSpeech": "名詞 / 動詞",
-    "meaningJa": "返金；〜を返金する",
-    "exampleEn": "Customers can request a full refund within 14 days.",
-    "exampleJa": "お客様は14日以内に全額返金を申請できます。",
-    "category": "営業・契約"
+    "meaningJa": "書類、文書；〜を記録する",
+    "exampleEn": "Please sign and return the attached document.",
+    "exampleJa": "添付された書類に署名して返送してください。",
+    "category": "オフィス基本"
   },
   {
-    "id": "vocab_027",
-    "word": "facility",
-    "phonetic": "/fəˈsɪl.ə.ti/",
+    "id": "vocab_008",
+    "word": "complete",
+    "phonetic": "/kəmˈpliːt/",
+    "partOfSpeech": "動詞 / 形容詞",
+    "meaningJa": "〜を完了する；完全な",
+    "exampleEn": "You must complete the registration form online.",
+    "exampleJa": "オンラインで登録フォームを完了する必要があります。",
+    "category": "オフィス基本"
+  },
+  {
+    "id": "vocab_009",
+    "word": "prepare",
+    "phonetic": "/prɪˈper/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を準備する",
+    "exampleEn": "Our team is preparing slides for the seminar.",
+    "exampleJa": "私たちのチームはセミナー用のスライドを準備しています。",
+    "category": "オフィス基本"
+  },
+  {
+    "id": "vocab_010",
+    "word": "organize",
+    "phonetic": "/ˈɔːr.ɡə.naɪz/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を整理する、企画する",
+    "exampleEn": "She helped organize the annual charity dinner.",
+    "exampleJa": "彼女は年次チャリティーディナーの企画を手伝いました。",
+    "category": "オフィス基本"
+  },
+  {
+    "id": "vocab_011",
+    "word": "update",
+    "phonetic": "/ʌpˈdeɪt/",
+    "partOfSpeech": "動詞 / 名詞",
+    "meaningJa": "〜を更新する；最新情報",
+    "exampleEn": "Please update your password every ninety days.",
+    "exampleJa": "90日ごとにパスワードを更新してください。",
+    "category": "オフィス基本"
+  },
+  {
+    "id": "vocab_012",
+    "word": "review",
+    "phonetic": "/rɪˈvjuː/",
+    "partOfSpeech": "動詞 / 名詞",
+    "meaningJa": "〜を見直す、確認する；評価",
+    "exampleEn": "The editor will review the article this afternoon.",
+    "exampleJa": "編集者は今日の午後、その記事を確認します。",
+    "category": "オフィス基本"
+  },
+  {
+    "id": "vocab_013",
+    "word": "equipment",
+    "phonetic": "/ɪˈkwɪp.mənt/",
     "partOfSpeech": "名詞",
-    "meaningJa": "施設、設備",
-    "exampleEn": "The training facility is close to the main station.",
-    "exampleJa": "その研修施設は主要駅の近くにあります。",
-    "category": "移動・施設"
+    "meaningJa": "設備、機器（不可算名詞）",
+    "exampleEn": "The office ordered new audio equipment yesterday.",
+    "exampleJa": "オフィスは昨日、新しい音響機器を注文しました。",
+    "category": "オフィス基本"
   },
   {
-    "id": "vocab_028",
-    "word": "departure",
-    "phonetic": "/dɪˈpɑːr.tʃər/",
+    "id": "vocab_014",
+    "word": "supply",
+    "phonetic": "/səˈplaɪ/",
+    "partOfSpeech": "名詞 / 動詞",
+    "meaningJa": "備品、供給；〜を供給する",
+    "exampleEn": "Office supplies are stored in the hallway cabinet.",
+    "exampleJa": "事務用品は廊下のキャビネットに保管されています。",
+    "category": "オフィス基本"
+  },
+  {
+    "id": "vocab_015",
+    "word": "access",
+    "phonetic": "/ˈæk.ses/",
+    "partOfSpeech": "名詞 / 動詞",
+    "meaningJa": "アクセス、利用権限；〜にアクセスする",
+    "exampleEn": "Only authorized staff have access to the server room.",
+    "exampleJa": "許可された職員だけがサーバールームに入室できます。",
+    "category": "オフィス基本"
+  },
+  {
+    "id": "vocab_016",
+    "word": "register",
+    "phonetic": "/ˈredʒ.ɪ.stər/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "登録する、記名する",
+    "exampleEn": "Please register for the workshop by Wednesday.",
+    "exampleJa": "水曜日までにワークショップへ登録してください。",
+    "category": "オフィス基本"
+  },
+  {
+    "id": "vocab_017",
+    "word": "assign",
+    "phonetic": "/əˈsaɪn/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を割り当てる、任命する",
+    "exampleEn": "The manager assigned two engineers to the task.",
+    "exampleJa": "マネージャーはその業務に2人のエンジニアを割り当てました。",
+    "category": "オフィス基本"
+  },
+  {
+    "id": "vocab_018",
+    "word": "priority",
+    "phonetic": "/praɪˈɔːr.ə.ti/",
     "partOfSpeech": "名詞",
-    "meaningJa": "出発",
-    "exampleEn": "Passengers should arrive two hours before departure.",
-    "exampleJa": "乗客は出発の2時間前に到着すべきです。",
-    "category": "移動・施設"
+    "meaningJa": "優先事項、優先権",
+    "exampleEn": "Customer safety is always our top priority.",
+    "exampleJa": "お客様の安全は常に私たちの最優先事項です。",
+    "category": "オフィス基本"
   },
   {
-    "id": "vocab_029",
+    "id": "vocab_019",
+    "word": "procedure",
+    "phonetic": "/prəˈsiː.dʒər/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "手順、手続き",
+    "exampleEn": "Follow the safety procedure when using the machine.",
+    "exampleJa": "機械を使うときは安全手順に従ってください。",
+    "category": "オフィス基本"
+  },
+  {
+    "id": "vocab_020",
+    "word": "annual",
+    "phonetic": "/ˈæn.ju.əl/",
+    "partOfSpeech": "形容詞",
+    "meaningJa": "年1回の、毎年の",
+    "exampleEn": "The company holds an annual picnic in May.",
+    "exampleJa": "会社は5月に毎年恒例のピクニックを開きます。",
+    "category": "オフィス基本"
+  },
+  {
+    "id": "vocab_021",
+    "word": "confirm",
+    "phonetic": "/kənˈfɜːrm/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を確認する、確定する",
+    "exampleEn": "Could you confirm your flight reservation by email?",
+    "exampleJa": "メールでフライト予約を確認していただけますか？",
+    "category": "連絡・メール"
+  },
+  {
+    "id": "vocab_022",
+    "word": "announce",
+    "phonetic": "/əˈnaʊns/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を発表する、知らせる",
+    "exampleEn": "The CEO will announce the new sales plan tomorrow.",
+    "exampleJa": "CEOは明日、新しい販売計画を発表します。",
+    "category": "連絡・メール"
+  },
+  {
+    "id": "vocab_023",
+    "word": "attach",
+    "phonetic": "/əˈtætʃ/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を添付する、取り付ける",
+    "exampleEn": "Please attach the invoice to your reply.",
+    "exampleJa": "返信に請求書を添付してください。",
+    "category": "連絡・メール"
+  },
+  {
+    "id": "vocab_024",
+    "word": "inquiry",
+    "phonetic": "/ɪnˈkwaɪə.ri/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "問い合わせ、質問",
+    "exampleEn": "Thank you for your inquiry about our products.",
+    "exampleJa": "弊社製品へのお問い合わせありがとうございます。",
+    "category": "連絡・メール"
+  },
+  {
+    "id": "vocab_025",
+    "word": "immediately",
+    "phonetic": "/ɪˈmiː.di.ət.li/",
+    "partOfSpeech": "副詞",
+    "meaningJa": "直ちに、すぐに",
+    "exampleEn": "Please contact support immediately if an error occurs.",
+    "exampleJa": "エラーが発生したら直ちにサポートへ連絡してください。",
+    "category": "連絡・メール"
+  },
+  {
+    "id": "vocab_026",
     "word": "notify",
     "phonetic": "/ˈnoʊ.tɪ.faɪ/",
     "partOfSpeech": "動詞",
@@ -290,7 +260,797 @@
     "category": "連絡・メール"
   },
   {
+    "id": "vocab_027",
+    "word": "inform",
+    "phonetic": "/ɪnˈfɔːrm/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜に知らせる、通知する",
+    "exampleEn": "Please inform HR of any change in your address.",
+    "exampleJa": "住所に変更があれば人事部へお知らせください。",
+    "category": "連絡・メール"
+  },
+  {
+    "id": "vocab_028",
+    "word": "respond",
+    "phonetic": "/rɪˈspɑːnd/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "返答する、対応する",
+    "exampleEn": "We try to respond to all emails within 24 hours.",
+    "exampleJa": "私たちはすべてのメールに24時間以内の返信を心がけています。",
+    "category": "連絡・メール"
+  },
+  {
+    "id": "vocab_029",
+    "word": "promptly",
+    "phonetic": "/ˈprɑːmpt.li/",
+    "partOfSpeech": "副詞",
+    "meaningJa": "迅速に、時間通りに",
+    "exampleEn": "Thank you for answering my message so promptly.",
+    "exampleJa": "私のメッセージに迅速にご返信いただきありがとうございます。",
+    "category": "連絡・メール"
+  },
+  {
     "id": "vocab_030",
+    "word": "enclose",
+    "phonetic": "/ɪnˈkloʊz/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を同封する",
+    "exampleEn": "I have enclosed a copy of the signed receipt.",
+    "exampleJa": "署名済み領収書のコピーを同封いたしました。",
+    "category": "連絡・メール"
+  },
+  {
+    "id": "vocab_031",
+    "word": "regarding",
+    "phonetic": "/rɪˈɡɑːr.dɪŋ/",
+    "partOfSpeech": "前置詞",
+    "meaningJa": "〜に関して",
+    "exampleEn": "I am writing regarding your recent job application.",
+    "exampleJa": "先日のご応募に関してご連絡しております。",
+    "category": "連絡・メール"
+  },
+  {
+    "id": "vocab_032",
+    "word": "request",
+    "phonetic": "/rɪˈkwest/",
+    "partOfSpeech": "名詞 / 動詞",
+    "meaningJa": "依頼、要請；〜を要請する",
+    "exampleEn": "Please send a written request for extra copies.",
+    "exampleJa": "追加部数が必要な場合は書面で依頼してください。",
+    "category": "連絡・メール"
+  },
+  {
+    "id": "vocab_033",
+    "word": "remind",
+    "phonetic": "/rɪˈmaɪnd/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜に思い出させる、念を押す",
+    "exampleEn": "This email is to remind you of tomorrow's call.",
+    "exampleJa": "このメールは明日の電話会議のリマインドです。",
+    "category": "連絡・メール"
+  },
+  {
+    "id": "vocab_034",
+    "word": "apologize",
+    "phonetic": "/əˈpɑː.lə.dʒaɪz/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "謝罪する",
+    "exampleEn": "We apologize for the delay in shipping your order.",
+    "exampleJa": "ご注文の発送遅延についてお詫び申し上げます。",
+    "category": "連絡・メール"
+  },
+  {
+    "id": "vocab_035",
+    "word": "appreciate",
+    "phonetic": "/əˈpriː.ʃi.eɪt/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜に感謝する、高く評価する",
+    "exampleEn": "We truly appreciate your patience and cooperation.",
+    "exampleJa": "ご理解とご協力に心より感謝いたします。",
+    "category": "連絡・メール"
+  },
+  {
+    "id": "vocab_036",
+    "word": "clarify",
+    "phonetic": "/ˈkler.ə.faɪ/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を明確にする、はっきりさせる",
+    "exampleEn": "Could you clarify the delivery date for Item 20?",
+    "exampleJa": "商品20の納品日を明確にしていただけますか？",
+    "category": "連絡・メール"
+  },
+  {
+    "id": "vocab_037",
+    "word": "mention",
+    "phonetic": "/ˈmen.ʃən/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜に言及する、述べる",
+    "exampleEn": "As mentioned earlier, the office closes at six.",
+    "exampleJa": "先ほど述べた通り、オフィスは6時に閉まります。",
+    "category": "連絡・メール"
+  },
+  {
+    "id": "vocab_038",
+    "word": "forward",
+    "phonetic": "/ˈfɔːr.wərd/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を転送する",
+    "exampleEn": "Please forward this message to the legal team.",
+    "exampleJa": "このメッセージを法務チームに転送してください。",
+    "category": "連絡・メール"
+  },
+  {
+    "id": "vocab_039",
+    "word": "recipient",
+    "phonetic": "/rɪˈsɪp.i.ənt/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "受取人、受信者",
+    "exampleEn": "Double-check the recipient's email address before sending.",
+    "exampleJa": "送信前に宛先のメールアドレスを再確認してください。",
+    "category": "連絡・メール"
+  },
+  {
+    "id": "vocab_040",
+    "word": "correspondence",
+    "phonetic": "/ˌkɔːr.əˈspɑːn.dəns/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "やり取り、通信、書簡",
+    "exampleEn": "Keep a record of all client correspondence.",
+    "exampleJa": "顧客とのすべてのやり取りの記録を残してください。",
+    "category": "連絡・メール"
+  },
+  {
+    "id": "vocab_041",
+    "word": "attend",
+    "phonetic": "/əˈtend/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜に出席する、参加する",
+    "exampleEn": "Over fifty guests will attend the opening ceremony.",
+    "exampleJa": "50人以上の来賓が開会式に出席します。",
+    "category": "会議・イベント"
+  },
+  {
+    "id": "vocab_042",
+    "word": "postpone",
+    "phonetic": "/poʊstˈpoʊn/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を延期する",
+    "exampleEn": "They decided to postpone the meeting until Monday.",
+    "exampleJa": "彼らは会議を月曜日まで延期することに決めました。",
+    "category": "会議・イベント"
+  },
+  {
+    "id": "vocab_043",
+    "word": "agenda",
+    "phonetic": "/əˈdʒen.də/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "議題、会議予定表",
+    "exampleEn": "I will email the meeting agenda before 10 A.M.",
+    "exampleJa": "午前10時前に会議の議題をメールで送ります。",
+    "category": "会議・イベント"
+  },
+  {
+    "id": "vocab_044",
+    "word": "venue",
+    "phonetic": "/ˈven.juː/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "会場、開催地",
+    "exampleEn": "The hotel ballroom is an ideal venue for the banquet.",
+    "exampleJa": "そのホテルの大宴会場は晩餐会に理想的な会場です。",
+    "category": "会議・イベント"
+  },
+  {
+    "id": "vocab_045",
+    "word": "conference",
+    "phonetic": "/ˈkɑːn.fər.əns/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "会議、カンファレンス",
+    "exampleEn": "Three engineers attended the tech conference in Seoul.",
+    "exampleJa": "3人のエンジニアがソウルの技術会議に参加しました。",
+    "category": "会議・イベント"
+  },
+  {
+    "id": "vocab_046",
+    "word": "participant",
+    "phonetic": "/pɑːrˈtɪs.ə.pənt/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "参加者",
+    "exampleEn": "Each participant will receive a free workbook.",
+    "exampleJa": "各参加者には無料のワークブックが配られます。",
+    "category": "会議・イベント"
+  },
+  {
+    "id": "vocab_047",
+    "word": "presentation",
+    "phonetic": "/ˌprez.ənˈteɪ.ʃən/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "プレゼンテーション、発表",
+    "exampleEn": "Her presentation on clean energy was inspiring.",
+    "exampleJa": "クリーンエネルギーに関する彼女の発表は刺激的でした。",
+    "category": "会議・イベント"
+  },
+  {
+    "id": "vocab_048",
+    "word": "host",
+    "phonetic": "/hoʊst/",
+    "partOfSpeech": "動詞 / 名詞",
+    "meaningJa": "〜を主催する；主催者",
+    "exampleEn": "Our Tokyo branch will host the regional summit.",
+    "exampleJa": "東京支社が地域サミットを主催します。",
+    "category": "会議・イベント"
+  },
+  {
+    "id": "vocab_049",
+    "word": "reschedule",
+    "phonetic": "/ˌriːˈskedʒ.uːl/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜の日程を変更する",
+    "exampleEn": "We need to reschedule the interview to Thursday.",
+    "exampleJa": "面接を木曜日に日程変更する必要があります。",
+    "category": "会議・イベント"
+  },
+  {
+    "id": "vocab_050",
+    "word": "cancel",
+    "phonetic": "/ˈkæn.səl/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を中止する、キャンセルする",
+    "exampleEn": "The outdoor concert was canceled due to rain.",
+    "exampleJa": "屋外コンサートは雨のため中止されました。",
+    "category": "会議・イベント"
+  },
+  {
+    "id": "vocab_051",
+    "word": "keynote",
+    "phonetic": "/ˈkiː.noʊt/",
+    "partOfSpeech": "名詞 / 形容詞",
+    "meaningJa": "基調講演（の）",
+    "exampleEn": "Dr. Sato will deliver the keynote speech at nine.",
+    "exampleJa": "佐藤博士は9時に基調講演を行います。",
+    "category": "会議・イベント"
+  },
+  {
+    "id": "vocab_052",
+    "word": "exhibition",
+    "phonetic": "/ˌek.səˈbɪʃ.ən/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "展示会、展覧会",
+    "exampleEn": "The art exhibition runs through the end of June.",
+    "exampleJa": "その美術展は6月末まで開催されます。",
+    "category": "会議・イベント"
+  },
+  {
+    "id": "vocab_053",
+    "word": "refreshments",
+    "phonetic": "/rɪˈfreʃ.mənts/",
+    "partOfSpeech": "名詞(複数)",
+    "meaningJa": "軽食と飲み物",
+    "exampleEn": "Light refreshments will be served during the break.",
+    "exampleJa": "休憩時間には軽食と飲み物が用意されます。",
+    "category": "会議・イベント"
+  },
+  {
+    "id": "vocab_054",
+    "word": "invitation",
+    "phonetic": "/ˌɪn.vəˈteɪ.ʃən/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "招待、招待状",
+    "exampleEn": "Please reply to the invitation by next Friday.",
+    "exampleJa": "来週の金曜日までに招待状へご返信ください。",
+    "category": "会議・イベント"
+  },
+  {
+    "id": "vocab_055",
+    "word": "audience",
+    "phonetic": "/ˈɔː.di.əns/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "聴衆、観客",
+    "exampleEn": "The speaker answered questions from the audience.",
+    "exampleJa": "講演者は聴衆からの質問に答えました。",
+    "category": "会議・イベント"
+  },
+  {
+    "id": "vocab_056",
+    "word": "demonstrate",
+    "phonetic": "/ˈdem.ən.streɪt/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を実演する、証明する",
+    "exampleEn": "The technician demonstrated how the app works.",
+    "exampleJa": "技術者はそのアプリの使い方を実演しました。",
+    "category": "会議・イベント"
+  },
+  {
+    "id": "vocab_057",
+    "word": "briefing",
+    "phonetic": "/ˈbriː.fɪŋ/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "説明会、ブリーフィング",
+    "exampleEn": "There is a short safety briefing before the tour.",
+    "exampleJa": "ツアーの前に短い安全説明会があります。",
+    "category": "会議・イベント"
+  },
+  {
+    "id": "vocab_058",
+    "word": "discussion",
+    "phonetic": "/dɪˈskʌʃ.ən/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "議論、話し合い",
+    "exampleEn": "We had a productive discussion about the launch.",
+    "exampleJa": "私たちは発売について実りある話し合いをしました。",
+    "category": "会議・イベント"
+  },
+  {
+    "id": "vocab_059",
+    "word": "accommodate",
+    "phonetic": "/əˈkɑː.mə.deɪt/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を収容できる、要望に応じる",
+    "exampleEn": "The auditorium can accommodate up to 400 people.",
+    "exampleJa": "その講堂は最大400人を収容できます。",
+    "category": "会議・イベント"
+  },
+  {
+    "id": "vocab_060",
+    "word": "registration",
+    "phonetic": "/ˌredʒ.əˈstreɪ.ʃən/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "登録、受付",
+    "exampleEn": "On-site registration opens at 8:30 A.M.",
+    "exampleJa": "当日受付は午前8時30分に始まります。",
+    "category": "会議・イベント"
+  },
+  {
+    "id": "vocab_061",
+    "word": "contract",
+    "phonetic": "/ˈkɑːn.trækt/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "契約、契約書",
+    "exampleEn": "Both companies signed the contract last week.",
+    "exampleJa": "両社は先週、契約書に署名しました。",
+    "category": "営業・契約"
+  },
+  {
+    "id": "vocab_062",
+    "word": "discount",
+    "phonetic": "/ˈdɪs.kaʊnt/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "割引",
+    "exampleEn": "Members receive a twenty percent discount online.",
+    "exampleJa": "会員はオンラインで20%の割引を受けられます。",
+    "category": "営業・契約"
+  },
+  {
+    "id": "vocab_063",
+    "word": "delivery",
+    "phonetic": "/dɪˈlɪv.ər.i/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "配達、納品",
+    "exampleEn": "Your package is scheduled for delivery tomorrow morning.",
+    "exampleJa": "お荷物は明日の朝に配達予定です。",
+    "category": "営業・契約"
+  },
+  {
+    "id": "vocab_064",
+    "word": "reliable",
+    "phonetic": "/rɪˈlaɪ.ə.bəl/",
+    "partOfSpeech": "形容詞",
+    "meaningJa": "信頼できる",
+    "exampleEn": "We chose a reliable supplier for our parts.",
+    "exampleJa": "私たちは部品のために信頼できる取引先を選びました。",
+    "category": "営業・契約"
+  },
+  {
+    "id": "vocab_065",
+    "word": "refund",
+    "phonetic": "/ˈriː.fʌnd/",
+    "partOfSpeech": "名詞 / 動詞",
+    "meaningJa": "返金；〜を返金する",
+    "exampleEn": "Customers can request a full refund within 14 days.",
+    "exampleJa": "お客様は14日以内に全額返金を申請できます。",
+    "category": "営業・契約"
+  },
+  {
+    "id": "vocab_066",
+    "word": "agreement",
+    "phonetic": "/əˈɡriː.mənt/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "合意、契約書",
+    "exampleEn": "The lease agreement lasts for three years.",
+    "exampleJa": "その賃貸契約は3年間続きます。",
+    "category": "営業・契約"
+  },
+  {
+    "id": "vocab_067",
+    "word": "negotiate",
+    "phonetic": "/nɪˈɡoʊ.ʃi.eɪt/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "交渉する",
+    "exampleEn": "Our sales director negotiated a better bulk rate.",
+    "exampleJa": "営業部長はより良いまとめ買い価格を交渉しました。",
+    "category": "営業・契約"
+  },
+  {
+    "id": "vocab_068",
+    "word": "proposal",
+    "phonetic": "/prəˈpoʊ.zəl/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "提案、企画書",
+    "exampleEn": "The client accepted our marketing proposal today.",
+    "exampleJa": "顧客は本日、私たちのマーケティング提案を承諾しました。",
+    "category": "営業・契約"
+  },
+  {
+    "id": "vocab_069",
+    "word": "estimate",
+    "phonetic": "/ˈes.tə.mət/",
+    "partOfSpeech": "名詞 / 動詞",
+    "meaningJa": "見積もり；〜を見積もる",
+    "exampleEn": "Could you send a cost estimate for the repairs?",
+    "exampleJa": "修理費用の見積もりを送っていただけますか？",
+    "category": "営業・契約"
+  },
+  {
+    "id": "vocab_070",
+    "word": "renew",
+    "phonetic": "/rɪˈnuː/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を更新する",
+    "exampleEn": "We plan to renew our software license next month.",
+    "exampleJa": "来月、ソフトウェアライセンスを更新する予定です。",
+    "category": "営業・契約"
+  },
+  {
+    "id": "vocab_071",
+    "word": "purchase",
+    "phonetic": "/ˈpɜːr.tʃəs/",
+    "partOfSpeech": "動詞 / 名詞",
+    "meaningJa": "〜を購入する；購入品",
+    "exampleEn": "You can purchase tickets at the museum counter.",
+    "exampleJa": "美術館の窓口でチケットを購入できます。",
+    "category": "営業・契約"
+  },
+  {
+    "id": "vocab_072",
+    "word": "client",
+    "phonetic": "/ˈklaɪ.ənt/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "顧客、クライアント",
+    "exampleEn": "Our firm serves corporate clients across Asia.",
+    "exampleJa": "当社はアジア各地の法人顧客にサービスを提供しています。",
+    "category": "営業・契約"
+  },
+  {
+    "id": "vocab_073",
+    "word": "terms",
+    "phonetic": "/tɜːrmz/",
+    "partOfSpeech": "名詞(複数)",
+    "meaningJa": "条件、規約",
+    "exampleEn": "Please read the terms and conditions carefully.",
+    "exampleJa": "利用規約を注意深くお読みください。",
+    "category": "営業・契約"
+  },
+  {
+    "id": "vocab_074",
+    "word": "warranty",
+    "phonetic": "/ˈwɔːr.ən.ti/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "保証、保証書",
+    "exampleEn": "Every laptop includes a two-year warranty.",
+    "exampleJa": "すべてのノートPCには2年間の保証が付いています。",
+    "category": "営業・契約"
+  },
+  {
+    "id": "vocab_075",
+    "word": "vendor",
+    "phonetic": "/ˈven.dər/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "業者、売り手、仕入先",
+    "exampleEn": "We compared quotes from three catering vendors.",
+    "exampleJa": "私たちは3つのケータリング業者の見積もりを比較しました。",
+    "category": "営業・契約"
+  },
+  {
+    "id": "vocab_076",
+    "word": "quote",
+    "phonetic": "/kwoʊt/",
+    "partOfSpeech": "名詞 / 動詞",
+    "meaningJa": "見積額；〜を引用する",
+    "exampleEn": "The builder gave us a reasonable price quote.",
+    "exampleJa": "施工業者は妥当な見積額を提示してくれました。",
+    "category": "営業・契約"
+  },
+  {
+    "id": "vocab_077",
+    "word": "guarantee",
+    "phonetic": "/ˌɡer.ənˈtiː/",
+    "partOfSpeech": "動詞 / 名詞",
+    "meaningJa": "〜を保証する；保証",
+    "exampleEn": "We guarantee delivery within three business days.",
+    "exampleJa": "3営業日以内の配達を保証いたします。",
+    "category": "営業・契約"
+  },
+  {
+    "id": "vocab_078",
+    "word": "signature",
+    "phonetic": "/ˈsɪɡ.nə.tʃər/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "署名、サイン",
+    "exampleEn": "The form is not valid without a manager's signature.",
+    "exampleJa": "その用紙はマネージャーの署名がないと無効です。",
+    "category": "営業・契約"
+  },
+  {
+    "id": "vocab_079",
+    "word": "expire",
+    "phonetic": "/ɪkˈspaɪər/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "期限が切れる",
+    "exampleEn": "Your promotional coupon will expire on August 31.",
+    "exampleJa": "キャンペーンクーポンは8月31日に期限切れになります。",
+    "category": "営業・契約"
+  },
+  {
+    "id": "vocab_080",
+    "word": "exclusive",
+    "phonetic": "/ɪkˈskluː.sɪv/",
+    "partOfSpeech": "形容詞",
+    "meaningJa": "独占的な、限定の",
+    "exampleEn": "Gold members enjoy exclusive access to pre-sales.",
+    "exampleJa": "ゴールド会員は先行販売の限定アクセスを楽しめます。",
+    "category": "営業・契約"
+  },
+  {
+    "id": "vocab_081",
+    "word": "budget",
+    "phonetic": "/ˈbʌdʒ.ɪt/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "予算",
+    "exampleEn": "We need to reduce costs to stay within the budget.",
+    "exampleJa": "予算内に収めるため、コストを削減する必要があります。",
+    "category": "経理・財務"
+  },
+  {
+    "id": "vocab_082",
+    "word": "invoice",
+    "phonetic": "/ˈɪn.vɔɪs/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "請求書",
+    "exampleEn": "The accounting team paid the invoice on time.",
+    "exampleJa": "経理チームは期限通りに請求書を支払いました。",
+    "category": "経理・財務"
+  },
+  {
+    "id": "vocab_083",
+    "word": "expense",
+    "phonetic": "/ɪkˈspens/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "経費、費用",
+    "exampleEn": "Submit your travel expenses by the end of the month.",
+    "exampleJa": "月末までに出張経費を申請してください。",
+    "category": "経理・財務"
+  },
+  {
+    "id": "vocab_084",
+    "word": "revenue",
+    "phonetic": "/ˈrev.ə.nuː/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "収益、売上高",
+    "exampleEn": "Annual revenue rose by twelve percent this year.",
+    "exampleJa": "今年の年間売上高は12%増加しました。",
+    "category": "経理・財務"
+  },
+  {
+    "id": "vocab_085",
+    "word": "profit",
+    "phonetic": "/ˈprɑː.fɪt/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "利益",
+    "exampleEn": "Higher sales helped the store double its profit.",
+    "exampleJa": "売上の増加により店舗の利益は2倍になりました。",
+    "category": "経理・財務"
+  },
+  {
+    "id": "vocab_086",
+    "word": "receipt",
+    "phonetic": "/rɪˈsiːt/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "領収書、レシート",
+    "exampleEn": "Please keep the receipt for reimbursement.",
+    "exampleJa": "精算のために領収書を保管してください。",
+    "category": "経理・財務"
+  },
+  {
+    "id": "vocab_087",
+    "word": "reimburse",
+    "phonetic": "/ˌriː.ɪmˈbɜːrs/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜に払い戻す、経費を精算する",
+    "exampleEn": "The company will reimburse your train fare.",
+    "exampleJa": "会社があなたの電車賃を精算します。",
+    "category": "経理・財務"
+  },
+  {
+    "id": "vocab_088",
+    "word": "accounting",
+    "phonetic": "/əˈkaʊn.tɪŋ/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "経理、会計",
+    "exampleEn": "Send the approved bill to the accounting department.",
+    "exampleJa": "承認済みの請求書を経理部へ送ってください。",
+    "category": "経理・財務"
+  },
+  {
+    "id": "vocab_089",
+    "word": "financial",
+    "phonetic": "/faɪˈnæn.ʃəl/",
+    "partOfSpeech": "形容詞",
+    "meaningJa": "財務の、金融の",
+    "exampleEn": "The quarterly financial report will be released Friday.",
+    "exampleJa": "四半期財務報告書は金曜日に公開されます。",
+    "category": "経理・財務"
+  },
+  {
+    "id": "vocab_090",
+    "word": "balance",
+    "phonetic": "/ˈbæl.əns/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "残高、バランス",
+    "exampleEn": "Please pay the remaining balance within ten days.",
+    "exampleJa": "残りの残高を10日以内にお支払いください。",
+    "category": "経理・財務"
+  },
+  {
+    "id": "vocab_091",
+    "word": "fee",
+    "phonetic": "/fiː/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "料金、手数料",
+    "exampleEn": "There is no registration fee for student members.",
+    "exampleJa": "学生会員は登録料が無料です。",
+    "category": "経理・財務"
+  },
+  {
+    "id": "vocab_092",
+    "word": "charge",
+    "phonetic": "/tʃɑːrdʒ/",
+    "partOfSpeech": "名詞 / 動詞",
+    "meaningJa": "料金；〜を請求する",
+    "exampleEn": "The hotel does not charge extra for Wi-Fi.",
+    "exampleJa": "そのホテルはWi-Fiに追加料金を請求しません。",
+    "category": "経理・財務"
+  },
+  {
+    "id": "vocab_093",
+    "word": "deposit",
+    "phonetic": "/dɪˈpɑː.zɪt/",
+    "partOfSpeech": "名詞 / 動詞",
+    "meaningJa": "頭金、預金；〜を預ける",
+    "exampleEn": "A twenty percent deposit is required to reserve the hall.",
+    "exampleJa": "ホールの予約には20%の手付金が必要です。",
+    "category": "経理・財務"
+  },
+  {
+    "id": "vocab_094",
+    "word": "audit",
+    "phonetic": "/ˈɔː.dɪt/",
+    "partOfSpeech": "名詞 / 動詞",
+    "meaningJa": "監査；〜を監査する",
+    "exampleEn": "External accountants completed the yearly audit.",
+    "exampleJa": "外部会計士が年次監査を完了しました。",
+    "category": "経理・財務"
+  },
+  {
+    "id": "vocab_095",
+    "word": "forecast",
+    "phonetic": "/ˈfɔːr.kæst/",
+    "partOfSpeech": "名詞 / 動詞",
+    "meaningJa": "予測；〜を予測する",
+    "exampleEn": "Analysts forecast steady growth in the Asian market.",
+    "exampleJa": "アナリストはアジア市場の着実な成長を予測しています。",
+    "category": "経理・財務"
+  },
+  {
+    "id": "vocab_096",
+    "word": "fund",
+    "phonetic": "/fʌnd/",
+    "partOfSpeech": "名詞 / 動詞",
+    "meaningJa": "資金；〜に資金を提供する",
+    "exampleEn": "The grant will fund research into solar batteries.",
+    "exampleJa": "その助成金は太陽電池の研究資金になります。",
+    "category": "経理・財務"
+  },
+  {
+    "id": "vocab_097",
+    "word": "invest",
+    "phonetic": "/ɪnˈvest/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "投資する",
+    "exampleEn": "The firm plans to invest heavily in AI tools.",
+    "exampleJa": "同社はAIツールへ積極的に投資する計画です。",
+    "category": "経理・財務"
+  },
+  {
+    "id": "vocab_098",
+    "word": "transaction",
+    "phonetic": "/trænˈzæk.ʃən/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "取引、決済処理",
+    "exampleEn": "All online transactions are protected by encryption.",
+    "exampleJa": "すべてのオンライン決済は暗号化で保護されています。",
+    "category": "経理・財務"
+  },
+  {
+    "id": "vocab_099",
+    "word": "overdue",
+    "phonetic": "/ˌoʊ.vərˈduː/",
+    "partOfSpeech": "形容詞",
+    "meaningJa": "支払い期限を過ぎた、延滞した",
+    "exampleEn": "This notice is a reminder for an overdue payment.",
+    "exampleJa": "この通知は期限超過のお支払いに対するご案内です。",
+    "category": "経理・財務"
+  },
+  {
+    "id": "vocab_100",
+    "word": "affordable",
+    "phonetic": "/əˈfɔːr.də.bəl/",
+    "partOfSpeech": "形容詞",
+    "meaningJa": "手頃な価格の",
+    "exampleEn": "Our goal is to offer high quality at an affordable price.",
+    "exampleJa": "私たちの目標は高品質を手頃な価格で提供することです。",
+    "category": "経理・財務"
+  },
+  {
+    "id": "vocab_101",
+    "word": "department",
+    "phonetic": "/dɪˈpɑːrt.mənt/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "部署、部門",
+    "exampleEn": "She works in the marketing department.",
+    "exampleJa": "彼女はマーケティング部で働いています。",
+    "category": "会社・人事"
+  },
+  {
+    "id": "vocab_102",
+    "word": "colleague",
+    "phonetic": "/ˈkɑː.liːɡ/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "同僚",
+    "exampleEn": "I discussed the new proposal with my colleague.",
+    "exampleJa": "私は新しい提案について同僚と話し合いました。",
+    "category": "会社・人事"
+  },
+  {
+    "id": "vocab_103",
+    "word": "require",
+    "phonetic": "/rɪˈkwaɪər/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を必要とする、要求する",
+    "exampleEn": "This position requires strong communication skills.",
+    "exampleJa": "この職種には高いコミュニケーション能力が求められます。",
+    "category": "会社・人事"
+  },
+  {
+    "id": "vocab_104",
+    "word": "applicant",
+    "phonetic": "/ˈæp.lɪ.kənt/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "応募者、志願者",
+    "exampleEn": "Each applicant will have a short interview.",
+    "exampleJa": "各応募者は短い面接を受けます。",
+    "category": "会社・人事"
+  },
+  {
+    "id": "vocab_105",
+    "word": "resume",
+    "phonetic": "/ˈrez.ə.meɪ/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "履歴書",
+    "exampleEn": "Please email your resume to the HR manager.",
+    "exampleJa": "人事マネージャーへ履歴書をメールで送ってください。",
+    "category": "会社・人事"
+  },
+  {
+    "id": "vocab_106",
     "word": "policy",
     "phonetic": "/ˈpɑː.lə.si/",
     "partOfSpeech": "名詞",
@@ -298,5 +1058,945 @@
     "exampleEn": "Please review the updated company travel policy.",
     "exampleJa": "更新された会社の出張規定を確認してください。",
     "category": "会社・人事"
+  },
+  {
+    "id": "vocab_107",
+    "word": "candidate",
+    "phonetic": "/ˈkæn.dɪ.deɪt/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "候補者、応募者",
+    "exampleEn": "We interviewed five strong candidates for the role.",
+    "exampleJa": "その職種に対して優秀な5人の候補者を面接しました。",
+    "category": "会社・人事"
+  },
+  {
+    "id": "vocab_108",
+    "word": "recruit",
+    "phonetic": "/rɪˈkruːt/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を採用する、募集する",
+    "exampleEn": "The tech firm is recruiting bilingual engineers.",
+    "exampleJa": "そのIT企業はバイリンガルのエンジニアを募集しています。",
+    "category": "会社・人事"
+  },
+  {
+    "id": "vocab_109",
+    "word": "promote",
+    "phonetic": "/prəˈmoʊt/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を昇進させる、販促する",
+    "exampleEn": "Ms. Suzuki was promoted to senior manager in April.",
+    "exampleJa": "鈴木さんは4月にシニアマネージャーに昇進しました。",
+    "category": "会社・人事"
+  },
+  {
+    "id": "vocab_110",
+    "word": "supervisor",
+    "phonetic": "/ˈsuː.pər.vaɪ.zər/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "上司、監督者",
+    "exampleEn": "Ask your supervisor to approve your vacation request.",
+    "exampleJa": "休暇申請の承認を上司に依頼してください。",
+    "category": "会社・人事"
+  },
+  {
+    "id": "vocab_111",
+    "word": "qualification",
+    "phonetic": "/ˌkwɑː.lə.fəˈkeɪ.ʃən/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "資格、適性、応募条件",
+    "exampleEn": "Applicants must meet all listed qualifications.",
+    "exampleJa": "応募者は記載されたすべての応募条件を満たす必要があります。",
+    "category": "会社・人事"
+  },
+  {
+    "id": "vocab_112",
+    "word": "benefit",
+    "phonetic": "/ˈben.ə.fɪt/",
+    "partOfSpeech": "名詞 / 動詞",
+    "meaningJa": "福利厚生、利益；利益を得る",
+    "exampleEn": "Full-time staff receive comprehensive health benefits.",
+    "exampleJa": "正社員は充実した健康保険などの福利厚生を受けられます。",
+    "category": "会社・人事"
+  },
+  {
+    "id": "vocab_113",
+    "word": "retire",
+    "phonetic": "/rɪˈtaɪər/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "退職する、引退する",
+    "exampleEn": "Mr. Honda will retire after thirty years of service.",
+    "exampleJa": "本田さんは30年間の勤務を経て退職します。",
+    "category": "会社・人事"
+  },
+  {
+    "id": "vocab_114",
+    "word": "resign",
+    "phonetic": "/rɪˈzaɪn/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "辞職する",
+    "exampleEn": "The director resigned to start his own business.",
+    "exampleJa": "その部長は起業するために辞職しました。",
+    "category": "会社・人事"
+  },
+  {
+    "id": "vocab_115",
+    "word": "payroll",
+    "phonetic": "/ˈpeɪ.roʊl/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "給与支払い名簿、給与計算",
+    "exampleEn": "Direct deposit changes must reach payroll by Tuesday.",
+    "exampleJa": "口座振込の変更は火曜日までに給与担当へ届ける必要があります。",
+    "category": "会社・人事"
+  },
+  {
+    "id": "vocab_116",
+    "word": "orientation",
+    "phonetic": "/ˌɔːr.i.enˈteɪ.ʃən/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "新入社員研修、オリエンテーション",
+    "exampleEn": "New hires attend orientation on their first Monday.",
+    "exampleJa": "新入社員は最初の月曜日にオリエンテーションを受けます。",
+    "category": "会社・人事"
+  },
+  {
+    "id": "vocab_117",
+    "word": "executive",
+    "phonetic": "/ɪɡˈzek.jə.tɪv/",
+    "partOfSpeech": "名詞 / 形容詞",
+    "meaningJa": "役員、重役；経営の",
+    "exampleEn": "Senior executives met to discuss the five-year plan.",
+    "exampleJa": "上級役員たちは5か年計画を話し合うため集まりました。",
+    "category": "会社・人事"
+  },
+  {
+    "id": "vocab_118",
+    "word": "transfer",
+    "phonetic": "/trænsˈfɜːr/",
+    "partOfSpeech": "動詞 / 名詞",
+    "meaningJa": "転勤する、転送する；異動",
+    "exampleEn": "He will transfer to the Nagoya office next month.",
+    "exampleJa": "彼は来月、名古屋オフィスへ転勤します。",
+    "category": "会社・人事"
+  },
+  {
+    "id": "vocab_119",
+    "word": "vacant",
+    "phonetic": "/ˈveɪ.kənt/",
+    "partOfSpeech": "形容詞",
+    "meaningJa": "空席の、空いている",
+    "exampleEn": "The company is looking to fill two vacant positions.",
+    "exampleJa": "会社は2つの欠員ポジションを埋めようとしています。",
+    "category": "会社・人事"
+  },
+  {
+    "id": "vocab_120",
+    "word": "evaluate",
+    "phonetic": "/ɪˈvæl.ju.eɪt/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を評価する",
+    "exampleEn": "Managers evaluate team performance twice a year.",
+    "exampleJa": "マネージャーは年に2回チームの業績を評価します。",
+    "category": "会社・人事"
+  },
+  {
+    "id": "vocab_121",
+    "word": "manufacture",
+    "phonetic": "/ˌmæn.jəˈfæk.tʃər/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を製造する",
+    "exampleEn": "This plant manufactures electric bicycle batteries.",
+    "exampleJa": "この工場は電動自転車のバッテリーを製造しています。",
+    "category": "製造・物流"
+  },
+  {
+    "id": "vocab_122",
+    "word": "warehouse",
+    "phonetic": "/ˈwer.haʊs/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "倉庫",
+    "exampleEn": "All seasonal goods are stored in our main warehouse.",
+    "exampleJa": "季節商品はすべてメイン倉庫に保管されています。",
+    "category": "製造・物流"
+  },
+  {
+    "id": "vocab_123",
+    "word": "inventory",
+    "phonetic": "/ˈɪn.vən.tɔːr.i/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "在庫、棚卸し",
+    "exampleEn": "Staff check the store inventory every Sunday night.",
+    "exampleJa": "スタッフは毎週日曜の夜に店舗の在庫を確認します。",
+    "category": "製造・物流"
+  },
+  {
+    "id": "vocab_124",
+    "word": "shipment",
+    "phonetic": "/ˈʃɪp.mənt/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "出荷、発送荷物",
+    "exampleEn": "The morning shipment arrived ahead of schedule.",
+    "exampleJa": "朝の出荷便は予定より早く到着しました。",
+    "category": "製造・物流"
+  },
+  {
+    "id": "vocab_125",
+    "word": "package",
+    "phonetic": "/ˈpæk.ɪdʒ/",
+    "partOfSpeech": "名詞 / 動詞",
+    "meaningJa": "荷物、梱包；〜を包装する",
+    "exampleEn": "Handle this glass package with extreme care.",
+    "exampleJa": "このガラスの荷物は細心の注意を払って扱ってください。",
+    "category": "製造・物流"
+  },
+  {
+    "id": "vocab_126",
+    "word": "inspect",
+    "phonetic": "/ɪnˈspekt/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を検査する、点検する",
+    "exampleEn": "Technicians inspect every unit before packaging.",
+    "exampleJa": "技術者は梱包前にすべての製品を検査します。",
+    "category": "製造・物流"
+  },
+  {
+    "id": "vocab_127",
+    "word": "assemble",
+    "phonetic": "/əˈsem.bəl/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を組み立てる、集まる",
+    "exampleEn": "The desk takes only twenty minutes to assemble.",
+    "exampleJa": "その机は組み立てるのに20分しかかかりません。",
+    "category": "製造・物流"
+  },
+  {
+    "id": "vocab_128",
+    "word": "distribute",
+    "phonetic": "/dɪˈstrɪb.juːt/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を流通させる、配布する",
+    "exampleEn": "We distribute fresh produce to local supermarkets.",
+    "exampleJa": "私たちは地元のスーパーに新鮮な農産物を卸しています。",
+    "category": "製造・物流"
+  },
+  {
+    "id": "vocab_129",
+    "word": "stock",
+    "phonetic": "/stɑːk/",
+    "partOfSpeech": "名詞 / 動詞",
+    "meaningJa": "在庫；〜を仕入れる",
+    "exampleEn": "Unfortunately, the black model is currently out of stock.",
+    "exampleJa": "あいにく、ブラックモデルは現在在庫切れです。",
+    "category": "製造・物流"
+  },
+  {
+    "id": "vocab_130",
+    "word": "freight",
+    "phonetic": "/freɪt/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "貨物、貨物輸送",
+    "exampleEn": "Air freight is faster but costs more than sea shipping.",
+    "exampleJa": "航空貨物は速いですが海上輸送よりコストがかかります。",
+    "category": "製造・物流"
+  },
+  {
+    "id": "vocab_131",
+    "word": "courier",
+    "phonetic": "/ˈkʊr.i.ər/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "宅配便、配達業者",
+    "exampleEn": "Important contracts were sent via overnight courier.",
+    "exampleJa": "重要な契約書は翌日配達の宅配便で送られました。",
+    "category": "製造・物流"
+  },
+  {
+    "id": "vocab_132",
+    "word": "capacity",
+    "phonetic": "/kəˈpæs.ə.ti/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "生産能力、収容能力",
+    "exampleEn": "The new factory will double our production capacity.",
+    "exampleJa": "新工場により当社の生産能力は2倍になります。",
+    "category": "製造・物流"
+  },
+  {
+    "id": "vocab_133",
+    "word": "component",
+    "phonetic": "/kəmˈpoʊ.nənt/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "部品、構成要素",
+    "exampleEn": "Each electronic component undergoes strict testing.",
+    "exampleJa": "各電子部品は厳しいテストを受けます。",
+    "category": "製造・物流"
+  },
+  {
+    "id": "vocab_134",
+    "word": "durable",
+    "phonetic": "/ˈdʊr.ə.bəl/",
+    "partOfSpeech": "形容詞",
+    "meaningJa": "耐久性のある、丈夫な",
+    "exampleEn": "This travel suitcase is lightweight yet very durable.",
+    "exampleJa": "このスーツケースは軽量でありながらとても丈夫です。",
+    "category": "製造・物流"
+  },
+  {
+    "id": "vocab_135",
+    "word": "shortage",
+    "phonetic": "/ˈʃɔːr.tɪdʒ/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "不足、品薄",
+    "exampleEn": "A chip shortage slowed production across the industry.",
+    "exampleJa": "半導体不足により業界全体で生産が遅れました。",
+    "category": "製造・物流"
+  },
+  {
+    "id": "vocab_136",
+    "word": "export",
+    "phonetic": "/ɪkˈspɔːrt/",
+    "partOfSpeech": "動詞 / 名詞",
+    "meaningJa": "〜を輸出する；輸出",
+    "exampleEn": "Japan exports precision machinery around the world.",
+    "exampleJa": "日本は精密機械を世界中に輸出しています。",
+    "category": "製造・物流"
+  },
+  {
+    "id": "vocab_137",
+    "word": "import",
+    "phonetic": "/ɪmˈpɔːrt/",
+    "partOfSpeech": "動詞 / 名詞",
+    "meaningJa": "〜を輸入する；輸入",
+    "exampleEn": "The cafe imports specialty coffee beans from Brazil.",
+    "exampleJa": "そのカフェはブラジルからスペシャルティコーヒー豆を輸入しています。",
+    "category": "製造・物流"
+  },
+  {
+    "id": "vocab_138",
+    "word": "dispatch",
+    "phonetic": "/dɪˈspætʃ/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を発送する、派遣する",
+    "exampleEn": "Orders placed before noon are dispatched the same day.",
+    "exampleJa": "正午までの注文は当日発送されます。",
+    "category": "製造・物流"
+  },
+  {
+    "id": "vocab_139",
+    "word": "fragile",
+    "phonetic": "/ˈfrædʒ.əl/",
+    "partOfSpeech": "形容詞",
+    "meaningJa": "壊れやすい",
+    "exampleEn": "Please place a fragile sticker on the ceramic box.",
+    "exampleJa": "陶器の箱には「割れ物注意」のシールを貼ってください。",
+    "category": "製造・物流"
+  },
+  {
+    "id": "vocab_140",
+    "word": "logistics",
+    "phonetic": "/ləˈdʒɪs.tɪks/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "物流、ロジスティクス",
+    "exampleEn": "Better logistics software reduced our shipping errors.",
+    "exampleJa": "より良い物流ソフトにより誤配送が減りました。",
+    "category": "製造・物流"
+  },
+  {
+    "id": "vocab_141",
+    "word": "launch",
+    "phonetic": "/lɔːntʃ/",
+    "partOfSpeech": "動詞 / 名詞",
+    "meaningJa": "〜を発売する、開始する；発売",
+    "exampleEn": "The brand will launch its autumn line in September.",
+    "exampleJa": "そのブランドは9月に秋物ラインを発売します。",
+    "category": "顧客・マーケティング"
+  },
+  {
+    "id": "vocab_142",
+    "word": "campaign",
+    "phonetic": "/kæmˈpeɪn/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "キャンペーン、宣伝活動",
+    "exampleEn": "Our social media campaign reached two million users.",
+    "exampleJa": "SNSキャンペーンは200万人のユーザーに届きました。",
+    "category": "顧客・マーケティング"
+  },
+  {
+    "id": "vocab_143",
+    "word": "advertise",
+    "phonetic": "/ˈæd.vər.taɪz/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を宣伝する、広告を出す",
+    "exampleEn": "We advertise our weekend sale on local radio.",
+    "exampleJa": "私たちは地元ラジオで週末セールを宣伝しています。",
+    "category": "顧客・マーケティング"
+  },
+  {
+    "id": "vocab_144",
+    "word": "brochure",
+    "phonetic": "/broʊˈʃʊr/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "パンフレット、小冊子",
+    "exampleEn": "Pick up a free travel brochure at the information desk.",
+    "exampleJa": "案内所で無料の旅行パンフレットをお受け取りください。",
+    "category": "顧客・マーケティング"
+  },
+  {
+    "id": "vocab_145",
+    "word": "survey",
+    "phonetic": "/ˈsɜːr.veɪ/",
+    "partOfSpeech": "名詞 / 動詞",
+    "meaningJa": "アンケート調査；〜を調査する",
+    "exampleEn": "Please complete our short customer satisfaction survey.",
+    "exampleJa": "簡単な顧客満足度アンケートにご協力ください。",
+    "category": "顧客・マーケティング"
+  },
+  {
+    "id": "vocab_146",
+    "word": "feedback",
+    "phonetic": "/ˈfiːd.bæk/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "フィードバック、意見・感想",
+    "exampleEn": "We use user feedback to improve every new release.",
+    "exampleJa": "私たちはすべての新バージョン改善にユーザーの意見を活用しています。",
+    "category": "顧客・マーケティング"
+  },
+  {
+    "id": "vocab_147",
+    "word": "loyal",
+    "phonetic": "/ˈlɔɪ.əl/",
+    "partOfSpeech": "形容詞",
+    "meaningJa": "忠実な、常連の",
+    "exampleEn": "Loyal customers earn bonus points on every visit.",
+    "exampleJa": "常連のお客様は来店ごとにボーナスポイントを獲得できます。",
+    "category": "顧客・マーケティング"
+  },
+  {
+    "id": "vocab_148",
+    "word": "competitor",
+    "phonetic": "/kəmˈpet.ə.tər/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "競合他社、競争相手",
+    "exampleEn": "Our prices remain lower than our main competitor's.",
+    "exampleJa": "当社の価格は主要競合他社よりも低く抑えられています。",
+    "category": "顧客・マーケティング"
+  },
+  {
+    "id": "vocab_149",
+    "word": "strategy",
+    "phonetic": "/ˈstræt.ə.dʒi/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "戦略",
+    "exampleEn": "The team created a fresh strategy for online sales.",
+    "exampleJa": "チームはオンライン販売向けの新しい戦略を作りました。",
+    "category": "顧客・マーケティング"
+  },
+  {
+    "id": "vocab_150",
+    "word": "demand",
+    "phonetic": "/dɪˈmænd/",
+    "partOfSpeech": "名詞 / 動詞",
+    "meaningJa": "需要；〜を要求する",
+    "exampleEn": "Strong demand for hybrid cars boosted factory output.",
+    "exampleJa": "ハイブリッド車への強い需要が工場の生産を押し上げました。",
+    "category": "顧客・マーケティング"
+  },
+  {
+    "id": "vocab_151",
+    "word": "retail",
+    "phonetic": "/ˈriː.teɪl/",
+    "partOfSpeech": "名詞 / 形容詞",
+    "meaningJa": "小売、小売りの",
+    "exampleEn": "She has ten years of experience in retail management.",
+    "exampleJa": "彼女には小売店管理で10年の経験があります。",
+    "category": "顧客・マーケティング"
+  },
+  {
+    "id": "vocab_152",
+    "word": "merchandise",
+    "phonetic": "/ˈmɜːr.tʃən.daɪz/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "商品（不可算名詞）",
+    "exampleEn": "All winter merchandise is now thirty percent off.",
+    "exampleJa": "冬物商品はすべて現在30%オフです。",
+    "category": "顧客・マーケティング"
+  },
+  {
+    "id": "vocab_153",
+    "word": "subscribe",
+    "phonetic": "/səbˈskraɪb/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "定期購読する、登録する",
+    "exampleEn": "Subscribe to our newsletter for weekly recipes.",
+    "exampleJa": "毎週のレシピを受け取るにはニュースレターに登録してください。",
+    "category": "顧客・マーケティング"
+  },
+  {
+    "id": "vocab_154",
+    "word": "voucher",
+    "phonetic": "/ˈvaʊ.tʃər/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "引換券、割引券",
+    "exampleEn": "Present this voucher at checkout to save ten dollars.",
+    "exampleJa": "レジでこの割引券を提示すると10ドル割引になります。",
+    "category": "顧客・マーケティング"
+  },
+  {
+    "id": "vocab_155",
+    "word": "satisfaction",
+    "phonetic": "/ˌsæt.ɪsˈfæk.ʃən/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "満足、満足度",
+    "exampleEn": "High customer satisfaction led to repeat orders.",
+    "exampleJa": "高い顧客満足度がリピート注文につながりました。",
+    "category": "顧客・マーケティング"
+  },
+  {
+    "id": "vocab_156",
+    "word": "complimentary",
+    "phonetic": "/ˌkɑːm.pləˈmen.tər.i/",
+    "partOfSpeech": "形容詞",
+    "meaningJa": "無料の、サービスの",
+    "exampleEn": "Hotel guests receive a complimentary breakfast buffet.",
+    "exampleJa": "宿泊客は無料の朝食ビュッフェを利用できます。",
+    "category": "顧客・マーケティング"
+  },
+  {
+    "id": "vocab_157",
+    "word": "reputation",
+    "phonetic": "/ˌrep.jəˈteɪ.ʃən/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "評判、名声",
+    "exampleEn": "The bakery has a great reputation for fresh bread.",
+    "exampleJa": "そのパン屋は焼きたてパンで素晴らしい評判を得ています。",
+    "category": "顧客・マーケティング"
+  },
+  {
+    "id": "vocab_158",
+    "word": "attract",
+    "phonetic": "/əˈtrækt/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を引きつける、集客する",
+    "exampleEn": "The renovated mall attracted thousands of shoppers.",
+    "exampleJa": "改装されたモールは何千人もの買い物客を集めました。",
+    "category": "顧客・マーケティング"
+  },
+  {
+    "id": "vocab_159",
+    "word": "feature",
+    "phonetic": "/ˈfiː.tʃər/",
+    "partOfSpeech": "名詞 / 動詞",
+    "meaningJa": "特徴、機能；〜を目玉にする",
+    "exampleEn": "The new camera features improved night photography.",
+    "exampleJa": "新しいカメラは強化された夜間撮影機能を備えています。",
+    "category": "顧客・マーケティング"
+  },
+  {
+    "id": "vocab_160",
+    "word": "target",
+    "phonetic": "/ˈtɑːr.ɡɪt/",
+    "partOfSpeech": "名詞 / 動詞",
+    "meaningJa": "目標、対象；〜を標的にする",
+    "exampleEn": "The app targets busy professionals learning English.",
+    "exampleJa": "そのアプリは英語を学ぶ忙しい社会人を対象としています。",
+    "category": "顧客・マーケティング"
+  },
+  {
+    "id": "vocab_161",
+    "word": "facility",
+    "phonetic": "/fəˈsɪl.ə.ti/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "施設、設備",
+    "exampleEn": "The training facility is close to the main station.",
+    "exampleJa": "その研修施設は主要駅の近くにあります。",
+    "category": "出張・施設"
+  },
+  {
+    "id": "vocab_162",
+    "word": "departure",
+    "phonetic": "/dɪˈpɑːr.tʃər/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "出発",
+    "exampleEn": "Passengers should arrive two hours before departure.",
+    "exampleJa": "乗客は出発の2時間前に到着すべきです。",
+    "category": "出張・施設"
+  },
+  {
+    "id": "vocab_163",
+    "word": "itinerary",
+    "phonetic": "/aɪˈtɪn.ə.rer.i/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "旅行日程表、旅程",
+    "exampleEn": "My assistant sent the finalized flight itinerary.",
+    "exampleJa": "アシスタントが確定したフライト旅程表を送ってくれました。",
+    "category": "出張・施設"
+  },
+  {
+    "id": "vocab_164",
+    "word": "reservation",
+    "phonetic": "/ˌrez.ərˈveɪ.ʃən/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "予約",
+    "exampleEn": "I have a dinner reservation under the name Tanaka.",
+    "exampleJa": "田中という名前でディナーの予約をしています。",
+    "category": "出張・施設"
+  },
+  {
+    "id": "vocab_165",
+    "word": "boarding",
+    "phonetic": "/ˈbɔːr.dɪŋ/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "搭乗、乗車",
+    "exampleEn": "Boarding for Flight 402 begins at Gate 14.",
+    "exampleJa": "402便の搭乗は14番ゲートで始まります。",
+    "category": "出張・施設"
+  },
+  {
+    "id": "vocab_166",
+    "word": "destination",
+    "phonetic": "/ˌdes.təˈneɪ.ʃən/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "目的地",
+    "exampleEn": "Please check the baggage tag for your final destination.",
+    "exampleJa": "手荷物タグで最終目的地を確認してください。",
+    "category": "出張・施設"
+  },
+  {
+    "id": "vocab_167",
+    "word": "commute",
+    "phonetic": "/kəˈmjuːt/",
+    "partOfSpeech": "動詞 / 名詞",
+    "meaningJa": "通勤する；通勤",
+    "exampleEn": "Many employees commute to the city by express train.",
+    "exampleJa": "多くの社員が急行電車で市内へ通勤しています。",
+    "category": "出張・施設"
+  },
+  {
+    "id": "vocab_168",
+    "word": "shuttle",
+    "phonetic": "/ˈʃʌt.əl/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "シャトルバス、定期連絡便",
+    "exampleEn": "A free airport shuttle runs every twenty minutes.",
+    "exampleJa": "無料の空港シャトルバスが20分ごとに運行しています。",
+    "category": "出張・施設"
+  },
+  {
+    "id": "vocab_169",
+    "word": "renovate",
+    "phonetic": "/ˈren.ə.veɪt/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を改装する、修復する",
+    "exampleEn": "The library will close in March to renovate the roof.",
+    "exampleJa": "図書館は屋根の改装のため3月に休館します。",
+    "category": "出張・施設"
+  },
+  {
+    "id": "vocab_170",
+    "word": "relocate",
+    "phonetic": "/ˌriːˈloʊ.keɪt/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "移転する",
+    "exampleEn": "Our headquarters will relocate to Yokohama in autumn.",
+    "exampleJa": "本社は秋に横浜へ移転します。",
+    "category": "出張・施設"
+  },
+  {
+    "id": "vocab_171",
+    "word": "premises",
+    "phonetic": "/ˈprem.ɪ.sɪz/",
+    "partOfSpeech": "名詞(複数)",
+    "meaningJa": "敷地、建物内",
+    "exampleEn": "Smoking is strictly prohibited on company premises.",
+    "exampleJa": "会社の敷地内では喫煙が厳しく禁止されています。",
+    "category": "出張・施設"
+  },
+  {
+    "id": "vocab_172",
+    "word": "lobby",
+    "phonetic": "/ˈlɑː.bi/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "ロビー、玄関ホール",
+    "exampleEn": "Please wait in the main lobby until your host arrives.",
+    "exampleJa": "担当者が到着するまでメインロビーでお待ちください。",
+    "category": "出張・施設"
+  },
+  {
+    "id": "vocab_173",
+    "word": "parking",
+    "phonetic": "/ˈpɑːr.kɪŋ/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "駐車、駐車場",
+    "exampleEn": "Validated parking is available behind the building.",
+    "exampleJa": "ビルの裏手に割引認証付きの駐車場があります。",
+    "category": "出張・施設"
+  },
+  {
+    "id": "vocab_174",
+    "word": "downtown",
+    "phonetic": "/ˌdaʊnˈtaʊn/",
+    "partOfSpeech": "副詞 / 形容詞",
+    "meaningJa": "都心へ、中心街の",
+    "exampleEn": "The hotel is located right in downtown Sapporo.",
+    "exampleJa": "そのホテルは札幌の中心街のど真ん中にあります。",
+    "category": "出張・施設"
+  },
+  {
+    "id": "vocab_175",
+    "word": "adjacent",
+    "phonetic": "/əˈdʒeɪ.sənt/",
+    "partOfSpeech": "形容詞",
+    "meaningJa": "隣接した、すぐ隣の",
+    "exampleEn": "The cafe is adjacent to the central bus terminal.",
+    "exampleJa": "そのカフェは中央バスターミナルのすぐ隣にあります。",
+    "category": "出張・施設"
+  },
+  {
+    "id": "vocab_176",
+    "word": "maintenance",
+    "phonetic": "/ˈmeɪn.tən.əns/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "保守、メンテナンス、整備",
+    "exampleEn": "The elevator is closed today for routine maintenance.",
+    "exampleJa": "エレベーターは定期点検のため本日停止しています。",
+    "category": "出張・施設"
+  },
+  {
+    "id": "vocab_177",
+    "word": "accessible",
+    "phonetic": "/əkˈses.ə.bəl/",
+    "partOfSpeech": "形容詞",
+    "meaningJa": "アクセスしやすい、利用しやすい",
+    "exampleEn": "The museum is easily accessible by subway.",
+    "exampleJa": "その博物館は地下鉄で簡単にアクセスできます。",
+    "category": "出張・施設"
+  },
+  {
+    "id": "vocab_178",
+    "word": "delay",
+    "phonetic": "/dɪˈleɪ/",
+    "partOfSpeech": "名詞 / 動詞",
+    "meaningJa": "遅延；〜を遅らせる",
+    "exampleEn": "Heavy fog caused a two-hour flight delay.",
+    "exampleJa": "濃霧によりフライトが2時間遅延しました。",
+    "category": "出張・施設"
+  },
+  {
+    "id": "vocab_179",
+    "word": "luggage",
+    "phonetic": "/ˈlʌɡ.ɪdʒ/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "手荷物（不可算名詞）",
+    "exampleEn": "You may store your luggage at the front desk.",
+    "exampleJa": "フロントデスクに手荷物を預けることができます。",
+    "category": "出張・施設"
+  },
+  {
+    "id": "vocab_180",
+    "word": "check-in",
+    "phonetic": "/ˈtʃek.ɪn/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "チェックイン、搭乗手続き",
+    "exampleEn": "Online check-in opens 24 hours before takeoff.",
+    "exampleJa": "オンラインチェックインは離陸の24時間前に始まります。",
+    "category": "出張・施設"
+  },
+  {
+    "id": "vocab_181",
+    "word": "efficient",
+    "phonetic": "/ɪˈfɪʃ.ənt/",
+    "partOfSpeech": "形容詞",
+    "meaningJa": "効率的な",
+    "exampleEn": "The new system is faster and more efficient.",
+    "exampleJa": "新しいシステムはより速く、より効率的です。",
+    "category": "品質・改善"
+  },
+  {
+    "id": "vocab_182",
+    "word": "resolve",
+    "phonetic": "/rɪˈzɑːlv/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を解決する",
+    "exampleEn": "Support quickly resolved the login error.",
+    "exampleJa": "サポートはログインエラーを素早く解決しました。",
+    "category": "品質・改善"
+  },
+  {
+    "id": "vocab_183",
+    "word": "issue",
+    "phonetic": "/ˈɪʃ.uː/",
+    "partOfSpeech": "名詞 / 動詞",
+    "meaningJa": "問題点、課題；〜を発行する",
+    "exampleEn": "Please report any billing issues to our office.",
+    "exampleJa": "請求上の問題があれば当社オフィスまでご報告ください。",
+    "category": "品質・改善"
+  },
+  {
+    "id": "vocab_184",
+    "word": "defect",
+    "phonetic": "/ˈdiː.fekt/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "欠陥、不具合",
+    "exampleEn": "Items with manufacturing defects will be replaced free.",
+    "exampleJa": "製造上の欠陥がある商品は無料で交換されます。",
+    "category": "品質・改善"
+  },
+  {
+    "id": "vocab_185",
+    "word": "replace",
+    "phonetic": "/rɪˈpleɪs/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を交換する、取り替える",
+    "exampleEn": "We will replace the damaged keyboard right away.",
+    "exampleJa": "破損したキーボードを直ちに交換いたします。",
+    "category": "品質・改善"
+  },
+  {
+    "id": "vocab_186",
+    "word": "upgrade",
+    "phonetic": "/ʌpˈɡreɪd/",
+    "partOfSpeech": "動詞 / 名詞",
+    "meaningJa": "〜をアップグレードする；改良",
+    "exampleEn": "IT will upgrade the office Wi-Fi this weekend.",
+    "exampleJa": "IT部門は今週末にオフィスのWi-Fiを強化します。",
+    "category": "品質・改善"
+  },
+  {
+    "id": "vocab_187",
+    "word": "improve",
+    "phonetic": "/ɪmˈpruːv/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を改善する、向上させる",
+    "exampleEn": "Daily practice will steadily improve your TOEIC score.",
+    "exampleJa": "毎日の練習でTOEICスコアは着実に伸びます。",
+    "category": "品質・改善"
+  },
+  {
+    "id": "vocab_188",
+    "word": "prevent",
+    "phonetic": "/prɪˈvent/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を防ぐ、防止する",
+    "exampleEn": "Regular backups prevent accidental data loss.",
+    "exampleJa": "定期的なバックアップは誤ったデータ消失を防ぎます。",
+    "category": "品質・改善"
+  },
+  {
+    "id": "vocab_189",
+    "word": "complaint",
+    "phonetic": "/kəmˈpleɪnt/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "苦情、クレーム",
+    "exampleEn": "Every customer complaint is handled with care.",
+    "exampleJa": "お客様からの苦情はすべて丁寧に対応されます。",
+    "category": "品質・改善"
+  },
+  {
+    "id": "vocab_190",
+    "word": "malfunction",
+    "phonetic": "/ˌmælˈfʌŋk.ʃən/",
+    "partOfSpeech": "名詞 / 動詞",
+    "meaningJa": "故障、誤作動；故障する",
+    "exampleEn": "Call technicians immediately if a sensor malfunctions.",
+    "exampleJa": "センサーが誤作動したら直ちに技術者を呼んでください。",
+    "category": "品質・改善"
+  },
+  {
+    "id": "vocab_191",
+    "word": "outage",
+    "phonetic": "/ˈaʊ.tɪdʒ/",
+    "partOfSpeech": "名詞",
+    "meaningJa": "停電、システム停止",
+    "exampleEn": "A brief power outage affected the third floor.",
+    "exampleJa": "短い停電が3階に影響を与えました。",
+    "category": "品質・改善"
+  },
+  {
+    "id": "vocab_192",
+    "word": "temporary",
+    "phonetic": "/ˈtem.pə.rer.i/",
+    "partOfSpeech": "形容詞",
+    "meaningJa": "一時的な",
+    "exampleEn": "The website is undergoing temporary maintenance.",
+    "exampleJa": "ウェブサイトは一時的なメンテナンス中です。",
+    "category": "品質・改善"
+  },
+  {
+    "id": "vocab_193",
+    "word": "permanent",
+    "phonetic": "/ˈpɜːr.mə.nənt/",
+    "partOfSpeech": "形容詞",
+    "meaningJa": "恒久的な、正社員の",
+    "exampleEn": "She was offered a permanent position after training.",
+    "exampleJa": "彼女は研修後に正社員のポジションを提示されました。",
+    "category": "品質・改善"
+  },
+  {
+    "id": "vocab_194",
+    "word": "accurate",
+    "phonetic": "/ˈæk.jər.ət/",
+    "partOfSpeech": "形容詞",
+    "meaningJa": "正確な",
+    "exampleEn": "Please make sure all figures in the table are accurate.",
+    "exampleJa": "表の中のすべての数値が正確か確認してください。",
+    "category": "品質・改善"
+  },
+  {
+    "id": "vocab_195",
+    "word": "thorough",
+    "phonetic": "/ˈθɜːr.oʊ/",
+    "partOfSpeech": "形容詞",
+    "meaningJa": "徹底的な、入念な",
+    "exampleEn": "The team conducted a thorough safety inspection.",
+    "exampleJa": "チームは徹底的な安全点検を実施しました。",
+    "category": "品質・改善"
+  },
+  {
+    "id": "vocab_196",
+    "word": "streamline",
+    "phonetic": "/ˈstriːm.laɪn/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "〜を効率化する、合理化する",
+    "exampleEn": "New software helped streamline our approval process.",
+    "exampleJa": "新しいソフトにより承認プロセスが効率化されました。",
+    "category": "品質・改善"
+  },
+  {
+    "id": "vocab_197",
+    "word": "comply",
+    "phonetic": "/kəmˈplaɪ/",
+    "partOfSpeech": "動詞",
+    "meaningJa": "（規則などに）従う、準拠する",
+    "exampleEn": "All factories must comply with environmental laws.",
+    "exampleJa": "すべての工場は環境法を遵守しなければなりません。",
+    "category": "品質・改善"
+  },
+  {
+    "id": "vocab_198",
+    "word": "strictly",
+    "phonetic": "/ˈstrɪkt.li/",
+    "partOfSpeech": "副詞",
+    "meaningJa": "厳密に、厳格に",
+    "exampleEn": "Confidential files must be strictly protected.",
+    "exampleJa": "機密ファイルは厳重に保護されなければなりません。",
+    "category": "品質・改善"
+  },
+  {
+    "id": "vocab_199",
+    "word": "significant",
+    "phonetic": "/sɪɡˈnɪf.ə.kənt/",
+    "partOfSpeech": "形容詞",
+    "meaningJa": "大幅な、重要な",
+    "exampleEn": "The redesign led to a significant drop in errors.",
+    "exampleJa": "再設計によりエラーが大幅に減少しました。",
+    "category": "品質・改善"
+  },
+  {
+    "id": "vocab_200",
+    "word": "innovative",
+    "phonetic": "/ˈɪn.ə.veɪ.tɪv/",
+    "partOfSpeech": "形容詞",
+    "meaningJa": "革新的な",
+    "exampleEn": "The startup won an award for its innovative design.",
+    "exampleJa": "そのスタートアップは革新的なデザインで賞を受賞しました。",
+    "category": "品質・改善"
   }
 ]

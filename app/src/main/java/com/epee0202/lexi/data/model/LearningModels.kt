@@ -30,7 +30,9 @@ enum class VocabStatus {
 
 enum class QuestionSourceType {
     GRAMMAR,
-    PART5
+    PART5,
+    PART6,
+    PART7
 }
 
 data class AppSettings(
@@ -58,20 +60,44 @@ data class GrammarUnitProgress(
     val isCompleted: Boolean get() = totalQuestions > 0 && masteredCount >= totalQuestions
 }
 
+data class Part6PassageProgress(
+    val passage: Part6Passage,
+    val masteredCount: Int,
+    val attemptedCount: Int
+) {
+    val totalQuestions: Int get() = passage.questions.size
+    val isCompleted: Boolean get() = totalQuestions > 0 && masteredCount >= totalQuestions
+}
+
+data class Part7PassageProgress(
+    val passage: Part7Passage,
+    val masteredCount: Int,
+    val attemptedCount: Int
+) {
+    val totalQuestions: Int get() = passage.questions.size
+    val isCompleted: Boolean get() = totalQuestions > 0 && masteredCount >= totalQuestions
+}
+
 data class ReviewQuestionItem(
     val questionId: String,
     val sourceType: QuestionSourceType,
     val categoryLabel: String,
     val prompt: String,
+    val passageTitle: String? = null,
+    val passageBody: String? = null,
     val choices: List<String>,
     val correctIndex: Int,
     val explanationJa: String,
     val translationJa: String? = null,
     val wrongCount: Int = 1
 ) {
-    fun completedSentence(): String {
+    fun speakableText(): String {
         val answer = choices.getOrElse(correctIndex) { "" }
-        return prompt.replace("_______", answer)
+        return if (prompt.contains("_______")) {
+            prompt.replace("_______", answer)
+        } else {
+            prompt
+        }
     }
 }
 
@@ -84,6 +110,11 @@ data class HomeDashboardStats(
     val totalGrammarUnits: Int = 0,
     val masteredVocabCount: Int = 0,
     val totalVocabCount: Int = 0,
+    val totalPart5Count: Int = 0,
+    val completedPart6Passages: Int = 0,
+    val totalPart6Passages: Int = 0,
+    val completedPart7Passages: Int = 0,
+    val totalPart7Passages: Int = 0,
     val weakQuestionCount: Int = 0,
     val weakVocabCount: Int = 0
 ) {

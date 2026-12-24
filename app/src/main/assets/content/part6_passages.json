@@ -1,0 +1,622 @@
+[
+  {
+    "id": "p6_01",
+    "order": 1,
+    "title": "社内会議室システム更新のお知らせ",
+    "documentType": "社内メール",
+    "body": "To: All Staff\nFrom: IT Support Desk\nSubject: Upgrade to Room Booking System\n\nStarting next Monday, our office will launch an updated booking system for all conference rooms. The new platform allows employees to reserve spaces [1] from their smartphones or laptops. [2] In addition, the system will automatically send calendar reminders fifteen minutes before each meeting. All existing reservations for next month have already been [3] to the new platform, so you do not need to re-enter them. Please attend a short online briefing this Friday at 2:00 P.M. [4] you can learn how to use the new dashboard.",
+    "translationJa": "宛先: 全社員 / 差出人: ITサポートデスク / 件名: 会議室予約システムの更新\n\n来週月曜日より、すべての会議室で新しい予約システムを導入します。新しいプラットフォームにより、社員はスマートフォンやノートPCから簡単に会議室を予約できるようになります。これまでの紙の予約表は今後使用されなくなります。さらに、システムは各会議の15分前に自動でカレンダー通知を送信します。来月分の既存予約はすでに新プラットフォームへ移行済みのため、再入力は不要です。新しいダッシュボードの使い方を学べるよう、今週金曜日の午後2時からの短いオンライン説明会にご参加ください。",
+    "questions": [
+      {
+        "id": "p6_01_q1",
+        "blankNumber": 1,
+        "questionType": "品詞",
+        "choices": [
+          "easy",
+          "easily",
+          "easiness",
+          "easier"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "動詞 reserve（予約する）を修飾するため、副詞 easily（簡単に）が正解です。"
+      },
+      {
+        "id": "p6_01_q2",
+        "blankNumber": 2,
+        "questionType": "文挿入",
+        "choices": [
+          "Paper sign-up sheets will no longer be used.",
+          "The cafeteria menu will change next week.",
+          "Please return your parking pass to security.",
+          "Our Tokyo branch opened ten years ago."
+        ],
+        "correctIndex": 0,
+        "explanationJa": "新しいデジタル予約システムの導入を説明する流れなので、「紙の予約表はもう使われなくなる」という(A)が文脈に最も自然につながります。"
+      },
+      {
+        "id": "p6_01_q3",
+        "blankNumber": 3,
+        "questionType": "受動態",
+        "choices": [
+          "transfer",
+          "transferring",
+          "transferred",
+          "transfers"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "have already been + 過去分詞（現在完了の受動態）で「すでに移行された」を表す transferred が正解です。"
+      },
+      {
+        "id": "p6_01_q4",
+        "blankNumber": 4,
+        "questionType": "接続詞",
+        "choices": [
+          "despite",
+          "so that",
+          "during",
+          "unless"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "後ろに you can learn (S+V) が続き、「〜できるように」という目的を表す接続詞 so that が正解です。"
+      }
+    ]
+  },
+  {
+    "id": "p6_02",
+    "order": 2,
+    "title": "顧客向け配送遅延のお詫びメール",
+    "documentType": "顧客メール",
+    "body": "Dear Ms. Lin,\n\nThank you for your recent order (#4821) from GreenLeaf Home Goods. We are writing to inform you that your shipment of ceramic bowls has been [1] delayed due to severe winter weather at our regional hub. Your package is now scheduled to arrive [2] Thursday, January 14. [3] We sincerely apologize for any inconvenience this change may cause. As a token of our appreciation for your patience, please use the code WINTER15 to enjoy a 15 percent [4] on your next purchase.\n\nWarm regards,\nCustomer Care Team",
+    "translationJa": "リン様\n\nGreenLeaf Home Goodsでのご注文（#4821）ありがとうございます。地域拠点での厳しい冬天候のため、陶器ボウルの発送がわずかに遅れていることをお知らせいたします。お荷物は現在、1月14日（木）に到着予定です。ウェブサイト上でリアルタイムに荷物を追跡していただけます。この変更によりご不便をおかけしますことを心よりお詫び申し上げます。お待ちいただく感謝のしるしとして、次回のご購入時に15%割引になるコード WINTER15 をぜひご利用ください。",
+    "questions": [
+      {
+        "id": "p6_02_q1",
+        "blankNumber": 1,
+        "questionType": "品詞",
+        "choices": [
+          "slight",
+          "slightly",
+          "slightness",
+          "slighter"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "過去分詞 delayed（遅れた）を修飾するため、副詞 slightly（わずかに）が正解です。"
+      },
+      {
+        "id": "p6_02_q2",
+        "blankNumber": 2,
+        "questionType": "前置詞",
+        "choices": [
+          "at",
+          "in",
+          "on",
+          "for"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "特定の日付・曜日（Thursday, January 14）の前には前置詞 on を使います。"
+      },
+      {
+        "id": "p6_02_q3",
+        "blankNumber": 3,
+        "questionType": "文挿入",
+        "choices": [
+          "You can track your package in real time on our website.",
+          "Our new store will open in downtown Osaka.",
+          "Please submit your resume before the deadline.",
+          "All employees must attend the safety briefing."
+        ],
+        "correctIndex": 0,
+        "explanationJa": "直前の「1月14日到着予定」という配送案内に続けて、「ウェブサイトでリアルタイムに追跡できる」と補足する(A)が自然です。"
+      },
+      {
+        "id": "p6_02_q4",
+        "blankNumber": 4,
+        "questionType": "語彙",
+        "choices": [
+          "receipt",
+          "discount",
+          "deposit",
+          "budget"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "クーポンコード WINTER15 を使った「15%の割引」を表す discount が正解です。"
+      }
+    ]
+  },
+  {
+    "id": "p6_03",
+    "order": 3,
+    "title": "新店舗グランドオープン広告",
+    "documentType": "広告・案内",
+    "body": "Grand Opening: Harbor Fresh Bakery!\n\nWe are thrilled to announce that Harbor Fresh Bakery will open its third [1] on Central Avenue this Saturday at 8:00 A.M. Our bakers use organic flour and local ingredients to prepare fresh bread and pastries every morning. During our opening weekend, the first 100 customers each day will receive a [2] cup of house-roasted coffee. [3] Whether you are stopping by before work or relaxing with friends, we have comfortable seating and free Wi-Fi. Visit us this weekend and discover why Harbor Fresh has become the city's [4] neighborhood bakery!",
+    "translationJa": "グランドオープン：Harbor Fresh Bakery！\n\n今週土曜日の午前8時、セントラル通りにHarbor Fresh Bakeryの3号店をオープンすることをお知らせします。当店のパン職人は毎朝、有機小麦粉と地元食材を使って焼きたてのパンや焼き菓子を作っています。オープン週末の間、各日先着100名様に自家焙煎コーヒーを1杯無料でプレゼントします。焼き菓子全品の20%オフセールも実施します。出勤前の立ち寄りでも、ご友人とのくつろぎでも、快適な座席と無料Wi-Fiをご用意しています。今週末ぜひお越しいただき、Harbor Freshが街で最も愛されるベーカリーになった理由を見つけてください！",
+    "questions": [
+      {
+        "id": "p6_03_q1",
+        "blankNumber": 1,
+        "questionType": "語彙",
+        "choices": [
+          "location",
+          "invoice",
+          "vacancy",
+          "itinerary"
+        ],
+        "correctIndex": 0,
+        "explanationJa": "ベーカリーの「3つ目の店舗・拠点」を意味する location が文脈に合います。"
+      },
+      {
+        "id": "p6_03_q2",
+        "blankNumber": 2,
+        "questionType": "語彙",
+        "choices": [
+          "mandatory",
+          "complimentary",
+          "overdue",
+          "temporary"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "先着100名に贈られる「無料の」コーヒーを表す TOEIC 頻出語 complimentary が正解です。"
+      },
+      {
+        "id": "p6_03_q3",
+        "blankNumber": 3,
+        "questionType": "文挿入",
+        "choices": [
+          "We are also offering 20 percent off all baked goods.",
+          "Please contact the accounting department for invoices.",
+          "The elevator will be closed for inspection.",
+          "Applicants must have five years of driving experience."
+        ],
+        "correctIndex": 0,
+        "explanationJa": "直前のオープン記念特典（無料コーヒー）に続けて、別の割引特典（焼き菓子20%オフ）を付け加える(A)がぴったりです。"
+      },
+      {
+        "id": "p6_03_q4",
+        "blankNumber": 4,
+        "questionType": "比較・最上級",
+        "choices": [
+          "popular",
+          "more popular",
+          "most popular",
+          "popularly"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "the city's（街で）という範囲の中で「最も人気のある」を表す最上級 most popular が正解です。"
+      }
+    ]
+  },
+  {
+    "id": "p6_04",
+    "order": 4,
+    "title": "オフィスビル停電・点検のお知らせ",
+    "documentType": "館内掲示・通知",
+    "body": "NOTICE TO ALL TENANTS\n\nBuilding management will conduct routine electrical maintenance on Sunday, May 17, from 6:00 A.M. to 11:00 A.M. During this five-hour window, power to all offices and elevators will be [1] turned off. We strongly advise all tenants to back up important files and unplug computers before [2] the building on Friday evening. [3] Emergency stairwell lighting will remain active throughout the inspection. If you have any urgent concerns [4] this schedule, please contact the management office at extension 100.",
+    "translationJa": "テナント各位へのお知らせ\n\nビル管理会社は5月17日（日）午前6時から午前11時まで定期電気点検を実施します。この5時間の間、すべてのオフィスとエレベーターの電源が一時的に停止されます。金曜日の夕方に退館する前に、重要ファイルのバックアップとPCの電源プラグを抜くことを強くお勧めします。なお、当日は午前11時以降から通常通り入館いただけます。点検中も非常階段の照明は点灯したままになります。このスケジュールに関して緊急のご懸念がある場合は、内線100の管理事務所までご連絡ください。",
+    "questions": [
+      {
+        "id": "p6_04_q1",
+        "blankNumber": 1,
+        "questionType": "品詞",
+        "choices": [
+          "temporary",
+          "temporarily",
+          "temporariness",
+          "temporaries"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "動詞句 turned off（切られる）を修飾するため、副詞 temporarily（一時的に）が正解です。"
+      },
+      {
+        "id": "p6_04_q2",
+        "blankNumber": 2,
+        "questionType": "動名詞",
+        "choices": [
+          "leave",
+          "left",
+          "leaving",
+          "to leave"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "前置詞 before の後ろに動詞を置くため、動名詞 leaving が正解です。"
+      },
+      {
+        "id": "p6_04_q3",
+        "blankNumber": 3,
+        "questionType": "文挿入",
+        "choices": [
+          "Normal building access will resume at 11:00 A.M. that day.",
+          "The cafeteria now serves vegan sandwiches.",
+          "Congratulations to Ms. Mori on her promotion.",
+          "Please submit your travel receipts by Monday."
+        ],
+        "correctIndex": 0,
+        "explanationJa": "午前6時〜11時の電源停止の案内文なので、「同日午前11時に通常アクセスが再開する」という(A)が文脈に合致しています。"
+      },
+      {
+        "id": "p6_04_q4",
+        "blankNumber": 4,
+        "questionType": "前置詞",
+        "choices": [
+          "regarding",
+          "between",
+          "unless",
+          "although"
+        ],
+        "correctIndex": 0,
+        "explanationJa": "後ろが this schedule（名詞句）で「このスケジュールに関して」を表す前置詞 regarding が正解です。"
+      }
+    ]
+  },
+  {
+    "id": "p6_05",
+    "order": 5,
+    "title": "面接結果と採用オファー通知",
+    "documentType": "人事メール",
+    "body": "Dear Mr. Park,\n\nThank you for interviewing with Horizon Logistics last week. The hiring committee was very [1] by your background in supply chain analysis and your clear communication skills. We are pleased to offer you the position of Junior Operations Analyst at our Osaka office. Enclosed in this email is a formal offer letter outlining your starting salary, benefits, and proposed start date. [2] To accept this offer, please sign the document and return it [3] 5:00 P.M. on Wednesday, April 22. [4] you have any questions about the benefits package, please do not hesitate to call me directly.",
+    "translationJa": "パク様\n\n先週はHorizon Logisticsの面接にお越しいただきありがとうございました。採用委員会は、あなたのサプライチェーン分析の経歴と明快なコミュニケーション能力に大変感銘を受けました。大阪オフィスでのジュニア・オペレーションズ・アナリスト職の内定をお知らせできることを嬉しく思います。本メールに初任給・福利厚生・入社予定日を記載した正式なオファーレターを添付しています。すべての内容をよくご確認のうえ、ご不明点はお尋ねください。内定を承諾される場合は、4月22日（水）午後5時までに署名してご返送ください。万が一福利厚生についてご質問があれば、遠慮なく直接お電話ください。",
+    "questions": [
+      {
+        "id": "p6_05_q1",
+        "blankNumber": 1,
+        "questionType": "分詞",
+        "choices": [
+          "impress",
+          "impressing",
+          "impressed",
+          "impression"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "主語が人（The hiring committee）で「感銘を受けた」という感情を表すため、過去分詞 impressed が正解です。"
+      },
+      {
+        "id": "p6_05_q2",
+        "blankNumber": 2,
+        "questionType": "文挿入",
+        "choices": [
+          "Please review all details carefully before making your decision.",
+          "Our warehouse will be painted this weekend.",
+          "The flight from Seoul was delayed by two hours.",
+          "We have decided not to fill the position at this time."
+        ],
+        "correctIndex": 0,
+        "explanationJa": "オファーレターを添付した直後なので、「判断する前に詳細を注意深く確認してください」という(A)が自然です。"
+      },
+      {
+        "id": "p6_05_q3",
+        "blankNumber": 3,
+        "questionType": "前置詞",
+        "choices": [
+          "until",
+          "by",
+          "during",
+          "while"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "返送の締め切り期限（4月22日午後5時まで）を表すため、期限の by が正解です。"
+      },
+      {
+        "id": "p6_05_q4",
+        "blankNumber": 4,
+        "questionType": "仮定法倒置",
+        "choices": [
+          "Should",
+          "Would",
+          "Had",
+          "Were"
+        ],
+        "correctIndex": 0,
+        "explanationJa": "Should you have any questions ...（万が一ご質問があれば）の倒置構文です。"
+      }
+    ]
+  },
+  {
+    "id": "p6_06",
+    "order": 6,
+    "title": "年次顧客アンケートのご案内",
+    "documentType": "顧客案内",
+    "body": "Help Us Serve You Better!\n\nAt Metro Fitness Club, we are always looking for ways to improve our facilities and classes. Over the past year, we [1] ten new treadmills and expanded our evening yoga schedule based on member requests. Now, we would like to hear your thoughts again. Please take five minutes to complete our annual member survey online. [2] All responses are strictly confidential and will be used only to guide future [3]. Everyone who finishes the survey before June 30 will receive a complimentary guest pass [4] a friend or family member.",
+    "translationJa": "より良いサービスのためにご協力ください！\n\nMetro Fitness Clubでは、施設やクラスを改善する方法を常に探しています。この1年間で、会員様のご要望に基づき新しいランニングマシンを10台追加し、夜のヨガクラスを拡充しました。この度、改めて皆様のご意見をお聞かせください。5分ほどで回答できる年次会員アンケートにオンラインでご協力ください。アンケートにはホームページまたは会員アプリからアクセスできます。すべての回答は厳重に機密扱いとされ、今後の改善の指針としてのみ使用されます。6月30日までに回答を終えた全員に、ご友人やご家族向けの無料ゲストパスを差し上げます。",
+    "questions": [
+      {
+        "id": "p6_06_q1",
+        "blankNumber": 1,
+        "questionType": "時制",
+        "choices": [
+          "add",
+          "have added",
+          "will add",
+          "adding"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "Over the past year（この1年間で）は現在完了形と結びつくキーワードです。have added が正解です。"
+      },
+      {
+        "id": "p6_06_q2",
+        "blankNumber": 2,
+        "questionType": "文挿入",
+        "choices": [
+          "You can access the survey through our homepage or member app.",
+          "The swimming pool was built in 1998.",
+          "Please do not park in front of the fire exit.",
+          "Annual membership fees will be refunded tomorrow."
+        ],
+        "correctIndex": 0,
+        "explanationJa": "オンラインアンケートへの協力依頼の直後なので、アクセス方法を案内する(A)が最適です。"
+      },
+      {
+        "id": "p6_06_q3",
+        "blankNumber": 3,
+        "questionType": "品詞",
+        "choices": [
+          "improve",
+          "improved",
+          "improving",
+          "improvements"
+        ],
+        "correctIndex": 3,
+        "explanationJa": "形容詞 future の後ろには名詞が必要です。「改善点」を意味する複数名詞 improvements が正解です。"
+      },
+      {
+        "id": "p6_06_q4",
+        "blankNumber": 4,
+        "questionType": "前置詞",
+        "choices": [
+          "for",
+          "until",
+          "despite",
+          "between"
+        ],
+        "correctIndex": 0,
+        "explanationJa": "「友人や家族のためのゲストパス」を表す前置詞 for が正解です。"
+      }
+    ]
+  },
+  {
+    "id": "p6_07",
+    "order": 7,
+    "title": "出張経費精算ルール改定メモ",
+    "documentType": "社内メモ",
+    "body": "MEMORANDUM\nDate: September 2\nTo: All Sales Representatives\nFrom: Finance Department\nSubject: Updated Travel Reimbursement Policy\n\nEffective October 1, the company is introducing a faster digital process for submitting travel expenses. Instead of mailing paper forms, employees will upload photos of their receipts directly through the Finance Portal. [1] Please note that receipts must be uploaded within fourteen days of returning from a business trip. Approved claims will be [2] directly into your salary account within five business days. [3] the old system took nearly three weeks, this upgrade should greatly reduce waiting times. Please contact Maya Endo in Accounting if you need [4] setting up your portal login.",
+    "translationJa": "社内メモ：出張経費精算ポリシー改定のお知らせ\n\n10月1日より、出張経費を申請するためのより迅速なデジタル手続きを導入します。紙の用紙を郵送する代わりに、社員は領収書の写真をFinance Portalから直接アップロードします。この変更により紙の消費が減り、経理担当者の手入力ミスも防げます。領収書は出張から戻って14日以内にアップロードする必要があります。承認された申請額は5営業日以内に給与口座へ直接振り込まれます。旧システムは3週間近くかかっていましたが、今回の刷新により待ち時間が大幅に短縮されるはずです。ポータルのログイン設定でサポートが必要な場合は、経理部の遠藤マヤまでご連絡ください。",
+    "questions": [
+      {
+        "id": "p6_07_q1",
+        "blankNumber": 1,
+        "questionType": "文挿入",
+        "choices": [
+          "This change will save paper and prevent manual entry errors.",
+          "Sales representatives must attend the Osaka trade fair.",
+          "The parking garage will close at 8:00 P.M.",
+          "All printers on the second floor are out of toner."
+        ],
+        "correctIndex": 0,
+        "explanationJa": "紙の郵送からデジタル写真アップロードへ切り替えるメリットを説明する(A)が文脈にぴったり合います。"
+      },
+      {
+        "id": "p6_07_q2",
+        "blankNumber": 2,
+        "questionType": "語彙",
+        "choices": [
+          "deposited",
+          "canceled",
+          "postponed",
+          "inspected"
+        ],
+        "correctIndex": 0,
+        "explanationJa": "給与口座へ「振り込まれる（入金される）」を表す deposited が正解です。"
+      },
+      {
+        "id": "p6_07_q3",
+        "blankNumber": 3,
+        "questionType": "接続詞",
+        "choices": [
+          "Despite",
+          "Because",
+          "Since",
+          "Whereas"
+        ],
+        "correctIndex": 3,
+        "explanationJa": "旧システム（約3週間）と新システム（大幅短縮）を対比しているため、「〜である一方で」を表す接続詞 Whereas が正解です。"
+      },
+      {
+        "id": "p6_07_q4",
+        "blankNumber": 4,
+        "questionType": "品詞",
+        "choices": [
+          "assist",
+          "assistant",
+          "assistance",
+          "assisted"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "動詞 need の目的語となる不可算名詞 assistance（手助け・サポート）が正解です。"
+      }
+    ]
+  },
+  {
+    "id": "p6_08",
+    "order": 8,
+    "title": "ソフトウェア定期契約の更新案内",
+    "documentType": "契約更新通知",
+    "body": "Dear Valued Subscriber,\n\nYour annual subscription to CloudNote Pro is scheduled to [1] on November 30. To ensure uninterrupted access to your shared workspaces and cloud backups, your plan will automatically renew on December 1 using the credit card on file. The renewal rate remains $120 per year, [2] is the same price you paid last year. [3] If you wish to update your payment method or switch to a team plan, simply visit your Account Settings page. We thank you for [4] CloudNote Pro and look forward to supporting your productivity next year.",
+    "translationJa": "ご契約者様\n\nCloudNote Proの年間契約は11月30日に満了予定です。共有ワークスペースとクラウドバックアップを中断なくご利用いただくため、登録済みのクレジットカードで12月1日に自動更新されます。更新料金は年間120ドルのままで、昨年お支払いいただいた金額と同じです。更新をご希望されない場合は、11月28日までにいつでも解約いただけます。支払い方法の更新やチームプランへの変更は、アカウント設定ページから行えます。CloudNote Proをお選びいただきありがとうございます。来年も生産性向上をサポートできることを楽しみにしております。",
+    "questions": [
+      {
+        "id": "p6_08_q1",
+        "blankNumber": 1,
+        "questionType": "語彙",
+        "choices": [
+          "expire",
+          "launch",
+          "assemble",
+          "commute"
+        ],
+        "correctIndex": 0,
+        "explanationJa": "年間契約が11月30日に「満了する・期限切れになる」を表す expire が正解です。"
+      },
+      {
+        "id": "p6_08_q2",
+        "blankNumber": 2,
+        "questionType": "関係詞",
+        "choices": [
+          "who",
+          "which",
+          "where",
+          "what"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "カンマの後ろ（非制限用法）で前の金額 $120 per year を受ける関係代名詞 which が正解です（カンマの後ろに that は使えません）。"
+      },
+      {
+        "id": "p6_08_q3",
+        "blankNumber": 3,
+        "questionType": "文挿入",
+        "choices": [
+          "If you prefer not to renew, you may cancel anytime before November 28.",
+          "Our headquarters recently moved to a larger office.",
+          "Free coffee is served in the lobby on Fridays.",
+          "The conference keynote will start at 9:30 A.M."
+        ],
+        "correctIndex": 0,
+        "explanationJa": "自動更新と料金の説明に続き、更新したくない場合の解約期限を案内する(A)が最も自然です。"
+      },
+      {
+        "id": "p6_08_q4",
+        "blankNumber": 4,
+        "questionType": "動名詞",
+        "choices": [
+          "choose",
+          "chose",
+          "chosen",
+          "choosing"
+        ],
+        "correctIndex": 3,
+        "explanationJa": "前置詞 for の後ろに動詞を置くため動名詞 choosing（選んでくれたこと）が正解です。"
+      }
+    ]
+  },
+  {
+    "id": "p6_09",
+    "order": 9,
+    "title": "業界カンファレンス登壇依頼メール",
+    "documentType": "ビジネスメール",
+    "body": "Dear Dr. Nakamura,\n\nOn behalf of the Asia Clean Energy Forum, I am delighted to invite you to speak at our upcoming conference in Kyoto on July 10. Over 600 industry leaders and engineers from twelve countries are expected [1] this year's event. We recently read your article on next-generation solar storage and found your findings [2]. [3] We would be honored if you could lead a 30-minute keynote session on Friday morning. Naturally, the forum will cover all of your airfare and hotel [4]. Please let me know by May 15 whether your schedule permits you to join us.",
+    "translationJa": "中村博士\n\nアジア・クリーンエネルギー・フォーラムを代表し、7月10日に京都で開催されるカンファレンスでのご登壇をご依頼申し上げます。今年のイベントには12か国から600人以上の業界リーダーと技術者が出席する見込みです。先日の次世代太陽光蓄電に関する論文を拝読し、その知見が非常に有益であると感じました。参加者は間違いなく、あなたの実践的な研究知見から大きな恩恵を受けるでしょう。金曜午前に30分の基調講演をご担当いただければ光栄です。もちろん、航空運賃およびホテル費用はすべてフォーラムが負担いたします。ご都合がよろしいか5月15日までにお知らせください。",
+    "questions": [
+      {
+        "id": "p6_09_q1",
+        "blankNumber": 1,
+        "questionType": "不定詞",
+        "choices": [
+          "attend",
+          "attending",
+          "to attend",
+          "attended"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "be expected to V（〜すると見込まれている）の構文なので to attend が正解です。"
+      },
+      {
+        "id": "p6_09_q2",
+        "blankNumber": 2,
+        "questionType": "SVOC・品詞",
+        "choices": [
+          "value",
+          "valuable",
+          "valuably",
+          "valuables"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "find + O(your findings) + C のSVOC構文なので、補語には形容詞 valuable（価値ある・有益な）が入ります。"
+      },
+      {
+        "id": "p6_09_q3",
+        "blankNumber": 3,
+        "questionType": "文挿入",
+        "choices": [
+          "Our attendees would certainly benefit from your practical research insights.",
+          "Please return the rented projector to Room 302.",
+          "Your online order has shipped via express courier.",
+          "The gym will close early for holiday cleaning."
+        ],
+        "correctIndex": 0,
+        "explanationJa": "博士の論文への称賛と基調講演の依頼をつなぐ「参加者が研究知見から恩恵を受ける」という(A)が自然です。"
+      },
+      {
+        "id": "p6_09_q4",
+        "blankNumber": 4,
+        "questionType": "語彙",
+        "choices": [
+          "expenses",
+          "deadlines",
+          "defects",
+          "complaints"
+        ],
+        "correctIndex": 0,
+        "explanationJa": "航空運賃とホテルの「費用」を表す expenses が正解です。"
+      }
+    ]
+  },
+  {
+    "id": "p6_10",
+    "order": 10,
+    "title": "新入社員向けオリエンテーション案内",
+    "documentType": "社内案内",
+    "body": "Welcome to Apex Design Studio!\n\nWe are excited to have you join our creative team on Monday, April 6. Your first day will begin with a welcome orientation in Conference Room A at 9:30 A.M. During the morning session, HR staff will walk you through company policies, IT setup, and employee [1]. [2] After lunch, you will meet your department manager and receive your workstation laptop. Please bring a government-issued photo ID [3] we can issue your security badge on the spot. If you arrive early, feel free to wait in the second-floor lounge, [4] complimentary coffee and tea are available.",
+    "translationJa": "Apex Design Studioへようこそ！\n\n4月6日（月）にクリエイティブチームへお迎えできることを楽しみにしています。初日は午前9時30分から会議室Aでウェルカム・オリエンテーションを行います。午前の部では、人事担当者が社内規定・IT設定・福利厚生についてご案内します。正午には社員食堂でチームメンバーとの歓迎ランチをご用意しています。昼食後、部署マネージャーと面会し業務用ノートPCを受け取ります。その場でセキュリティバッジを発行できるよう、公的な写真付き身分証明書をお持ちください。早めに到着された場合は、無料のコーヒーと紅茶がある2階ラウンジでお待ちください。",
+    "questions": [
+      {
+        "id": "p6_10_q1",
+        "blankNumber": 1,
+        "questionType": "語彙",
+        "choices": [
+          "benefits",
+          "invoices",
+          "shortages",
+          "deliveries"
+        ],
+        "correctIndex": 0,
+        "explanationJa": "人事オリエンテーションで説明する employee benefits（福利厚生）が正解です。"
+      },
+      {
+        "id": "p6_10_q2",
+        "blankNumber": 2,
+        "questionType": "文挿入",
+        "choices": [
+          "A welcome lunch with your teammates will follow at noon in the cafeteria.",
+          "The annual audit revealed higher shipping costs.",
+          "Customers may exchange unused items within fourteen days.",
+          "Flight 205 is now boarding at Gate 7."
+        ],
+        "correctIndex": 0,
+        "explanationJa": "直前の「午前の部」と直後の「昼食後（After lunch）」をつなぐ歓迎ランチの案内(A)が文脈に完璧に合います。"
+      },
+      {
+        "id": "p6_10_q3",
+        "blankNumber": 3,
+        "questionType": "接続詞",
+        "choices": [
+          "so that",
+          "despite",
+          "during",
+          "unless"
+        ],
+        "correctIndex": 0,
+        "explanationJa": "「その場でバッジを発行できるように」という目的を表す接続詞 so that が正解です。"
+      },
+      {
+        "id": "p6_10_q4",
+        "blankNumber": 4,
+        "questionType": "関係副詞",
+        "choices": [
+          "which",
+          "who",
+          "where",
+          "whose"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "先行詞が場所（the second-floor lounge）で後ろが完全な文のため、関係副詞 where が正解です。"
+      }
+    ]
+  }
+]

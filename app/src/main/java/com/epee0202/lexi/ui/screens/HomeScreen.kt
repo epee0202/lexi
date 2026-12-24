@@ -15,9 +15,11 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.Article
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.automirrored.filled.VolumeUp
+import androidx.compose.material.icons.filled.Description
 import androidx.compose.material.icons.filled.LocalFireDepartment
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Settings
@@ -68,6 +70,8 @@ fun HomeScreen(
     onOpenGrammar: () -> Unit,
     onOpenFlashcards: () -> Unit,
     onOpenPart5: () -> Unit,
+    onOpenPart6: () -> Unit,
+    onOpenPart7: () -> Unit,
     onOpenWeaknessReview: () -> Unit
 ) {
     val stats by viewModel.dashboardStats.collectAsState()
@@ -87,7 +91,7 @@ fun HomeScreen(
                             color = MaterialTheme.colorScheme.primary
                         )
                         Text(
-                            text = "ゼロから目指す TOEIC 700",
+                            text = "ゼロから目指す TOEIC 700（全範囲対応）",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
@@ -116,7 +120,7 @@ fun HomeScreen(
                 .fillMaxSize()
                 .padding(innerPadding),
             contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
-            verticalArrangement = Arrangement.spacedBy(14.dp)
+            verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
             item {
                 StatsSummaryCard(stats = stats)
@@ -124,7 +128,7 @@ fun HomeScreen(
 
             item {
                 Text(
-                    text = "学習モード",
+                    text = "基礎固め",
                     style = MaterialTheme.typography.titleMedium,
                     color = MaterialTheme.colorScheme.onBackground,
                     modifier = Modifier.padding(top = 4.dp)
@@ -134,7 +138,7 @@ fun HomeScreen(
             item {
                 LearningModeCard(
                     title = "基礎文法",
-                    subtitle = "品詞・SVO語順・時制・前置詞・接続詞を解説＋3問クイズで定着",
+                    subtitle = "品詞・文型・時制・受動態・関係詞・仮定法まで全${stats.totalGrammarUnits}単元（${viewModel.totalGrammarQuestions}問）",
                     badgeText = "${stats.completedGrammarUnits}/${stats.totalGrammarUnits} 単元クリア",
                     icon = Icons.AutoMirrored.Filled.MenuBook,
                     accentColor = MaterialTheme.colorScheme.primary,
@@ -146,7 +150,7 @@ fun HomeScreen(
             item {
                 LearningModeCard(
                     title = "単語カード",
-                    subtitle = "発音記号・音声(TTS)・例文つき。「覚えた」「まだ」で記録",
+                    subtitle = "TOEIC頻出10カテゴリ・全${stats.totalVocabCount}語。発音(TTS)・例文つき",
                     badgeText = "覚えた ${stats.masteredVocabCount}/${stats.totalVocabCount} 語",
                     icon = Icons.Default.Style,
                     accentColor = MaterialTheme.colorScheme.secondary,
@@ -156,10 +160,19 @@ fun HomeScreen(
             }
 
             item {
+                Text(
+                    text = "TOEIC リーディング実践（Part 5〜7）",
+                    style = MaterialTheme.typography.titleMedium,
+                    color = MaterialTheme.colorScheme.onBackground,
+                    modifier = Modifier.padding(top = 4.dp)
+                )
+            }
+
+            item {
                 LearningModeCard(
-                    title = "Part 5 ドリル",
-                    subtitle = "4択穴埋め＋日本語の簡潔な文法解説。本番スピードを養成",
-                    badgeText = "制限時間 ${settings.part5TimerSeconds}秒 / 問",
+                    title = "Part 5 ドリル（短文穴埋め）",
+                    subtitle = "10ジャンル全${viewModel.totalPart5Count}問。カテゴリ別演習・タイマー・文法解説つき",
+                    badgeText = "制限時間 ${settings.part5TimerSeconds}秒 / 問・全${viewModel.totalPart5Count}問",
                     icon = Icons.Default.Timer,
                     accentColor = MaterialTheme.colorScheme.tertiary,
                     accentContainer = MaterialTheme.colorScheme.tertiaryContainer,
@@ -169,8 +182,41 @@ fun HomeScreen(
 
             item {
                 LearningModeCard(
+                    title = "Part 6 長文穴埋め",
+                    subtitle = "メール・案内文・社内メモなど全${stats.totalPart6Passages}文書（${viewModel.totalPart6Questions}問・文挿入問題あり）",
+                    badgeText = "${stats.completedPart6Passages}/${stats.totalPart6Passages} 文書クリア",
+                    icon = Icons.Default.Description,
+                    accentColor = Color(0xFF7C3AED),
+                    accentContainer = Color(0xFFEDE9FE),
+                    onClick = onOpenPart6
+                )
+            }
+
+            item {
+                LearningModeCard(
+                    title = "Part 7 読解",
+                    subtitle = "チャット・広告・請求書・2文書問題まで全${stats.totalPart7Passages}題（${viewModel.totalPart7Questions}問）",
+                    badgeText = "${stats.completedPart7Passages}/${stats.totalPart7Passages} 文書クリア",
+                    icon = Icons.AutoMirrored.Filled.Article,
+                    accentColor = Color(0xFF0284C7),
+                    accentContainer = Color(0xFFE0F2FE),
+                    onClick = onOpenPart7
+                )
+            }
+
+            item {
+                Text(
+                    text = "弱点克服",
+                    style = MaterialTheme.typography.titleMedium,
+                    color = MaterialTheme.colorScheme.onBackground,
+                    modifier = Modifier.padding(top = 4.dp)
+                )
+            }
+
+            item {
+                LearningModeCard(
                     title = "弱点復習",
-                    subtitle = "間違えた問題と「まだ」の単語だけをまとめて集中復習",
+                    subtitle = "全パートで間違えた問題と「まだ」の単語だけをまとめて集中復習",
                     badgeText = if (stats.totalWeakCount > 0) {
                         "要復習 ${stats.totalWeakCount} 件（問題${stats.weakQuestionCount}・単語${stats.weakVocabCount}）"
                     } else {
@@ -201,9 +247,11 @@ fun HomeScreen(
         SettingsDialog(
             settings = settings,
             ttsMessage = ttsMessage,
-            grammarCount = stats.totalGrammarUnits,
+            grammarSummary = "${stats.totalGrammarUnits}単元(${viewModel.totalGrammarQuestions}問)",
             vocabCount = stats.totalVocabCount,
             part5Count = viewModel.totalPart5Count,
+            part6Summary = "${stats.totalPart6Passages}文書(${viewModel.totalPart6Questions}問)",
+            part7Summary = "${stats.totalPart7Passages}文書(${viewModel.totalPart7Questions}問)",
             onSelectAccent = viewModel::setTtsAccent,
             onSelectPart5Seconds = viewModel::setPart5TimerSeconds,
             onTestVoice = viewModel::testTtsVoice,
@@ -401,13 +449,13 @@ private fun LearningModeCard(
             Surface(
                 shape = RoundedCornerShape(14.dp),
                 color = accentContainer,
-                modifier = Modifier.size(52.dp)
+                modifier = Modifier.size(50.dp)
             ) {
                 Icon(
                     imageVector = icon,
                     contentDescription = title,
                     tint = accentColor,
-                    modifier = Modifier.padding(13.dp)
+                    modifier = Modifier.padding(12.dp)
                 )
             }
             Spacer(modifier = Modifier.width(14.dp))
@@ -449,9 +497,11 @@ private fun LearningModeCard(
 private fun SettingsDialog(
     settings: AppSettings,
     ttsMessage: String?,
-    grammarCount: Int,
+    grammarSummary: String,
     vocabCount: Int,
     part5Count: Int,
+    part6Summary: String,
+    part7Summary: String,
     onSelectAccent: (TtsAccent) -> Unit,
     onSelectPart5Seconds: (Int) -> Unit,
     onTestVoice: () -> Unit,
@@ -522,7 +572,10 @@ private fun SettingsDialog(
                 HorizontalDivider()
 
                 Text(
-                    text = "収録データ（オフラインJSON）\n基礎文法 $grammarCount 単元 / 単語 $vocabCount 語 / Part 5 $part5Count 問",
+                    text = "収録データ（完全オフラインJSON）\n" +
+                        "・基礎文法: $grammarSummary\n" +
+                        "・単語カード: ${vocabCount}語\n" +
+                        "・Part 5: ${part5Count}問 / Part 6: $part6Summary / Part 7: $part7Summary",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )

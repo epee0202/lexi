@@ -22,6 +22,12 @@ class LexiViewModelFactory(
             modelClass.isAssignableFrom(Part5ViewModel::class.java) ->
                 Part5ViewModel(container.repository, container.ttsManager) as T
 
+            modelClass.isAssignableFrom(Part6ViewModel::class.java) ->
+                Part6ViewModel(container.repository, container.ttsManager) as T
+
+            modelClass.isAssignableFrom(Part7ViewModel::class.java) ->
+                Part7ViewModel(container.repository, container.ttsManager) as T
+
             modelClass.isAssignableFrom(WeaknessReviewViewModel::class.java) ->
                 WeaknessReviewViewModel(container.repository, container.ttsManager) as T
 

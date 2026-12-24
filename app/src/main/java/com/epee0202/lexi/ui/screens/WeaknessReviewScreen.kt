@@ -358,6 +358,31 @@ private fun ReviewQuestionDrill(
                 .clip(RoundedCornerShape(999.dp))
         )
 
+        if (!item.passageBody.isNullOrBlank()) {
+            Card(
+                modifier = Modifier.fillMaxWidth(),
+                shape = RoundedCornerShape(16.dp),
+                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
+                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
+            ) {
+                Column(modifier = Modifier.padding(14.dp)) {
+                    if (!item.passageTitle.isNullOrBlank()) {
+                        Text(
+                            text = item.passageTitle,
+                            style = MaterialTheme.typography.labelLarge,
+                            color = MaterialTheme.colorScheme.primary
+                        )
+                        Spacer(modifier = Modifier.height(6.dp))
+                    }
+                    Text(
+                        text = item.passageBody,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurface
+                    )
+                }
+            }
+        }
+
         Card(
             modifier = Modifier.fillMaxWidth(),
             shape = RoundedCornerShape(18.dp),
@@ -387,7 +412,7 @@ private fun ReviewQuestionDrill(
                 isCorrect = state.selectedChoiceIndex == item.correctIndex,
                 explanationJa = item.explanationJa,
                 translationJa = item.translationJa,
-                onSpeakSentence = { onSpeak(item.completedSentence()) }
+                onSpeakSentence = { onSpeak(item.speakableText()) }
             )
 
             Button(

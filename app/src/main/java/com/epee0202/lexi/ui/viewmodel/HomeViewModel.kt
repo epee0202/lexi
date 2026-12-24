@@ -24,14 +24,20 @@ class HomeViewModel(
             started = SharingStarted.WhileSubscribed(5_000),
             initialValue = HomeDashboardStats(
                 totalGrammarUnits = repository.grammarUnits.size,
-                totalVocabCount = repository.vocabCards.size
+                totalVocabCount = repository.vocabCards.size,
+                totalPart5Count = repository.part5Questions.size,
+                totalPart6Passages = repository.part6Passages.size,
+                totalPart7Passages = repository.part7Passages.size
             )
         )
 
     val settings: StateFlow<AppSettings> = repository.settings
     val ttsStatusMessage: StateFlow<String?> = ttsManager.statusMessage
 
+    val totalGrammarQuestions: Int get() = repository.grammarUnits.sumOf { it.questions.size }
     val totalPart5Count: Int get() = repository.part5Questions.size
+    val totalPart6Questions: Int get() = repository.part6Passages.sumOf { it.questions.size }
+    val totalPart7Questions: Int get() = repository.part7Passages.sumOf { it.questions.size }
 
     fun setTtsAccent(accent: TtsAccent) {
         repository.setTtsAccent(accent)

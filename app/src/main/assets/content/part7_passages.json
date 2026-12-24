@@ -1,0 +1,590 @@
+[
+  {
+    "id": "p7_01",
+    "order": 1,
+    "title": "チームチャット：クライアント訪問の準備",
+    "documentType": "チャットメッセージ",
+    "levelTag": "基礎・チャット形式",
+    "documents": [
+      {
+        "header": "Team Chat — Sales Group (March 12)",
+        "body": "Kenji (9:15 A.M.): Hi everyone! Just confirming our client visit to BrightTech at 2:00 P.M. today.\nMina (9:17 A.M.): I printed 15 copies of the product brochure and packed two demo tablets.\nKenji (9:18 A.M.): Great, thanks! Did Mr. Ota send the revised pricing sheet yet?\nMina (9:20 A.M.): Not yet. He said he would email it by 11:00 A.M. after checking with Finance.\nDavid (9:22 A.M.): I am at the printer now. Once it arrives, I'll print copies and bring them to the lobby at 1:15 P.M.\nKenji (9:23 A.M.): Perfect! Let's take the 1:30 P.M. express train together."
+      }
+    ],
+    "translationJa": "ケンジ(9:15): 皆さんこんにちは！本日14時のBrightTech社訪問の確認です。\nミナ(9:17): 製品パンフレットを15部印刷し、デモ用タブレット2台を用意しました。\nケンジ(9:18): ありがとう！太田さんは改訂版価格表をもう送ってくれましたか？\nミナ(9:20): まだです。経理に確認したあと11時までにメールすると言っていました。\nデビッド(9:22): 今プリンターの近くにいます。届いたら印刷して13時15分にロビーへ持っていきますね。\nケンジ(9:23): 完璧！13時30分の急行電車にみんなで乗りましょう。",
+    "questions": [
+      {
+        "id": "p7_01_q1",
+        "prompt": "What has Mina already prepared for the meeting?",
+        "choices": [
+          "The revised pricing sheet",
+          "Brochures and demo tablets",
+          "Express train tickets",
+          "Coffee for the client"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "ミナが「製品パンフレットを15部印刷し、デモ用タブレット2台を用意した」と発言しているため(B)が正解です。"
+      },
+      {
+        "id": "p7_01_q2",
+        "prompt": "Why has Mr. Ota not sent the pricing sheet yet?",
+        "choices": [
+          "The office printer is broken.",
+          "He is checking with the Finance team.",
+          "He is traveling on a business trip.",
+          "The meeting was canceled."
+        ],
+        "correctIndex": 1,
+        "explanationJa": "ミナの返信に after checking with Finance（経理に確認したあと）とあるため(B)が正解です。"
+      },
+      {
+        "id": "p7_01_q3",
+        "prompt": "When will the team meet in the lobby?",
+        "choices": [
+          "At 11:00 A.M.",
+          "At 1:15 P.M.",
+          "At 1:30 P.M.",
+          "At 2:00 P.M."
+        ],
+        "correctIndex": 1,
+        "explanationJa": "デビッドが「13時15分にロビーへ持っていく」と言い、ケンジが「完璧！」と同意しているため(B)が正解です（13:30は電車出発時刻）。"
+      }
+    ]
+  },
+  {
+    "id": "p7_02",
+    "order": 2,
+    "title": "家電量販店の週末セール広告",
+    "documentType": "広告",
+    "levelTag": "基礎・広告",
+    "documents": [
+      {
+        "header": "TECHZONE SPRING SALE — This Weekend Only!",
+        "body": "Upgrade your home office for less at TechZone's two-day Spring Sale (April 18–19)!\n\n• Noise-Canceling Headphones: $129 (Regularly $179)\n• 27-Inch 4K Monitor: $249 (Save $70!)\n• Ergonomic Wireless Mouse: $29 (Buy one, get the second 50% off)\n\nBonus Offer: Spend $200 or more in a single purchase and receive free same-day local delivery!\nStore Hours: Saturday & Sunday, 10:00 A.M. – 8:00 P.M.\nLocation: 420 Maple Street (Free 2-hour parking in the rear garage for all shoppers).\nNote: Sale prices apply to in-store purchases only and cannot be combined with member coupons."
+      }
+    ],
+    "translationJa": "TECHZONE 春のセール — 今週末限定（4月18〜19日）！\n・ノイズキャンセリングヘッドホン：129ドル（通常179ドル）\n・27インチ4Kモニター：249ドル（70ドルお得！）\n・エルゴノミック無線マウス：29ドル（2個目50%オフ）\n特典：1回の会計で200ドル以上購入すると当日無料配送！\n営業時間：土日 10:00〜20:00 / 場所：メープル通り420（買い物客は裏手駐車場2時間無料）\n注意：セール価格は店頭購入のみ適用され、会員クーポンとの併用不可。",
+    "questions": [
+      {
+        "id": "p7_02_q1",
+        "prompt": "How can a customer qualify for free same-day delivery?",
+        "choices": [
+          "By ordering online before noon",
+          "By showing a member coupon",
+          "By spending at least $200 in one purchase",
+          "By buying two wireless mice"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "Bonus Offer に Spend $200 or more in a single purchase（1回の購入で200ドル以上）と明記されています。"
+      },
+      {
+        "id": "p7_02_q2",
+        "prompt": "What is NOT true about the TechZone Spring Sale?",
+        "choices": [
+          "It lasts for two days.",
+          "Shoppers can park for free for two hours.",
+          "A 4K monitor is discounted by $70.",
+          "Customers can use member coupons with sale prices."
+        ],
+        "correctIndex": 3,
+        "explanationJa": "最後の注意書きに cannot be combined with member coupons（会員クーポンと併用不可）とあるため、誤っている(D)が正解です。"
+      },
+      {
+        "id": "p7_02_q3",
+        "prompt": "Where are the sale discounts valid?",
+        "choices": [
+          "Only on the TechZone website",
+          "Only at the physical store",
+          "Both online and in-store",
+          "Only by telephone order"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "Sale prices apply to in-store purchases only（店頭購入のみ適用）と記載されているため(B)が正解です。"
+      }
+    ]
+  },
+  {
+    "id": "p7_03",
+    "order": 3,
+    "title": "社員食堂リニューアルのお知らせ",
+    "documentType": "社内通達",
+    "levelTag": "基礎・社内メモ",
+    "documents": [
+      {
+        "header": "Internal Memo — Cafeteria Renovation Update",
+        "body": "To: All Headquarters Employees\nFrom: Facilities Management\nDate: June 1\n\nThe fourth-floor cafeteria will be closed from June 8 through June 19 for kitchen upgrades and new seating installation. When it reopens on Monday, June 22, employees will enjoy a new salad bar, faster self-checkout kiosks, and extended breakfast hours starting at 7:30 A.M.\n\nDuring the two-week closure, two food trucks will be parked in the south courtyard from 11:30 A.M. to 2:00 P.M. on weekdays. In addition, the break rooms on floors 2 and 5 have been stocked with extra microwaves and complimentary coffee."
+      }
+    ],
+    "translationJa": "宛先：本社全社員 / 差出人：施設管理部 / 日付：6月1日\n\n4階社員食堂は、厨房の刷新と新しい座席の設置のため6月8日〜19日まで休業します。6月22日（月）の再オープン後は、新しいサラダバー、より速いセルフレジ端末、午前7時30分開始の延長朝食営業をお楽しみいただけます。\n2週間の休業中は、平日11:30〜14:00に南側中庭にフードトラック2台が停車します。また2階と5階の休憩室には電子レンジを増設し、無料コーヒーを用意しています。",
+    "questions": [
+      {
+        "id": "p7_03_q1",
+        "prompt": "Why will the cafeteria close on June 8?",
+        "choices": [
+          "To hire new kitchen staff",
+          "To upgrade the kitchen and install new seats",
+          "To inspect the building's elevators",
+          "To relocate to the fifth floor"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "for kitchen upgrades and new seating installation と理由が明記されているため(B)が正解です。"
+      },
+      {
+        "id": "p7_03_q2",
+        "prompt": "What will be available to employees during the closure?",
+        "choices": [
+          "Free lunch vouchers for local restaurants",
+          "Food trucks in the south courtyard",
+          "Extended breakfast service on the fourth floor",
+          "A salad bar in the lobby"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "休業中は南側中庭（south courtyard）にフードトラック2台が来ると記載されているため(B)が正解です。"
+      },
+      {
+        "id": "p7_03_q3",
+        "prompt": "When will the renovated cafeteria reopen?",
+        "choices": [
+          "June 8",
+          "June 19",
+          "June 22",
+          "July 1"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "When it reopens on Monday, June 22 と明記されています。"
+      }
+    ]
+  },
+  {
+    "id": "p7_04",
+    "order": 4,
+    "title": "求人票：バイリンガル顧客サポート担当",
+    "documentType": "求人票",
+    "levelTag": "中級・求人",
+    "documents": [
+      {
+        "header": "NOW HIRING: Bilingual Customer Support Specialist",
+        "body": "Company: Pacific Cloud Systems (Yokohama Office)\nEmployment Type: Full-time (Hybrid: 2 days in office, 3 days remote)\n\nResponsibilities:\n- Respond to technical and billing inquiries via email and live chat\n- Create helpful FAQ guides for Japanese and international users\n- Collaborate with software engineers to report recurring bugs\n\nRequirements:\n- Fluency in Japanese and business-level English (TOEIC 700+ preferred)\n- At least 2 years of experience in customer service or IT support\n- Strong problem-solving and writing skills\n\nTo apply, send your resume and a brief cover letter to careers@pacificcloud.jp by May 25. Please note that only shortlisted candidates will be contacted for an online interview."
+      }
+    ],
+    "translationJa": "募集中：バイリンガル顧客サポートスペシャリスト（Pacific Cloud Systems 横浜オフィス）\n雇用形態：正社員（ハイブリッド：週2日出社、週3日リモート）\n業務内容：メール・チャットでの技術および請求の問い合わせ対応、国内外ユーザー向けFAQガイド作成、エンジニアと連携したバグ報告\n応募要件：日本語流暢＋ビジネスレベル英語（TOEIC 700点以上歓迎）、顧客対応またはITサポート経験2年以上、高い問題解決力と文章力\n応募方法：5月25日までに履歴書と簡単なカバーレターをメール送付。書類選考通過者のみオンライン面接の連絡を行います。",
+    "questions": [
+      {
+        "id": "p7_04_q1",
+        "prompt": "What work arrangement does Pacific Cloud Systems offer for this role?",
+        "choices": [
+          "Fully remote work every day",
+          "Five days a week in Yokohama",
+          "A mix of office and remote work",
+          "Part-time weekend shifts"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "Hybrid: 2 days in office, 3 days remote（週2出社・週3リモート）を言い換えた(C)が正解です。"
+      },
+      {
+        "id": "p7_04_q2",
+        "prompt": "Which of the following is a requirement for applicants?",
+        "choices": [
+          "A degree in computer engineering",
+          "Two or more years of relevant support experience",
+          "Willingness to travel overseas weekly",
+          "Experience managing a sales team"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "Requirements に At least 2 years of experience in customer service or IT support とあります。"
+      },
+      {
+        "id": "p7_04_q3",
+        "prompt": "What will happen after May 25?",
+        "choices": [
+          "Every applicant will receive a phone call.",
+          "Selected candidates will be invited to an online interview.",
+          "The Yokohama office will host an open house.",
+          "Salaries will be announced publicly."
+        ],
+        "correctIndex": 1,
+        "explanationJa": "only shortlisted candidates will be contacted for an online interview（選考通過者のみオンライン面接の連絡）を言い換えた(B)が正解です。"
+      }
+    ]
+  },
+  {
+    "id": "p7_05",
+    "order": 5,
+    "title": "請求書と支払い条件の確認",
+    "documentType": "請求書",
+    "levelTag": "中級・表/請求書",
+    "documents": [
+      {
+        "header": "INVOICE #INV-2026-089 — Starlight Catering Co.",
+        "body": "Billed To: Apex Marketing Ltd. (Attn: Ms. Yuko Mori)\nEvent Date: August 10 | Invoice Date: August 12 | Payment Due: August 26\n\nItemized Charges:\n1. Executive Lunch Boxes (40 units x $18.00) ...... $720.00\n2. Coffee & Tea Station (40 guests) ............... $160.00\n3. Delivery & Setup Fee ...........................  $45.00\nSubtotal: $925.00 | Repeat-Client Discount (10%): -$92.50\nTotal Amount Due: $832.50\n\nPayment Instructions: Please remit payment by bank transfer within 14 days of the invoice date. A 5% late fee applies to balances unpaid after August 26. For billing questions, call (03) 555-0192."
+      }
+    ],
+    "translationJa": "請求書 #INV-2026-089 — Starlight Catering社\n請求先：Apex Marketing社（森優子様） / イベント日：8月10日 / 発行日：8月12日 / 支払期限：8月26日\n明細：1. エグゼクティブ弁当 40個×$18 = $720 / 2. コーヒー・紅茶(40名) = $160 / 3. 配達・設営費 = $45\n小計：$925.00 / リピーター割引(10%)：-$92.50 / 合計請求額：$832.50\n支払方法：発行日から14日以内に銀行振込。8月26日以降の未払い残高には5%の延滞料が発生します。",
+    "questions": [
+      {
+        "id": "p7_05_q1",
+        "prompt": "Why did Apex Marketing receive a discount on this invoice?",
+        "choices": [
+          "They paid before the event date.",
+          "They ordered more than 50 lunch boxes.",
+          "They have used Starlight Catering before.",
+          "They picked up the food themselves."
+        ],
+        "correctIndex": 2,
+        "explanationJa": "Repeat-Client Discount (10%)（リピーター顧客割引）とあるため、以前も利用したことがある(C)が正解です。"
+      },
+      {
+        "id": "p7_05_q2",
+        "prompt": "How much must Apex Marketing pay in total?",
+        "choices": [
+          "$720.00",
+          "$832.50",
+          "$880.00",
+          "$925.00"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "Total Amount Due: $832.50 と記載されています。"
+      },
+      {
+        "id": "p7_05_q3",
+        "prompt": "What happens if payment is made after August 26?",
+        "choices": [
+          "The next order will be canceled.",
+          "An extra 5% fee will be charged.",
+          "The 10% discount will double.",
+          "Payment must be made in cash."
+        ],
+        "correctIndex": 1,
+        "explanationJa": "A 5% late fee applies to balances unpaid after August 26（8月26日以降の未払いには5%の延滞料）と明記されています。"
+      }
+    ]
+  },
+  {
+    "id": "p7_06",
+    "order": 6,
+    "title": "ビジネスセミナーのタイムスケジュール",
+    "documentType": "スケジュール表",
+    "levelTag": "中級・スケジュール",
+    "documents": [
+      {
+        "header": "Annual Digital Marketing Workshop — October 3 (Grand Hall)",
+        "body": "09:00 – 09:30 | Registration & Welcome Coffee (Main Lobby)\n09:30 – 10:30 | Opening Keynote: AI Tools for Small Businesses — Dr. Elena Ross (Room A)\n10:45 – 12:00 | Breakout Session 1: Social Media Video Strategy — Hiroki Sato (Room B)\n10:45 – 12:00 | Breakout Session 2: Email Automation Basics — Clara Chen (Room C)\n12:00 – 13:15 | Networking Lunch (Garden Terrace — vegetarian options available)\n13:15 – 14:45 | Hands-on Analytics Lab — Bring your own laptop! (Room A)\n15:00 – 15:30 | Closing Q&A and Certificate Distribution (Room A)\n\nNote: Breakout sessions run at the same time; attendees must choose one during online check-in."
+      }
+    ],
+    "translationJa": "年次デジタルマーケティング・ワークショップ（10月3日・グランドホール）\n09:00–09:30 受付＆ウェルカムコーヒー（メインロビー）\n09:30–10:30 基調講演：中小企業向けAIツール — エレナ・ロス博士（A室）\n10:45–12:00 分科会1：SNS動画戦略 — 佐藤ヒロキ（B室） / 分科会2：メール自動化基礎 — クララ・チェン（C室）\n12:00–13:15 交流ランチ（ガーデンテラス・ベジタリアン対応あり）\n13:15–14:45 分析実践ラボ — ノートPC持参（A室）\n15:00–15:30 質疑応答＆修了証配布（A室）\n注意：分科会は同時開催のため、オンラインチェックイン時にどちらか1つを選択してください。",
+    "questions": [
+      {
+        "id": "p7_06_q1",
+        "prompt": "Who will lead the session on email automation?",
+        "choices": [
+          "Dr. Elena Ross",
+          "Hiroki Sato",
+          "Clara Chen",
+          "The Grand Hall manager"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "Breakout Session 2: Email Automation Basics — Clara Chen と記載されています。"
+      },
+      {
+        "id": "p7_06_q2",
+        "prompt": "What are participants asked to bring for the 1:15 P.M. session?",
+        "choices": [
+          "A printed ticket",
+          "Their own laptop",
+          "Business cards",
+          "A vegetarian lunch"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "13:15 – 14:45 Hands-on Analytics Lab — Bring your own laptop!（自分のノートPCを持参）とあります。"
+      },
+      {
+        "id": "p7_06_q3",
+        "prompt": "Why can attendees NOT attend both Breakout Session 1 and Breakout Session 2?",
+        "choices": [
+          "Room C is under renovation.",
+          "They require separate tickets.",
+          "They take place at the same time.",
+          "Session 2 is only for speakers."
+        ],
+        "correctIndex": 2,
+        "explanationJa": "どちらも 10:45–12:00 の同時開催であり、Note に run at the same time と明記されているため(C)が正解です。"
+      },
+      {
+        "id": "p7_06_q4",
+        "prompt": "Where will participants receive their workshop certificates?",
+        "choices": [
+          "In the Main Lobby",
+          "In Room A",
+          "In Room B",
+          "On the Garden Terrace"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "15:00 – 15:30 Closing Q&A and Certificate Distribution (Room A) と記載されているため(B)が正解です。"
+      }
+    ]
+  },
+  {
+    "id": "p7_07",
+    "order": 7,
+    "title": "ニュース記事：地場メーカーの電動自転車工場新設",
+    "documentType": "ニュース記事",
+    "levelTag": "中級〜700点・記事",
+    "documents": [
+      {
+        "header": "SORA MOBILITY TO OPEN NEW E-BIKE PLANT IN KYUSHU",
+        "body": "FUKUOKA — Sora Mobility, a leading Japanese bicycle manufacturer, announced Tuesday that it will invest $18 million to build a solar-powered electric bicycle factory in Kumamoto. Construction will begin this October, and the facility is expected to start operations in early 2028.\n\nAccording to CEO Takashi Ueda, rising fuel costs and urban traffic congestion have driven record demand for commuter e-bikes over the past three years. The new plant will increase Sora Mobility's annual production capacity from 45,000 units to 90,000 units and create roughly 150 local jobs. In addition to serving domestic retailers, the company plans to export 30 percent of the plant's output to Australia and Singapore."
+      }
+    ],
+    "translationJa": "Sora Mobility、九州に新電動自転車工場を開設へ\n\n【福岡】日本の大手自転車メーカーSora Mobilityは火曜日、熊本に太陽光発電を活用した電動自転車工場を建設するため1,800万ドルを投資すると発表した。建設は今年10月に始まり、2028年初頭に稼働予定。\n上田隆CEOによると、燃料費高騰と都市部の交通渋滞により、過去3年間で通勤用eバイクの需要が過去最高水準に達したという。新工場により年間生産能力は45,000台から90,000台へと倍増し、地元で約150人の雇用を生む。国内小売店向けに加え、生産量の30%をオーストラリアとシンガポールへ輸出する計画だ。",
+    "questions": [
+      {
+        "id": "p7_07_q1",
+        "prompt": "What is the main purpose of the article?",
+        "choices": [
+          "To review a new model of commuter bicycle",
+          "To report plans for a new manufacturing facility",
+          "To announce the retirement of a company CEO",
+          "To explain new traffic laws in Fukuoka"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "熊本に新しい電動自転車工場を建設する計画を報じる記事なので(B)が正解です。"
+      },
+      {
+        "id": "p7_07_q2",
+        "prompt": "According to Takashi Ueda, what has increased demand for e-bikes?",
+        "choices": [
+          "Government subsidies for tourists",
+          "Lower battery prices in Singapore",
+          "Higher fuel costs and city traffic",
+          "A shortage of express trains"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "rising fuel costs and urban traffic congestion（燃料費上昇と都市部の交通渋滞）を言い換えた(C)が正解です。"
+      },
+      {
+        "id": "p7_07_q3",
+        "prompt": "How will the new plant affect Sora Mobility's annual output?",
+        "choices": [
+          "It will stay at 45,000 units.",
+          "It will double to 90,000 units.",
+          "It will be exported entirely overseas.",
+          "It will begin in October this year."
+        ],
+        "correctIndex": 1,
+        "explanationJa": "45,000台から90,000台に増加（＝倍増）すると書かれているため(B)が正解です。"
+      },
+      {
+        "id": "p7_07_q4",
+        "prompt": "Where does Sora Mobility plan to export some of its e-bikes?",
+        "choices": [
+          "Europe and Canada",
+          "Australia and Singapore",
+          "South Korea and Taiwan",
+          "The United States only"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "最終文に export 30 percent of the plant's output to Australia and Singapore と明記されています。"
+      }
+    ]
+  },
+  {
+    "id": "p7_08",
+    "order": 8,
+    "title": "ダブルパッセージ：商品交換の往復メール",
+    "documentType": "往復メール（2文書）",
+    "levelTag": "650〜700点・2文書",
+    "documents": [
+      {
+        "header": "Email 1 — From: Daniel Kim <dkim@mail.com> | To: Support <help@nordicdesk.com> | May 4",
+        "body": "Hello,\nI received my standing desk (Order #ND-774) yesterday, but when I opened the box, I noticed a deep scratch along the oak tabletop. The metal frame and motor are completely fine. Could you please send a replacement tabletop? I have attached two photos of the damage and a copy of my receipt. Because I am leaving on a business trip on May 11, I would really appreciate receiving it before then.\nThank you,\nDaniel Kim"
+      },
+      {
+        "header": "Email 2 — From: Support <help@nordicdesk.com> | To: Daniel Kim <dkim@mail.com> | May 5",
+        "body": "Dear Mr. Kim,\nWe are very sorry about the damaged tabletop on Order #ND-774. Thank you for sending the photos so quickly. We have already arranged an express replacement tabletop at no extra cost. It will be delivered by courier on Thursday, May 7, between 2:00 P.M. and 5:00 P.M.\n\nYou do not need to pack or return the scratched tabletop; our delivery driver will pick it up when dropping off the new one. Please reply if that delivery window does not work for you.\nBest regards,\nRina Hayashi, NordicDesk Support"
+      }
+    ],
+    "translationJa": "【メール1】ダニエル・キム → サポート（5月4日）\n昨日スタンディングデスク（注文#ND-774）が届きましたが、箱を開けるとオーク天板に深い傷がありました。金属フレームとモーターは問題ありません。交換用の天板を送っていただけますか？傷の写真2枚と領収書コピーを添付します。5月11日から出張に出るため、それまでに受け取れると助かります。\n\n【メール2】サポート（林リナ）→ ダニエル・キム（5月5日）\n天板の破損につき大変申し訳ございません。迅速な写真送付ありがとうございます。追加費用なしで速達の交換天板を手配しました。5月7日（木）14時〜17時に宅配便でお届けします。傷ついた天板の梱包や返送は不要で、新しいものをお届けする際に配達員が回収します。時間帯が不都合でしたらご返信ください。",
+    "questions": [
+      {
+        "id": "p7_08_q1",
+        "prompt": "What is wrong with Mr. Kim's order?",
+        "choices": [
+          "The electric motor does not work.",
+          "The tabletop arrived with a scratch.",
+          "The wrong desk color was shipped.",
+          "Parts of the metal frame were missing."
+        ],
+        "correctIndex": 1,
+        "explanationJa": "メール1に a deep scratch along the oak tabletop（オーク天板に深い傷）とあり、フレームとモーターは問題ないため(B)が正解です。"
+      },
+      {
+        "id": "p7_08_q2",
+        "prompt": "Will the replacement arrive before Mr. Kim's business trip?",
+        "choices": [
+          "Yes, it is scheduled for May 7.",
+          "No, it will arrive on May 12.",
+          "No, it is currently out of stock.",
+          "It is not mentioned in either email."
+        ],
+        "correctIndex": 0,
+        "explanationJa": "メール1で出張は5月11日出発、メール2で交換品は5月7日到着予定とあるため、出張前に届きます（2文書の照合問題）。"
+      },
+      {
+        "id": "p7_08_q3",
+        "prompt": "What does Ms. Hayashi say about the damaged tabletop?",
+        "choices": [
+          "Mr. Kim must mail it back within 14 days.",
+          "Mr. Kim can keep it as a spare.",
+          "The courier driver will collect it during delivery.",
+          "Mr. Kim needs to pay a return shipping fee."
+        ],
+        "correctIndex": 2,
+        "explanationJa": "メール2に our delivery driver will pick it up when dropping off the new one（配達員が納品時に回収する）とあるため(C)が正解です。"
+      },
+      {
+        "id": "p7_08_q4",
+        "prompt": "When should Mr. Kim reply to Ms. Hayashi's email?",
+        "choices": [
+          "To confirm his receipt number",
+          "To request a full refund",
+          "Only if the May 7 time slot is inconvenient",
+          "After returning from his business trip"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "Please reply if that delivery window does not work for you（その時間帯が都合悪ければ返信してください）と明記されています。"
+      }
+    ]
+  },
+  {
+    "id": "p7_09",
+    "order": 9,
+    "title": "ダブルパッセージ：会議会場予約と変更依頼",
+    "documentType": "予約確認書＋メール（2文書）",
+    "levelTag": "650〜700点・2文書",
+    "documents": [
+      {
+        "header": "Document 1 — Grandview Hotel Booking Confirmation (#GV-904)",
+        "body": "Client: Summit Consulting Group (Contact: Akiko Fujita)\nDate: November 18 | Time: 1:00 P.M. – 5:00 P.M.\nRoom Reserved: Sakura Room (Capacity: 30 guests) — $400\nAdd-ons: Projector & Screen ($80), Afternoon Tea Service for 25 guests ($250)\nPolicy: Room upgrades and guest-count changes must be requested at least 72 hours before the event."
+      },
+      {
+        "header": "Document 2 — Email from Akiko Fujita to Grandview Hotel (November 12)",
+        "body": "Dear Events Team,\nRegarding Booking #GV-904 on November 18, registration for our client seminar has exceeded expectations, and we now have 42 confirmed guests. Could we move to a larger room that accommodates up to 50 people, such as the Maple Hall? Please also increase the afternoon tea service from 25 to 42 guests. We still need the projector and screen. Could you send an updated quote by tomorrow afternoon?\nBest regards,\nAkiko Fujita"
+      }
+    ],
+    "translationJa": "【文書1】Grandviewホテル予約確認書（#GV-904）\n顧客：Summit Consulting（藤田アキコ） / 日時：11月18日 13:00–17:00\n部屋：桜ルーム（定員30名・$400） / 追加：プロジェクター($80)、午後のティーサービス25名分($250)\n規定：部屋のアップグレードおよび人数変更はイベントの72時間前までに依頼が必要。\n\n【文書2】藤田アキコ → ホテルイベント担当へのメール（11月12日）\n11月18日の予約#GV-904について、申込が予想を上回り現在42名の出席が確定しています。メイプルホールなど50名まで収容できる広い部屋へ変更できますか？午後のティーサービスも25名から42名分へ増やしてください。プロジェクターとスクリーンは引き続き必要です。明日の午後までに更新見積書を送っていただけますか？",
+    "questions": [
+      {
+        "id": "p7_09_q1",
+        "prompt": "Why does Ms. Fujita want to change the reserved room?",
+        "choices": [
+          "The Sakura Room projector is broken.",
+          "More guests registered than the Sakura Room can hold.",
+          "The event date has been moved to November 12.",
+          "She wants a lower room rental rate."
+        ],
+        "correctIndex": 1,
+        "explanationJa": "文書1で桜ルームの定員は30名、文書2で確定人数が42名になったため、収容人数を超える(B)が正解です。"
+      },
+      {
+        "id": "p7_09_q2",
+        "prompt": "Did Ms. Fujita submit her change request within the hotel's deadline?",
+        "choices": [
+          "Yes, she emailed six days before the event.",
+          "No, she missed the 72-hour deadline.",
+          "No, changes are not permitted after booking.",
+          "Yes, because she canceled the tea service."
+        ],
+        "correctIndex": 0,
+        "explanationJa": "イベントは11月18日、変更メールは11月12日（6日前＝144時間前）なので、72時間前までの規定を満たしています。"
+      },
+      {
+        "id": "p7_09_q3",
+        "prompt": "What part of the original booking does Ms. Fujita want to keep unchanged?",
+        "choices": [
+          "The Sakura Room",
+          "The number of tea service guests",
+          "The projector and screen",
+          "The $400 room fee"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "文書2に We still need the projector and screen とあるため(C)が正解です。"
+      },
+      {
+        "id": "p7_09_q4",
+        "prompt": "What does Ms. Fujita ask the hotel to send by November 13?",
+        "choices": [
+          "A parking map",
+          "A revised price estimate",
+          "A list of guest names",
+          "A refund receipt"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "11月12日のメールで send an updated quote by tomorrow afternoon（明日午後までに更新見積書）＝11月13日までに改訂見積書(B)が正解です。"
+      }
+    ]
+  },
+  {
+    "id": "p7_10",
+    "order": 10,
+    "title": "社内通達：新リモートワーク＆通勤手当制度",
+    "documentType": "社内ポリシー案内",
+    "levelTag": "700点仕上げ・長文",
+    "documents": [
+      {
+        "header": "HR Policy Announcement — Flexible Work Program (Effective July 1)",
+        "body": "To: All Full-Time Staff\nFrom: Human Resources Division\n\nFollowing the positive results of our spring trial, management is pleased to make our Flexible Work Program permanent starting July 1. Under the new policy, eligible employees may work remotely up to two days per week with their team leader's approval. Please note that core collaboration hours (10:00 A.M. to 3:00 P.M.) remain the same whether you work from home or in the office.\n\nBecause fewer staff will commute five days a week, we are also updating our commuting allowance. Instead of monthly train passes, employees who work remotely at least once a week will be reimbursed for actual daily train fares submitted via the payroll app. In addition, every full-time employee is eligible for a one-time $300 home-office stipend to purchase items such as a desk chair, monitor, or webcam. To claim the stipend, upload your receipts by September 30."
+      }
+    ],
+    "translationJa": "人事ポリシー発表：フレックスワーク制度（7月1日施行）\n\n春の試験導入で好評だったことを受け、7月1日よりフレックスワーク制度を恒久化します。対象社員はチームリーダーの承認を得て週2日までリモートワーク可能です。自宅・出社を問わずコアタイム（10:00〜15:00）は変わりません。\n週5日通勤する社員が減るため、通勤手当も改定します。週1回以上リモート勤務する社員は、定期券支給の代わりに給与アプリから申請した実費交通費が精算されます。さらに全正社員は、デスクチェア・モニター・ウェブカメラなどの購入に使える1回限り300ドルの在宅勤務手当を受け取れます。申請には9月30日までに領収書をアップロードしてください。",
+    "questions": [
+      {
+        "id": "p7_10_q1",
+        "prompt": "What prompted management to make the Flexible Work Program permanent?",
+        "choices": [
+          "A relocation of the main office",
+          "The success of a trial period in spring",
+          "A rise in local train ticket prices",
+          "Requests from overseas clients"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "Following the positive results of our spring trial（春の試験導入の好評を受けて）と明記されているため(B)が正解です。"
+      },
+      {
+        "id": "p7_10_q2",
+        "prompt": "What must an employee do before working remotely?",
+        "choices": [
+          "Buy a company webcam",
+          "Get approval from their team leader",
+          "Cancel their payroll app account",
+          "Work on Saturdays instead"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "with their team leader's approval（チームリーダーの承認を得て）とあるため(B)が正解です。"
+      },
+      {
+        "id": "p7_10_q3",
+        "prompt": "How will commuting costs be paid for hybrid workers under the new policy?",
+        "choices": [
+          "Through fixed monthly train passes",
+          "By reimbursing actual daily fares",
+          "By adding $300 every month",
+          "Commuting costs will no longer be covered."
+        ],
+        "correctIndex": 1,
+        "explanationJa": "Instead of monthly train passes, ... reimbursed for actual daily train fares（定期券の代わりに実際の日別運賃を精算）とあるため(B)が正解です。"
+      },
+      {
+        "id": "p7_10_q4",
+        "prompt": "What is the deadline to claim the $300 home-office stipend?",
+        "choices": [
+          "July 1",
+          "August 31",
+          "September 30",
+          "December 31"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "最終文に upload your receipts by September 30 と明記されています。"
+      }
+    ]
+  }
+]
