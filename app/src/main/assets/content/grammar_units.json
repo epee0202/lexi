@@ -1,0 +1,347 @@
+[
+  {
+    "id": "grammar_pos",
+    "order": 1,
+    "title": "品詞の見分け方",
+    "subtitle": "名詞・動詞・形容詞・副詞の役割と語尾のヒント",
+    "levelTag": "超基礎・TOEIC最頻出",
+    "summary": "TOEIC Part 5 の約3割は品詞問題。空欄の前後と語尾から正解を見抜けます。",
+    "cards": [
+      {
+        "heading": "4つの基本品詞の役割",
+        "body": "英語の単語は大きく「名詞（モノ・コト）」「動詞（動き・状態）」「形容詞（名詞を説明）」「副詞（動詞・形容詞・文全体を説明）」の4つに分かれます。まずは『何が何を説明しているか』を意識しましょう。",
+        "exampleEn": "The quick team works efficiently.",
+        "exampleJa": "その素早いチームは効率的に働きます。",
+        "tip": "quick（形容詞）→ team（名詞）、efficiently（副詞）→ works（動詞）を説明しています。"
+      },
+      {
+        "heading": "TOEICで役立つ語尾（接尾辞）",
+        "body": "単語の意味が分からなくても、語尾を見るだけで品詞を判断できます。\n・名詞: -tion / -ment / -ness / -ity\n・形容詞: -ive / -al / -ful / -able\n・副詞: 形容詞 + -ly",
+        "exampleEn": "We need a clear decision immediately.",
+        "exampleJa": "私たちはすぐに明確な決定が必要です。",
+        "tip": "decision（-sion＝名詞）、immediately（-ly＝副詞）のように形で瞬時に判別できます。"
+      },
+      {
+        "heading": "空欄の前後で決まる黄金パターン",
+        "body": "① 冠詞(a/the)や所有格(our) + [形容詞] + 名詞\n② 動詞 + [副詞] / [副詞] + 動詞\n③ be動詞 + [形容詞]（例: is helpful）\nこの3パターンだけで基礎の品詞問題は大きく得点できます。",
+        "exampleEn": "Our new manager speaks clearly.",
+        "exampleJa": "私たちの新しいマネージャーははっきりと話します。",
+        "tip": "Our + new（形容詞）+ manager（名詞）と speaks + clearly（副詞）の鉄板構造です。"
+      }
+    ],
+    "questions": [
+      {
+        "id": "gram_pos_q1",
+        "prompt": "The company will launch a _______ product next month.",
+        "choices": [
+          "create",
+          "creative",
+          "creatively",
+          "creation"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "冠詞 a と名詞 product の間に入るため、名詞を修飾する形容詞 creative（独創的な）が正解です。"
+      },
+      {
+        "id": "gram_pos_q2",
+        "prompt": "Please read the safety instructions _______ before starting work.",
+        "choices": [
+          "care",
+          "careful",
+          "carefully",
+          "carefulness"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "動詞 read（読む）の仕方を説明するため、副詞 carefully（注意深く）を選びます。"
+      },
+      {
+        "id": "gram_pos_q3",
+        "prompt": "Thank you for your quick _______ to our inquiry.",
+        "choices": [
+          "respond",
+          "responsive",
+          "responsively",
+          "response"
+        ],
+        "correctIndex": 3,
+        "explanationJa": "所有格 your + 形容詞 quick の後ろには名詞が来ます。名詞形の response（返答）が正解です。"
+      }
+    ]
+  },
+  {
+    "id": "grammar_svo",
+    "order": 2,
+    "title": "SVOの語順と文の骨格",
+    "subtitle": "英語は「誰が＋どうする＋何を」の語順が命",
+    "levelTag": "超基礎・長文の土台",
+    "summary": "主語(S)・動詞(V)・目的語(O)の骨格をつかむと、長いビジネス英文も迷わず読めます。",
+    "cards": [
+      {
+        "heading": "基本は S（主語）＋ V（動詞）＋ O（目的語）",
+        "body": "日本語は最後に動詞が来ますが、英語は「誰が（S）→ どうする（V）→ 何を（O）」の順番で並べます。文を読むときは、まず主語と動詞のペアを見つけるのが最優先です。",
+        "exampleEn": "Ms. Tanaka reviewed the budget report.",
+        "exampleJa": "田中さんは予算報告書を確認しました。",
+        "tip": "S = Ms. Tanaka / V = reviewed / O = the budget report。"
+      },
+      {
+        "heading": "修飾語（M）はカッコでくくる",
+        "body": "場所や時間を表す「前置詞 + 名詞」（in the office, at 9:00 など）は修飾語(M)です。文が長く見えても、前置詞のかたまりを外すとシンプルな SVO が見えてきます。",
+        "exampleEn": "The team (in Tokyo) finished the project (on Friday).",
+        "exampleJa": "東京のチームは金曜日にそのプロジェクトを終えました。",
+        "tip": "骨格は The team finished the project だけ。修飾語を切り分ける習慣をつけましょう。"
+      },
+      {
+        "heading": "「〜に〜を」を並べる SVOO と SVOC",
+        "body": "ビジネス英語では「動詞 + 人 + モノ」（send us an email）や「動詞 + O + 状態」（keep the room clean）の語順も頻出です。語順そのものが意味を作ります。",
+        "exampleEn": "Please send me the updated file.",
+        "exampleJa": "更新されたファイルを私に送ってください。",
+        "tip": "send + 人(me) + モノ(the updated file) の語順はTOEICメール問題で毎日出会います。"
+      }
+    ],
+    "questions": [
+      {
+        "id": "gram_svo_q1",
+        "prompt": "The new software _______ employees save time every day.",
+        "choices": [
+          "helps",
+          "helping",
+          "helpful",
+          "helpfully"
+        ],
+        "correctIndex": 0,
+        "explanationJa": "主語 The new software（単数）に対応する述語動詞が必要です。三人称単数現在の helps が正解です。"
+      },
+      {
+        "id": "gram_svo_q2",
+        "prompt": "All visitors in the lobby _______ to wear an ID badge.",
+        "choices": [
+          "needs",
+          "need",
+          "needing",
+          "needy"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "in the lobby は修飾語。本当の主語は複数の All visitors なので、動詞は複数形の need になります。"
+      },
+      {
+        "id": "gram_svo_q3",
+        "prompt": "The hotel staff kept the conference hall very _______.",
+        "choices": [
+          "cleanliness",
+          "cleanly",
+          "clean",
+          "cleaning"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "keep + O + C（OをCの状態に保つ）の形です。Cには状態を表す形容詞 clean（清潔な）が入ります。"
+      }
+    ]
+  },
+  {
+    "id": "grammar_tense",
+    "order": 3,
+    "title": "時制のキホンと使い分け",
+    "subtitle": "現在・過去・未来・現在完了をキーワードで攻略",
+    "levelTag": "基礎〜600点レベル",
+    "summary": "時制問題は文中の「時を表すキーワード」（yesterday, next week, since など）がヒントになります。",
+    "cards": [
+      {
+        "heading": "現在形・過去形・未来形の使い分け",
+        "body": "・現在形: 習慣やいつもの事実（every day, usually）\n・過去形: 過去の出来事（yesterday, last week, ago）\n・未来形: これからの予定（tomorrow, next month, soon）",
+        "exampleEn": "We opened a new branch office last year.",
+        "exampleJa": "私たちは昨年、新しい支社を開設しました。",
+        "tip": "last year（昨年）があるので過去形 opened が一発で決まります。"
+      },
+      {
+        "heading": "現在完了形（have / has + 過去分詞）",
+        "body": "現在完了形は「過去から現在までのつながり」を表します。特に「ずっと〜している（継続）」「もう〜した（完了）」の2つがTOEICでよく問われます。",
+        "exampleEn": "Mr. Kenji has worked here since 2022.",
+        "exampleJa": "健二さんは2022年からずっとここで働いています。",
+        "tip": "since（〜以来）や for + 期間（〜の間）を見たら現在完了形を疑いましょう。"
+      },
+      {
+        "heading": "未来を表す表現と注意点",
+        "body": "will + 動詞の原形 だけでなく、be going to 〜 も未来を表します。また、when や if の中では未来のことでも現在形を使うルール（時・条件の副詞節）はTOEIC頻出です。",
+        "exampleEn": "I will call you when the package arrives.",
+        "exampleJa": "荷物が届いたらあなたに電話します。",
+        "tip": "when the package will arrive ではなく arrives（現在形）にするのがポイントです。"
+      }
+    ],
+    "questions": [
+      {
+        "id": "gram_tense_q1",
+        "prompt": "The sales director _______ a presentation at the conference yesterday.",
+        "choices": [
+          "gives",
+          "gave",
+          "will give",
+          "has given"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "文末に明確な過去を表す yesterday があるため、過去形 gave が正解です。"
+      },
+      {
+        "id": "gram_tense_q2",
+        "prompt": "Ms. Gomez _______ as a lead designer for five years.",
+        "choices": [
+          "works",
+          "worked",
+          "has worked",
+          "will work"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "for five years（5年間ずっと）と組み合わせて現在までの継続を表す現在完了形 has worked が適切です。"
+      },
+      {
+        "id": "gram_tense_q3",
+        "prompt": "Please notify reception as soon as the guest _______.",
+        "choices": [
+          "arrives",
+          "will arrive",
+          "arrived",
+          "arriving"
+        ],
+        "correctIndex": 0,
+        "explanationJa": "as soon as（〜するとすぐに）は時を表す節なので、未来の内容でも現在形 arrives を使います。"
+      }
+    ]
+  },
+  {
+    "id": "grammar_preposition",
+    "order": 4,
+    "title": "前置詞のコアイメージ",
+    "subtitle": "at・on・in・by・until とTOEIC頻出前置詞",
+    "levelTag": "基礎〜700点頻出",
+    "summary": "前置詞の後ろには必ず「名詞」が来ます。時間・期限・期間の前置詞の使い分けがカギです。",
+    "cards": [
+      {
+        "heading": "時間の at / on / in",
+        "body": "・at: ピンポイントの時刻（at 10:00, at noon）\n・on: 特定の曜日・日付（on Monday, on May 5）\n・in: 月・季節・年などの広い枠（in July, in 2026）",
+        "exampleEn": "The training session starts at 9:30 on Tuesday.",
+        "exampleJa": "研修セッションは火曜日の9時30分に始まります。",
+        "tip": "点(at) → 面・日(on) → 箱・月年(in) のイメージで覚えましょう。"
+      },
+      {
+        "heading": "by（までに）と until（までずっと）",
+        "body": "日本語ではどちらも「〜まで」と訳せますが、英語では厳密に区別します。\n・by: 期限（その時までに1回完了）\n・until: 継続（その時までずっと続く）",
+        "exampleEn": "Please submit your expense form by Friday.",
+        "exampleJa": "金曜日までに経費申請書を提出してください。",
+        "tip": "「提出する（submit）」は完了動作なので by。「営業している（open）」は継続なので until を使います。"
+      },
+      {
+        "heading": "TOEIC定番: during / despite / within",
+        "body": "・during + 名詞（〜の間）\n・despite + 名詞（〜にもかかわらず）\n・within + 期間（〜以内に）\nいずれも後ろに「主語＋動詞」ではなく名詞が来る点が重要です。",
+        "exampleEn": "We will reply within two business days.",
+        "exampleJa": "2営業日以内に返信いたします。",
+        "tip": "空欄の後ろが名詞句だけなら前置詞、S+Vなら接続詞を選ぶのがTOEICの王道です。"
+      }
+    ],
+    "questions": [
+      {
+        "id": "gram_prep_q1",
+        "prompt": "The quarterly review meeting is scheduled _______ October 12.",
+        "choices": [
+          "at",
+          "on",
+          "in",
+          "to"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "October 12 のような特定の日付の前には前置詞 on を使います。"
+      },
+      {
+        "id": "gram_prep_q2",
+        "prompt": "All applicants must send their resumes _______ 5:00 P.M. today.",
+        "choices": [
+          "until",
+          "during",
+          "by",
+          "while"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "「今日の午後5時までに送る」という提出期限を表すため、期限の by が正解です。"
+      },
+      {
+        "id": "gram_prep_q3",
+        "prompt": "Please turn off your mobile phone _______ the presentation.",
+        "choices": [
+          "while",
+          "because",
+          "although",
+          "during"
+        ],
+        "correctIndex": 3,
+        "explanationJa": "後ろが the presentation（名詞句）のみなので前置詞が必要です。「〜の間」を意味する during が正解です。"
+      }
+    ]
+  },
+  {
+    "id": "grammar_conjunction",
+    "order": 5,
+    "title": "接続詞と前置詞の違い",
+    "subtitle": "文と文をつなぐルールと頻出接続詞をマスター",
+    "levelTag": "600〜700点突破の鍵",
+    "summary": "「後ろに主語＋動詞（S+V）があるか？」を確認するだけで、接続詞と前置詞のひっかけ問題を突破できます。",
+    "cards": [
+      {
+        "heading": "接続詞の後ろには「S + V」が来る",
+        "body": "接続詞は2つの文（節）をつなぐ接着剤です。空欄の後ろに「主語＋動詞」があれば接続詞、「名詞だけ」なら前置詞を選びます。",
+        "exampleEn": "We canceled the picnic because it rained heavily.",
+        "exampleJa": "大雨が降ったので、私たちはピクニックを中止しました。",
+        "tip": "because + it rained（S+V）に対し、名詞だけなら because of the rain（前置詞句）になります。"
+      },
+      {
+        "heading": "TOEIC頻出の対比ペアをセットで覚える",
+        "body": "意味は同じでも品詞が違うペアは超頻出です。\n・理由: because (接続詞) vs because of / due to (前置詞)\n・逆接: although / even though (接続詞) vs despite (前置詞)\n・期間: while (接続詞) vs during (前置詞)",
+        "exampleEn": "Although the ticket was expensive, the seminar was useful.",
+        "exampleJa": "チケットは高かったけれど、そのセミナーは有益でした。",
+        "tip": "Although の後ろに the ticket (S) + was (V) があるので接続詞が正解です。"
+      },
+      {
+        "heading": "条件の接続詞: if と unless",
+        "body": "・if: もし〜ならば\n・unless: もし〜でない限り（= if ... not）\nunless はすでに否定の意味を含むため、後ろに not を重ねないのがポイントです。",
+        "exampleEn": "You cannot enter the lab unless you have a pass.",
+        "exampleJa": "通行証がない限り、研究室には入れません。",
+        "tip": "ビジネス案内文で『〜しない限り』は unless がよく使われます。"
+      }
+    ],
+    "questions": [
+      {
+        "id": "gram_conj_q1",
+        "prompt": "_______ the traffic was heavy, Ms. Park arrived on time.",
+        "choices": [
+          "Despite",
+          "During",
+          "Although",
+          "Because of"
+        ],
+        "correctIndex": 2,
+        "explanationJa": "後ろに the traffic (S) + was (V) があるため接続詞が必要です。逆接の Although（〜だけれども）が正解です。"
+      },
+      {
+        "id": "gram_conj_q2",
+        "prompt": "The store will close early today _______ a power outage.",
+        "choices": [
+          "because",
+          "due to",
+          "although",
+          "unless"
+        ],
+        "correctIndex": 1,
+        "explanationJa": "後ろは a power outage（停電）という名詞句のみなので前置詞句の due to（〜のため）を選びます。"
+      },
+      {
+        "id": "gram_conj_q3",
+        "prompt": "Orders cannot be canceled _______ you contact us within one hour.",
+        "choices": [
+          "unless",
+          "despite",
+          "during",
+          "because of"
+        ],
+        "correctIndex": 0,
+        "explanationJa": "後ろに you (S) + contact (V) があり、「1時間以内に連絡しない限りキャンセルできない」という条件を表す unless が正解です。"
+      }
+    ]
+  }
+]

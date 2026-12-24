@@ -1,0 +1,282 @@
+[
+  {
+    "id": "p5_001",
+    "category": "品詞",
+    "sentence": "Ms. Sato will review the _______ report before the client meeting.",
+    "choices": [
+      "finance",
+      "financial",
+      "financially",
+      "finances"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "冠詞 the と名詞 report の間に入るため、名詞を修飾する形容詞 financial（財務の）が正解です。",
+    "translationJa": "佐藤さんは顧客との会議の前に財務報告書を確認する予定です。"
+  },
+  {
+    "id": "p5_002",
+    "category": "品詞",
+    "sentence": "The customer service team answered every question _______.",
+    "choices": [
+      "polite",
+      "politeness",
+      "politely",
+      "politer"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "動詞 answered（答えた）を詳しく説明するため、副詞 politely（丁寧に）を選びます。",
+    "translationJa": "カスタマーサービスチームはすべての質問に丁寧に答えました。"
+  },
+  {
+    "id": "p5_003",
+    "category": "前置詞",
+    "sentence": "All employees must complete the online survey _______ Friday afternoon.",
+    "choices": [
+      "by",
+      "until",
+      "while",
+      "during"
+    ],
+    "correctIndex": 0,
+    "explanationJa": "complete（完了する）は1回で終わる動作なので、提出期限を表す前置詞 by（〜までに）が正解です。",
+    "translationJa": "全社員は金曜日の午後までにオンライン調査を完了しなければなりません。"
+  },
+  {
+    "id": "p5_004",
+    "category": "接続詞",
+    "sentence": "_______ the rain was heavy, the outdoor event attracted many visitors.",
+    "choices": [
+      "Despite",
+      "Because of",
+      "During",
+      "Although"
+    ],
+    "correctIndex": 3,
+    "explanationJa": "空欄の後ろに the rain (S) + was (V) があるため接続詞が必要です。逆接の Although（〜だけれども）を選びます。",
+    "translationJa": "雨が激しかったにもかかわらず、屋外イベントは多くの来場者を集めました。"
+  },
+  {
+    "id": "p5_005",
+    "category": "時制",
+    "sentence": "Our company _______ three new engineers since January.",
+    "choices": [
+      "hires",
+      "has hired",
+      "will hire",
+      "hiring"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "since January（1月以来）は過去から現在までの期間を示すため、現在完了形 has hired が適切です。",
+    "translationJa": "当社は1月以来、3人の新しいエンジニアを採用しました。"
+  },
+  {
+    "id": "p5_006",
+    "category": "代名詞",
+    "sentence": "Please make sure to bring _______ ID card to the seminar.",
+    "choices": [
+      "you",
+      "your",
+      "yours",
+      "yourself"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "後ろに名詞 ID card があるため、名詞を修飾できる所有格 your（あなたの）が正解です。",
+    "translationJa": "セミナーには必ずあなたのIDカードをお持ちください。"
+  },
+  {
+    "id": "p5_007",
+    "category": "語彙",
+    "sentence": "The manager decided to _______ the weekly meeting until next Tuesday.",
+    "choices": [
+      "attend",
+      "postpone",
+      "confirm",
+      "provide"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "until next Tuesday（来週火曜日まで）と自然に結びつく「延期する」の postpone が正解です。",
+    "translationJa": "マネージャーは定例会議を来週の火曜日まで延期することに決めました。"
+  },
+  {
+    "id": "p5_008",
+    "category": "品詞",
+    "sentence": "We appreciate your prompt _______ regarding the delivery issue.",
+    "choices": [
+      "assist",
+      "assistant",
+      "assistance",
+      "assisted"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "所有格 your + 形容詞 prompt の後ろには名詞が必要です。文脈に合う不可算名詞 assistance（支援・対応）が正解です。",
+    "translationJa": "配送の問題に関する迅速なご対応に感謝いたします。"
+  },
+  {
+    "id": "p5_009",
+    "category": "前置詞",
+    "sentence": "The main conference room is closed _______ the renovation work.",
+    "choices": [
+      "while",
+      "although",
+      "during",
+      "unless"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "後ろが the renovation work（名詞句）だけなので前置詞を選びます。「〜の間」の during が正解です。",
+    "translationJa": "改装工事の間、メイン会議室は閉鎖されています。"
+  },
+  {
+    "id": "p5_010",
+    "category": "受動態",
+    "sentence": "The updated price list will be _______ to all clients tomorrow.",
+    "choices": [
+      "send",
+      "sending",
+      "sent",
+      "sends"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "主語 The updated price list は「送られる」側なので、will be + 過去分詞（sent）の受動態にします。",
+    "translationJa": "更新された価格表は明日、すべての顧客に送付されます。"
+  },
+  {
+    "id": "p5_011",
+    "category": "接続詞",
+    "sentence": "The shipment was delayed _______ a sudden snowstorm in the north.",
+    "choices": [
+      "because",
+      "due to",
+      "even though",
+      "while"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "後ろが a sudden snowstorm（名詞句）のみなので、理由を表す前置詞句 due to（〜のため）が正解です。",
+    "translationJa": "北部での突然の吹雪のため、発送が遅れました。"
+  },
+  {
+    "id": "p5_012",
+    "category": "語彙",
+    "sentence": "Free parking is _______ for all customers spending over 3,000 yen.",
+    "choices": [
+      "available",
+      "reliable",
+      "frequent",
+      "annual"
+    ],
+    "correctIndex": 0,
+    "explanationJa": "「利用可能である」を意味する形容詞 available が文脈にぴったり合います。",
+    "translationJa": "3,000円以上お買い上げのお客様は無料駐車場をご利用いただけます。"
+  },
+  {
+    "id": "p5_013",
+    "category": "時制",
+    "sentence": "We will start the briefing as soon as Mr. Lee _______.",
+    "choices": [
+      "arrived",
+      "will arrive",
+      "arrives",
+      "arriving"
+    ],
+    "correctIndex": 2,
+    "explanationJa": "as soon as（〜するとすぐに）は時を表す副詞節のため、未来の内容でも現在形 arrives を使います。",
+    "translationJa": "リーさんが到着し次第、説明会を開始します。"
+  },
+  {
+    "id": "p5_014",
+    "category": "語彙",
+    "sentence": "Please _______ the signed contract to your email and send it back.",
+    "choices": [
+      "attach",
+      "notify",
+      "require",
+      "depart"
+    ],
+    "correctIndex": 0,
+    "explanationJa": "attach A to B で「AをBに添付する」というTOEICメール問題の定番表現になります。",
+    "translationJa": "署名済みの契約書をメールに添付して返信してください。"
+  },
+  {
+    "id": "p5_015",
+    "category": "品詞",
+    "sentence": "The new software is much more _______ than the previous version.",
+    "choices": [
+      "efficiency",
+      "efficient",
+      "efficiently",
+      "efficiencies"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "be動詞 is の補語として主語（The new software）の状態を説明するため、形容詞 efficient（効率的な）が正解です。",
+    "translationJa": "新しいソフトウェアは以前のバージョンよりずっと効率的です。"
+  },
+  {
+    "id": "p5_016",
+    "category": "前置詞",
+    "sentence": "The reception desk remains open _______ 8:00 P.M. every weekday.",
+    "choices": [
+      "by",
+      "until",
+      "within",
+      "between"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "remains open（開いたままである）という継続状態なので、「〜までずっと」を表す until が正解です。",
+    "translationJa": "受付は平日毎日午後8時まで開いています。"
+  },
+  {
+    "id": "p5_017",
+    "category": "接続詞",
+    "sentence": "You may not enter the storage area _______ you are accompanied by a supervisor.",
+    "choices": [
+      "unless",
+      "despite",
+      "during",
+      "because of"
+    ],
+    "correctIndex": 0,
+    "explanationJa": "後ろに you (S) + are accompanied (V) があり、「監督者の同行がない限り」を表す接続詞 unless が正解です。",
+    "translationJa": "監督者の同行がない限り、倉庫エリアには立ち入れません。"
+  },
+  {
+    "id": "p5_018",
+    "category": "代名詞",
+    "sentence": "Ms. Ito designed the entire brochure by _______.",
+    "choices": [
+      "she",
+      "her",
+      "hers",
+      "herself"
+    ],
+    "correctIndex": 3,
+    "explanationJa": "by + 再帰代名詞（by herself）で「彼女ひとりで（独力で）」という頻出イディオムになります。",
+    "translationJa": "伊藤さんはそのパンフレット全体をひとりでデザインしました。"
+  },
+  {
+    "id": "p5_019",
+    "category": "語彙",
+    "sentence": "Customers who return unused items within 14 days will receive a full _______.",
+    "choices": [
+      "budget",
+      "refund",
+      "schedule",
+      "colleague"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "return unused items（未使用品を返品する）という文脈から、full refund（全額返金）が正解です。",
+    "translationJa": "14日以内に未使用品を返品されたお客様には全額返金いたします。"
+  },
+  {
+    "id": "p5_020",
+    "category": "時制",
+    "sentence": "The marketing team _______ the final campaign report last Thursday.",
+    "choices": [
+      "submits",
+      "submitted",
+      "will submit",
+      "has submitted"
+    ],
+    "correctIndex": 1,
+    "explanationJa": "明確な過去の一時点を表す last Thursday（先週木曜日）があるため、過去形 submitted が正解です。",
+    "translationJa": "マーケティングチームは先週の木曜日に最終キャンペーン報告書を提出しました。"
+  }
+]
