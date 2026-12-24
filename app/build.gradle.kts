@@ -14,8 +14,8 @@ android {
         applicationId = "com.epee0202.lexi"
         minSdk = 26
         targetSdk = 35
-        versionCode = 2
-        versionName = "0.2.0"
+        versionCode = 3
+        versionName = "0.2.1"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
@@ -23,7 +23,30 @@ android {
         }
     }
 
+    signingConfigs {
+        getByName("debug") {
+            val keystorePath = System.getenv("LEXI_KEYSTORE_PATH")
+            val keystorePassword = System.getenv("LEXI_KEYSTORE_PASSWORD")
+            val alias = System.getenv("LEXI_KEY_ALIAS")
+            val keyPass = System.getenv("LEXI_KEY_PASSWORD")
+            if (
+                !keystorePath.isNullOrBlank() &&
+                !keystorePassword.isNullOrBlank() &&
+                !alias.isNullOrBlank() &&
+                !keyPass.isNullOrBlank()
+            ) {
+                storeFile = file(keystorePath)
+                storePassword = keystorePassword
+                keyAlias = alias
+                keyPassword = keyPass
+            }
+        }
+    }
+
     buildTypes {
+        debug {
+            signingConfig = signingConfigs.getByName("debug")
+        }
         release {
             isMinifyEnabled = false
             proguardFiles(

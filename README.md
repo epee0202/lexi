@@ -41,5 +41,6 @@
 
 ## GitHub Actions での APK 自動リリース
 `.github/workflows/release-apk.yml` が設定されています。
-- **タグプッシュ**: `v*` タグ（例: `git tag v0.2.0 && git push origin v0.2.0`）をプッシュすると、ユニットテスト実行・Debug APK ビルド後、GitHub Releases に自動アップロードされます。
+- **固定署名による上書き更新対応**: リポジトリ Secrets（`ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`）に保存した固定キーストアで毎回署名するため、`v0.2.1` 以降は学習履歴を保持したまま上書きアップデートできます。
+- **タグプッシュ**: `v*` タグ（例: `git tag v0.2.1 && git push origin v0.2.1`）をプッシュすると、ユニットテスト実行・Debug APK ビルド後、GitHub Releases に自動アップロードされます。
 - **手動実行**: GitHub の Actions タブから `Release Debug APK` ワークフローを `Run workflow` (`workflow_dispatch`) で実行することもできます。
